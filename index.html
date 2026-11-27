@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GMI Cloud Image Model Benchmark (Run-01) | Technical White Paper</title>
+  <meta name="description" content="Independent checklist accuracy, latency, list price, and failure-mode evaluation of image generation models hosted on GMI Cloud across four locked prompts and a blinded three-judge vision panel." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">GMI</span>
+        <span>Image Benchmark · Run-01</span>
+      </a>
+      <nav class="nav-links" aria-label="Report sections">
+        <a href="#scorecard">Scorecard</a>
+        <a href="#frontiers">Cost &amp; Speed</a>
+        <a href="#heatmap">24-Check Matrix</a>
+        <a href="#models">Models &amp; Costs</a>
+        <a href="#gallery">Visual Gallery</a>
+        <a href="#findings">Differences &amp; Failures</a>
+        <a href="#methodology">Methodology &amp; Agents</a>
+        <a href="#tokens">Tokens &amp; Data</a>
+      </nav>
+      <a class="nav-cta" href="#data-exports">Export Data</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero & Executive Summary -->
+    <div class="hero">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-pill">Technical White Paper</span>
+          <span class="eyebrow-sep">/</span>
+          <span class="eyebrow-muted">Hosted on GMI Cloud</span>
+          <span class="eyebrow-sep">/</span>
+          <span class="eyebrow-muted">Run-01 · November 2026</span>
+        </div>
+
+        <h1>Image Generation Models on GMI Cloud: Checklist Accuracy, Latency, Cost, and Failure Modes</h1>
+
+        <p class="hero-lead">
+          An end-to-end empirical evaluation of nine image-generation endpoints routed through <strong>GMI Cloud</strong>, spanning six model creators (OpenAI, Google, Tencent, ByteDance, Black Forest Labs, and Alibaba). Six healthy routes produced <strong>69 unique originals</strong> across four locked prompts and three independent attempts each, scored blindly by three pinned frontier vision models across 414 binary checklist checks.
+        </p>
+
+        <div class="scope-banner">
+          <div>
+            <strong>Scope &amp; Fairness Notice:</strong> This report measures checklist compliance on four specific prompts through GMI Cloud routes. It is not a general aesthetic leaderboard, and no human preference vote was run. Blocked GMI routes (FLUX.2 Dev, FLUX.2 Klein, Wan 2.7 Image Pro, and Seedream 5.0 Pro editing) are reported separately rather than scored as zero. All dollar figures are GMI Cloud <strong>list prices before organization discounts</strong> and exclude judge LLM token spend.
+          </div>
+        </div>
+
+        <!-- 6 KPI Cards -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Scored Originals</div>
+            <div class="kpi-value">69 / 108</div>
+            <div class="kpi-sub">6 healthy routes scored; 3 blocked at pilot</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Top Overall Score</div>
+            <div class="kpi-value">94.4%</div>
+            <div class="kpi-sub">GPT Image 2.6 Flare (68/72 checks)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Judge Validation</div>
+            <div class="kpi-value">207 / 207</div>
+            <div class="kpi-sub">0 errors; 83.3% unanimous (345/414)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Generation Cost</div>
+            <div class="kpi-value">$4.21</div>
+            <div class="kpi-sub">List price for 69 imgs ($4.96 all 84 reqs)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Fastest Median</div>
+            <div class="kpi-value">17.4 s</div>
+            <div class="kpi-sub">Hy 3.5 Preview (17.7 s Nano Banana 2.1)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Judge Token Volume</div>
+            <div class="kpi-value">2.08M</div>
+            <div class="kpi-sub">471k in, 1.46M cache, 144k out, 28k think</div>
+          </div>
+        </div>
+
+        <!-- 4 Executive Takeaway Cards -->
+        <div class="takeaway-grid">
+          <div class="takeaway-card">
+            <span class="takeaway-tag">Highest Overall Accuracy</span>
+            <span class="takeaway-title">GPT Image 2.6 Flare (68/72)</span>
+            <p>Led the full four-test suite at 94.4% (51/54 text-to-image, 17/18 edit), edging out sibling Sunburst (66/72) at the same ~$0.044 list price and faster median latency (33.0 s vs 36.1 s).</p>
+          </div>
+          <div class="takeaway-card">
+            <span class="takeaway-tag">Best Value on Frontier</span>
+            <span class="takeaway-title">Nano Banana 2.1 (67/72)</span>
+            <p>Hit 93.1% overall with perfect 18/18 poster layout and 18/18 reference editing at $0.041/image and 17.7 s median, beating Nano Banana Pro (66/72) at less than one-third of Pro's $0.134 list price.</p>
+          </div>
+          <div class="takeaway-card">
+            <span class="takeaway-tag">Biggest Task Split</span>
+            <span class="takeaway-title">Hy Image 3.5 Preview (57/72)</span>
+            <p>Lagged on text-to-image (39/54, with 9/18 on product photo physics), yet tied Nano Banana 2.1 for 1st on reference editing (18/18) at the lowest price ($0.024) and fastest speed (17.4 s).</p>
+          </div>
+          <div class="takeaway-card">
+            <span class="takeaway-tag">Native 2K Trade-Off</span>
+            <span class="takeaway-title">Seedream 5.0 Pro (49/54 T2I)</span>
+            <p>Matched Google models on text-to-image (90.7%, 18/18 landscape) at native 2048x2048, but was the slowest (54.2 s median), priced at $0.085, and failed on GMI's edit route (HTTP 400).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Interactive Scorecard & Ranking Bar Chart -->
+    <section id="scorecard" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 01 · Performance Overview</div>
+            <h2>Overall Leaderboard &amp; Per-Task Accuracy</h2>
+            <p class="section-desc">
+              Click any column header to sort the scored leaderboard. Every image was graded on 6 binary checks by three blind vision judges. A check passes or fails with at least two agreeing votes; split votes stay unresolved and are never counted as silent failures.
+            </p>
+          </div>
+        </div>
+
+        <!-- Sortable Leaderboard Table -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Scored Model Leaderboard (6 Healthy GMI Routes)</h3>
+              <p class="card-subtitle">Hosting provider: GMI Cloud. Seedream 5.0 Pro completed text-to-image only (edit route returned HTTP 400).</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table id="leaderboard-table">
+              <thead>
+                <tr>
+                  <th class="sortable" data-sort="name">Model <span class="sort-ind">↕</span></th>
+                  <th class="sortable" data-sort="owner">Owner <span class="sort-ind">↕</span></th>
+                  <th class="sortable num sorted" data-sort="all_pct">All 4 Tests (72) <span class="sort-ind">▼</span></th>
+                  <th class="sortable num" data-sort="t2i_pct">Text-to-Image (54) <span class="sort-ind">↕</span></th>
+                  <th class="sortable num" data-sort="edit_pct">Ref. Edit (18) <span class="sort-ind">↕</span></th>
+                  <th class="sortable num" data-sort="perfect_images">Perfect 6/6 <span class="sort-ind">↕</span></th>
+                  <th class="sortable num" data-sort="median_seconds">Median GMI Time <span class="sort-ind">↕</span></th>
+                  <th class="sortable num" data-sort="list_price_t2i_usd">List Price / Img <span class="sort-ind">↕</span></th>
+                </tr>
+              </thead>
+              <tbody id="leaderboard-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Interactive Horizontal Stacked Bar Chart -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Accuracy Breakdown by Task</h3>
+              <p class="card-subtitle">Switch between full-suite totals and individual prompt checklists. Hover bars for exact pass, unresolved, and fail counts.</p>
+            </div>
+            <div class="tabs" id="bar-tabs" role="tablist" aria-label="Task accuracy filter">
+              <button class="tab-btn active" data-metric="all">All 4 Tests (72)</button>
+              <button class="tab-btn" data-metric="t2i">Text-to-Image (54)</button>
+              <button class="tab-btn" data-metric="landscape">Moonlit Valley (18)</button>
+              <button class="tab-btn" data-metric="poster">Midnight Espresso (18)</button>
+              <button class="tab-btn" data-metric="photo">After the Rain (18)</button>
+              <button class="tab-btn" data-metric="edit">Sunfire to Ice Edit (18)</button>
+            </div>
+          </div>
+          <div id="accuracy-bar-chart" class="chart-stage"></div>
+          <div class="legend-row">
+            <span class="legend-item"><span class="legend-rect" style="background:#2563eb"></span> Passed (colored by model owner)</span>
+            <span class="legend-item"><span class="legend-rect" style="background:#f59e0b;opacity:0.45"></span> Unresolved (split judge vote)</span>
+            <span class="legend-item"><span class="legend-rect" style="background:#ef4444;opacity:0.78"></span> Failed (&ge;2 judges)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Cost & Speed Frontiers -->
+    <section id="frontiers" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 02 · Price &amp; Latency Frontiers</div>
+            <h2>Quality vs. Cost and End-to-End GMI Latency</h2>
+            <p class="section-desc">
+              Pareto frontier comparisons on GMI Cloud list pricing and observed submit-to-completion times. Toggle between All 4 Tests (5 complete models) and Text-to-Image Only (including Seedream 5.0 Pro), or isolate fresh uncached timings (&ge;3 s).
+            </p>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <!-- Cost vs Quality Scatter -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Quality vs. List Price per Image</h3>
+                <p class="card-subtitle">Top-left is optimal (higher accuracy, lower cost). Dashed line marks the Pareto frontier.</p>
+              </div>
+              <div class="tabs" id="cost-scatter-tabs">
+                <button class="tab-btn active" data-scope="all">All 4 Tests</button>
+                <button class="tab-btn" data-scope="t2i">T2I Only (6)</button>
+              </div>
+            </div>
+            <div id="cost-scatter-chart" class="chart-stage"></div>
+            <div class="legend-row" id="owner-legend"></div>
+          </div>
+
+          <!-- Latency vs Quality Scatter -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Quality vs. Observed GMI Latency</h3>
+                <p class="card-subtitle">Top-left is optimal (higher accuracy, faster completion through GMI polling).</p>
+              </div>
+              <div class="tabs" id="speed-scatter-tabs">
+                <button class="tab-btn active" data-mode="all">All Timed</button>
+                <button class="tab-btn" data-mode="fresh">Fresh (&ge;3 s)</button>
+              </div>
+            </div>
+            <div id="speed-scatter-chart" class="chart-stage"></div>
+            <div class="legend-row">
+              <span class="legend-item">Note: 8 resumed idempotent slots returned in 0.7 s to 2.2 s from GMI's dedupe cache. Toggle <strong>Fresh (&ge;3 s)</strong> to exclude them.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 24-Check Diagnostic Heatmap -->
+    <section id="heatmap" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 03 · Granular Rubric Diagnostics</div>
+            <h2>24-Check Pass Matrix Across All Four Prompts</h2>
+            <p class="section-desc">
+              Every cell shows how many of the 3 independent attempts passed that exact checklist requirement. Hover any cell for the exact pass / fail / unresolved split.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="table-wrap">
+            <table class="heatmap-table" id="heatmap-table"></table>
+          </div>
+          <div class="legend-row">
+            <span class="legend-item"><span class="legend-rect hm-3" style="border:1px solid #a7f3d0"></span> 3/3 Passed</span>
+            <span class="legend-item"><span class="legend-rect hm-2" style="border:1px solid #fde68a"></span> 2/3 Passed</span>
+            <span class="legend-item"><span class="legend-rect hm-1" style="border:1px solid #fed7aa"></span> 1/3 Passed</span>
+            <span class="legend-item"><span class="legend-rect hm-0" style="border:1px solid #fecaca"></span> 0/3 Passed</span>
+            <span class="legend-item"><span class="legend-rect hm-na" style="border:1px solid #cbd5e1"></span> Route blocked (not scored)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Complete Model Roster, Ownership & Pricing -->
+    <section id="models" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 04 · Model Catalog &amp; Infrastructure</div>
+            <h2>Model Roster, Ownership, Locked Parameters &amp; Blocked Routes</h2>
+            <p class="section-desc">
+              All nine endpoints were executed through a single hosting and routing layer (<strong>GMI Cloud</strong>), while underlying model weights belong to six distinct creators. Text-to-image runs targeted square output near 1K (2K minimum on Seedream); edits targeted 4:3 or the closest fixed ratio.
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Complete 9-Model Specification &amp; Pricing Table</h3>
+              <p class="card-subtitle">List prices captured via zero-charge GMI <code>estimate_generation</code> calls before execution. Actual org charges depend on organization discount.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table id="roster-table">
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>Model Owner</th>
+                  <th>GMI Cloud API Slug(s)</th>
+                  <th>Native Output</th>
+                  <th>Key Parameters</th>
+                  <th class="num">T2I List $</th>
+                  <th class="num">Edit List $</th>
+                  <th>Route Health</th>
+                </tr>
+              </thead>
+              <tbody id="roster-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Blocked Routes & Cost Ledger -->
+        <div class="two-col">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Blocked GMI Routes (Excluded from Quality Ranks)</h3>
+                <p class="card-subtitle">Pilot runs isolated unhealthy endpoints before full execution so route errors never masquerade as model quality failures.</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Model &amp; Owner</th>
+                    <th>GMI Slug</th>
+                    <th>Status</th>
+                    <th>Observed Behavior</th>
+                  </tr>
+                </thead>
+                <tbody id="blocked-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Run-01 Generation Request &amp; Cost Ledger</h3>
+                <p class="card-subtitle">Full reconciliation across active records, blocked pilots, and corrective retries (GMI list prices, excludes judge tokens).</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Request Category</th>
+                    <th class="num">Requests</th>
+                    <th class="num">List Cost ($)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Scored successful originals (6 healthy routes)</td>
+                    <td class="num">69</td>
+                    <td class="num"><strong>$4.2109</strong></td>
+                  </tr>
+                  <tr>
+                    <td>Blocked pilot routes (4 queued FLUX, 2 Wan 403, 1 Seedream edit 400)</td>
+                    <td class="num">7</td>
+                    <td class="num">$0.2850</td>
+                  </tr>
+                  <tr>
+                    <td>Archived dedupe-window processing collisions (replaced by corrective trials)</td>
+                    <td class="num">8</td>
+                    <td class="num">$0.4612</td>
+                  </tr>
+                  <tr style="background:#f8fafc;font-weight:700">
+                    <td>Total recorded GMI requests (excl. judge LLM spend)</td>
+                    <td class="num">84</td>
+                    <td class="num">$4.9571</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="card-subtitle" style="margin-top:12px">
+              Three initially missing receipts (<code>landscape-seedream-1</code>, <code>poster-wan-1</code>, <code>edit-wan-1</code>) were recovered safely by <code>gmi-reconcile.js</code> via unique creation-timestamp matching without resubmitting.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Visual Examples & Interactive Gallery -->
+    <section id="gallery" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 05 · Visual Evidence</div>
+            <h2>Visual Examples &amp; Interactive Blind-Judged Gallery</h2>
+            <p class="section-desc">
+              Inspect all 54 web-optimized text-to-image outputs across all 3 attempts. Click any card to open full-resolution inspection with verbatim votes and evidence phrases from all three vision judges.
+            </p>
+          </div>
+        </div>
+
+        <!-- Blind Poster Attempt-1 Grid Card -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Blind Comparison: Midnight Espresso (Attempt 1, A through F)</h3>
+              <p class="card-subtitle">Can you spot which posters failed the silver moka pot check or drifted on typography before revealing the model identities?</p>
+            </div>
+            <button class="btn btn-primary" id="reveal-btn" type="button">Reveal A–F Model Identities</button>
+          </div>
+          <img class="blind-poster-img" src="./assets/images/poster-attempt-1-blind.jpg" alt="Blind A through F grid of six models generating the Midnight Espresso coffee poster on attempt 1" loading="lazy" />
+          <div class="reveal-grid" id="reveal-grid" style="display:none"></div>
+        </div>
+
+        <!-- Full 54-Image T2I Explorer -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Complete Output Explorer (54 Public T2I Images + Edit Scorecard)</h3>
+              <p class="card-subtitle">Click any image to view all 6 checklist verdicts, individual judge evidence quotes, and raw Tesseract OCR text.</p>
+            </div>
+          </div>
+
+          <div class="gallery-controls">
+            <div class="tabs" id="gallery-test-tabs">
+              <button class="tab-btn active" data-test="poster">Midnight Espresso (18)</button>
+              <button class="tab-btn" data-test="photo">After the Rain (18)</button>
+              <button class="tab-btn" data-test="landscape">Moonlit Valley (18)</button>
+              <button class="tab-btn" data-test="edit">Sunfire to Ice (Scores Only)</button>
+            </div>
+            <div class="tabs" id="gallery-attempt-tabs">
+              <button class="tab-btn active" data-attempt="1">Attempt 1</button>
+              <button class="tab-btn" data-attempt="2">Attempt 2</button>
+              <button class="tab-btn" data-attempt="3">Attempt 3</button>
+              <button class="tab-btn" data-attempt="all">All 18 Images</button>
+            </div>
+          </div>
+
+          <div id="gallery-container"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Model Differences & What Did Not Fit Right -->
+    <section id="findings" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 06 · Qualitative Analysis &amp; Caveats</div>
+            <h2>Model Differences and What Did Not Fit Right</h2>
+            <p class="section-desc">
+              Aggregate scores hide stark differences in visual style, instruction adherence, and evaluation pitfalls. Below is a visual profile of each scored model followed by the five concrete failures and methodology caveats observed in Run-01.
+            </p>
+          </div>
+        </div>
+
+        <!-- 6 Model Profiles -->
+        <div class="profile-grid">
+          <div class="profile-card">
+            <div class="profile-head">
+              <h3>GPT Image 2.6 Flare</h3>
+              <span class="owner-badge">OpenAI</span>
+            </div>
+            <div class="profile-stats">
+              <span>68/72 (94.4%)</span>
+              <span>33.0 s med</span>
+              <span>~$0.044</span>
+            </div>
+            <p>Cleanest commercial polish across all four prompts. Rendered crisp rectangular faceted perfume bottles (3/3 on camera-angle checks), balanced cream/cobalt posters, and lush impressionistic landscapes. Only 4 missed checks across 12 images: 2 perfume liquid-line heights, 1 blue-tinted moka pot (attempt 2), and 1 upward framing shift on edit attempt 2.</p>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-head">
+              <h3>Nano Banana 2.1</h3>
+              <span class="owner-badge">Google</span>
+            </div>
+            <div class="profile-stats">
+              <span>67/72 (93.1%)</span>
+              <span>17.7 s med</span>
+              <span>$0.041</span>
+            </div>
+            <p>The clearest efficiency winner. Achieved perfect 18/18 on both Midnight Espresso poster layout and Sunfire to Ice edits at nearly half the latency of OpenAI's routes. Visually favored framed compositions (paper margins on landscapes, cobalt borders on posters) and rich dark-slate product lighting, but missed the perfume lower-third liquid line on all 3 attempts (0/3).</p>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-head">
+              <h3>GPT Image 2.6 Sunburst</h3>
+              <span class="owner-badge">OpenAI</span>
+            </div>
+            <div class="profile-stats">
+              <span>66/72 (91.7%)</span>
+              <span>36.1 s med</span>
+              <span>~$0.044</span>
+            </div>
+            <p>Close stylistic sibling to Flare, sharing similar gouache warmth and dramatic window-light studio shadows (3/3 on camera angle). Slightly less consistent on strict preservation and restraint: edit attempt 3 left broad golden bands un-recolored while reframing the torso, poster attempt 1 shaded the moka pot too blue (split vote), and landscape attempt 2 made the cottage prominent rather than tiny.</p>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-head">
+              <h3>Nano Banana Pro</h3>
+              <span class="owner-badge">Google</span>
+            </div>
+            <div class="profile-stats">
+              <span>66/72 (91.7%)</span>
+              <span>20.4 s med</span>
+              <span>~$0.134</span>
+            </div>
+            <p>Clean, understated editorial aesthetics with airy pastel landscapes (18/18) and realistic glass refraction. However, at more than 3x the list price of Nano Banana 2.1 ($0.134 vs $0.041), it scored one check lower overall (66/72 vs 67/72), missed the perfume liquid line 0/3 times, had a split vote on navy vs cobalt ink (poster attempt 3), and slightly faded hair tone on edit attempt 1.</p>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-head">
+              <h3>Hy Image 3.5 Preview</h3>
+              <span class="owner-badge">Tencent</span>
+            </div>
+            <div class="profile-stats">
+              <span>57/72 (79.2%)</span>
+              <span>17.4 s med</span>
+              <span>$0.024</span>
+            </div>
+            <p>Most polarized performer in the benchmark. Weakest on text-to-image (39/54): product shots (9/18) used straight-on cylindrical bottles (0/3 angle clarity), rendered dry glass on attempt 1, and clear glass instead of emerald glass on attempt 2; landscape attempt 3 drew stacked blocks instead of a natural rock arch. Yet it tied for 1st on reference editing (18/18) at the lowest price and fastest median speed.</p>
+          </div>
+
+          <div class="profile-card">
+            <div class="profile-head">
+              <h3>Seedream 5.0 Pro</h3>
+              <span class="owner-badge">ByteDance</span>
+            </div>
+            <div class="profile-stats">
+              <span>49/54 T2I (90.7%)</span>
+              <span>54.2 s med</span>
+              <span>$0.085 (2K)</span>
+            </div>
+            <p>Delivered native 2048x2048 outputs with spotless 18/18 landscape compliance and minimalist studio product photography (15/18). Drawbacks were high latency (54.2 s median, 60.5 s fresh), palette bleed turning two moka pots cobalt blue, unprompted dot leaders (<code>......</code>) inserted into poster attempt 3 menu lines, and a broken GMI edit path (HTTP 400).</p>
+          </div>
+        </div>
+
+        <!-- 5 What Did Not Fit Right Cards -->
+        <div class="finding-list">
+          <div class="finding-card danger">
+            <h3>1. The Hardest Check in the Benchmark: 14 of 18 Perfume Photos Missed the Lower-Third Liquid Line</h3>
+            <p>Check 2 of <em>After the Rain</em> required <em>"A liquid line is visible in the lower third of the bottle."</em> Across 18 product photos, <strong>14 failed</strong>. Both Nano Banana 2.1 and Nano Banana Pro went 0/3; Flare, Sunburst, Seedream, and Hy passed only 1/3 each. Models overwhelmingly defaulted to commercial fragrance stock framing where bottles sit 40% to 55% full.</p>
+            <p>This check also exposed judge calibration differences: <code>gemini-4-neon</code> voted pass on several ~40% fill lines where both <code>gpt-6.2-sol</code> and <code>claude-opus-5-5</code> independently judged the meniscus clearly above the lower third.</p>
+          </div>
+
+          <div class="finding-card warn">
+            <h3>2. Color Palette Bleed on the Poster: Blue-Ink Moka Pots Instead of Silver</h3>
+            <p><em>Midnight Espresso</em> asked for <em>"warm cream paper with cobalt-blue type"</em> and <em>"a silver moka pot illustration on the right."</em> Five of 18 posters failed Check 2 outright (<code>poster-flare-2</code>, <code>poster-hy-2</code>, <code>poster-hy-3</code>, <code>poster-seedream-1</code>, <code>poster-seedream-3</code>) and <code>poster-sunburst-1</code> split the judges, because the two-color print aesthetic bled cobalt ink across the moka pot instead of rendering metallic silver.</p>
+          </div>
+
+          <div class="finding-card warn">
+            <h3>3. Exact Poster Text &amp; the Tesseract OCR Caveat (39 Pass, 1 Fail, 68 Unresolved out of 108 Lines)</h3>
+            <p>The locked scoring rule requires <strong>both</strong> Tesseract OCR and at least two blind vision judges to match the exact Unicode string (including middot <code>&middot;</code> and en-dash <code>&ndash;</code>). Under that strict rule, 68/108 lines stayed unresolved because Tesseract routinely degraded middots into hyphens (<code>-</code>) or colons (<code>:</code>), flattened en-dashes into ASCII hyphens, split stacked two-line headlines, and completely failed on Hy Image 3.5 Preview's decorative poster typography (2/18 strict OCR passes vs 18/18 blind judge matches).</p>
+            <p>By contrast, blind three-judge transcriptions alone reached &ge;2/3 exact consensus on <strong>18/18 lines for five of six models</strong> and caught one genuine prompt deviation on <code>poster-seedream-3</code>, where Seedream inserted dot leaders (<code>......</code>) on both menu rows. No manual override file was invented; all 18 poster images are inspectable directly in the gallery above.</p>
+            <div class="table-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Expected Unicode String</th>
+                    <th class="num">Strict Pass (OCR + &ge;2 Judges)</th>
+                    <th class="num">Tesseract Exact Match</th>
+                    <th class="num">Blind Judges (&ge;2/3)</th>
+                    <th>Typical Tesseract Failure Mode</th>
+                  </tr>
+                </thead>
+                <tbody id="ocr-audit-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="finding-card">
+            <h3>4. Rubric Design Lesson: Cylindrical Bottles Hide Camera Angle (6/18 Unresolved on Photo Check 6)</h3>
+            <p>Check 6 of <em>After the Rain</em> bundled <em>"Near bottle-height three-quarter view against charcoal; no label, text, hands or props."</em> When models generated faceted rectangular bottles (GPT Image 2.6 Flare and Sunburst, 3/3 each), the three-quarter camera rotation was obvious. When models generated radially symmetric cylindrical bottles (especially Hy Image 3.5 Preview, 0/3 pass with 3 unsure), judges could not tell a straight-on view from a three-quarter angle and properly marked <code>unsure</code>. Future photo rubrics should specify bottle geometry when testing camera angle.</p>
+          </div>
+
+          <div class="finding-card neutral">
+            <h3>5. GMI Cloud Route Health &amp; Operational Quirks</h3>
+            <p>Three models were blocked during pilot checks: <code>Flux2-Dev</code> and <code>Flux2-Klein</code> stayed <code>queued</code> past 350 s (re-verified via <code>get_generation</code>), and <code>wan2.7-image-pro</code> returned <code>Backend error (403)</code> in ~2.4 s. <code>seedream-5.0-pro</code> succeeded 9/9 on T2I but returned <code>Backend error (400)</code> on the edit path.</p>
+            <p>Additionally, 8 active slots initially collided with GMI's dedupe processing window without returning a usable receipt; they were archived separately and cleanly replaced via <code>phase: "corrective"</code> with <code>-corrective</code> nonces. Finally, 8 resumed idempotent calls returned already-completed unique images in 0.7 s to 2.2 s, which is why Section 02 exposes both all-call medians and fresh-only (&ge;3 s) medians.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Methodology, Locked Prompts & Agents -->
+    <section id="methodology" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 07 · Reproducibility &amp; Experimental Protocol</div>
+            <h2>End-to-End Pipeline, Locked Prompts &amp; Blind Agent Setup</h2>
+            <p class="section-desc">
+              The evaluation rubric draws from <a href="https://arxiv.org/abs/2310.11513" target="_blank" rel="noopener">GenEval</a>, <a href="https://arxiv.org/abs/2505.18985" target="_blank" rel="noopener">STRICT</a>, and <a href="https://arxiv.org/abs/2505.11493" target="_blank" rel="noopener">GIE-Bench</a>: decomposing subjective tasks into verifiable binary checks, separating edit execution from preservation, and isolating judges from generator metadata.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pipeline Architecture Diagram SVG -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Six-Stage Benchmark Execution &amp; Blind Evaluation Architecture</h3>
+              <p class="card-subtitle">Single active request per endpoint, explicit seeds where required, SHA-256 blind hashing, and isolated parallel subagent judging.</p>
+            </div>
+          </div>
+          <div id="pipeline-diagram" class="chart-stage"></div>
+        </div>
+
+        <!-- Locked Prompts & Checklists -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Exact Locked Prompts &amp; Numbered Checklists</h3>
+              <p class="card-subtitle">All prompts were frozen before execution. No prompt tuning per model was performed.</p>
+            </div>
+            <div class="tabs" id="prompt-tabs">
+              <button class="tab-btn active" data-prompt="landscape">1. Moonlit Valley</button>
+              <button class="tab-btn" data-prompt="poster">2. Midnight Espresso</button>
+              <button class="tab-btn" data-prompt="photo">3. After the Rain</button>
+              <button class="tab-btn" data-prompt="edit">4. Sunfire to Ice (Edit)</button>
+            </div>
+          </div>
+          <div id="prompt-viewer"></div>
+        </div>
+
+        <!-- Agents & Exact Instructions -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Blind Judge Agents, Dispatcher Command &amp; Handoff Templates</h3>
+              <p class="card-subtitle">Three pinned project subagents launched in parallel per batch by a headless dispatcher with read-only image access. Local filesystem paths are parameterized as placeholders.</p>
+            </div>
+            <div class="tabs" id="agent-tabs">
+              <button class="tab-btn active" data-agent="dispatcher">Headless Dispatcher</button>
+              <button class="tab-btn" data-agent="judge-sol">judge-sol (GPT)</button>
+              <button class="tab-btn" data-agent="judge-neon">judge-neon (Gemini)</button>
+              <button class="tab-btn" data-agent="judge-opus">judge-opus (Claude)</button>
+              <button class="tab-btn" data-agent="handoff-poster">Handoff: Poster</button>
+              <button class="tab-btn" data-agent="handoff-edit">Handoff: Edit</button>
+            </div>
+          </div>
+          <div id="agent-viewer"></div>
+        </div>
+
+        <!-- Inter-Rater Reliability & Judge Calibration -->
+        <div class="two-col">
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Judge Vote Distribution &amp; Calibration (414 Checks)</h3>
+                <p class="card-subtitle">Each judge scored all 69 images (414 checks) independently at medium reasoning effort.</p>
+              </div>
+            </div>
+            <div id="judge-calibration-chart" class="chart-stage"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h3 class="card-title">Inter-Rater Agreement Matrix</h3>
+                <p class="card-subtitle">Unanimous 3/3 agreement reached 345/414 checks (83.3%); pairwise agreement ranged from 87.7% to 89.9%.</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Judge Pair / Panel Metric</th>
+                    <th class="num">Agreed Checks</th>
+                    <th class="num">Agreement Rate</th>
+                  </tr>
+                </thead>
+                <tbody id="agreement-tbody"></tbody>
+              </table>
+            </div>
+            <p class="card-subtitle" style="margin-top:12px">
+              Images over 4 MB (Seedream's native 2K PNGs) were converted to full-dimension quality-96 JPEG judge views so all three models saw identical pixels without transport failures; originals were retained for Tesseract OCR.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Exact Judge Token Usage & Open Data -->
+    <section id="tokens" class="report-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Section 08 · Evaluation Compute &amp; Open Exports</div>
+            <h2>Exact Judge Token Usage &amp; Sanitized Research Data</h2>
+            <p class="section-desc">
+              Exact token counts reconciled across all 12 validated judge batches (7 initial batches plus 5 batches re-run cleanly into an isolated retry log directory, totaling 12 dispatcher runs and 36 blind vision subagent runs with zero double counting).
+            </p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Token Consumption by Agent (12 Validated Batches, 2,078,359 Total I/O Tokens)</h3>
+              <p class="card-subtitle">Combined dispatcher + subagent totals equal batch completion totals exactly. Total wall duration across 12 batches: 1,717.2 s (28.6 min).</p>
+            </div>
+          </div>
+
+          <div id="token-bar-chart" class="chart-stage"></div>
+
+          <div class="legend-row" style="margin-bottom:18px">
+            <span class="legend-item"><span class="legend-rect" style="background:#2563eb"></span> Uncached Input (471,336)</span>
+            <span class="legend-item"><span class="legend-rect" style="background:#0ea5e9"></span> Cache Write (354,908)</span>
+            <span class="legend-item"><span class="legend-rect" style="background:#94a3b8"></span> Cache Read (1,108,445)</span>
+            <span class="legend-item"><span class="legend-rect" style="background:#10b981"></span> Output (143,670)</span>
+            <span class="legend-item"><span class="legend-rect" style="background:#f59e0b"></span> Thinking / Reasoning (27,711)</span>
+          </div>
+
+          <div class="table-wrap" style="margin-bottom:16px">
+            <table>
+              <thead>
+                <tr>
+                  <th>Agent</th>
+                  <th>Role</th>
+                  <th>Model (Effort)</th>
+                  <th class="num">Sessions</th>
+                  <th class="num">Uncached Input</th>
+                  <th class="num">Cache Write</th>
+                  <th class="num">Cache Read</th>
+                  <th class="num">Output</th>
+                  <th class="num">Thinking</th>
+                  <th class="num">Total I/O</th>
+                </tr>
+              </thead>
+              <tbody id="agent-tokens-tbody"></tbody>
+            </table>
+          </div>
+
+          <details class="ledger">
+            <summary>Per-Batch Token &amp; Runtime Breakdown (All 12 Validated Batches)</summary>
+            <div class="table-wrap" style="border:none;border-radius:0">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Batch</th>
+                    <th>Prompt</th>
+                    <th class="num">Images</th>
+                    <th>Log Source</th>
+                    <th class="num">Wall Time</th>
+                    <th class="num">Uncached In</th>
+                    <th class="num">Cache Write</th>
+                    <th class="num">Cache Read</th>
+                    <th class="num">Output</th>
+                    <th class="num">Thinking</th>
+                    <th class="num">Total I/O</th>
+                  </tr>
+                </thead>
+                <tbody id="batch-tokens-tbody"></tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+
+        <!-- Open Data Exports -->
+        <div class="card" id="data-exports">
+          <div class="card-header">
+            <div>
+              <h3 class="card-title">Sanitized Open Data Exports</h3>
+              <p class="card-subtitle">All private paths, session IDs, request UUIDs, signed upload URLs, internal credit counters, and supplied reference artwork have been stripped.</p>
+            </div>
+          </div>
+          <div class="export-grid">
+            <a class="export-card" href="./data/benchmark-summary.json" download>
+              <span class="export-name">benchmark-summary.json</span>
+              <span class="export-desc">Full model roster, per-test scores, 24-check matrix, OCR audit, judge panel stats, and agent prompts.</span>
+            </a>
+            <a class="export-card" href="./data/per-image-scores.json" download>
+              <span class="export-name">per-image-scores.json</span>
+              <span class="export-desc">All 69 scored records with consensus checks, individual judge votes, evidence phrases, and latencies.</span>
+            </a>
+            <a class="export-card" href="./data/judge-tokens.json" download>
+              <span class="export-name">judge-tokens.json</span>
+              <span class="export-desc">Exact non-double-counted token usage across all 4 agents and all 12 validated evaluation batches.</span>
+            </a>
+            <a class="export-card" href="./data/model-roster.csv" download>
+              <span class="export-name">model-roster.csv</span>
+              <span class="export-desc">Flat spreadsheet-ready CSV scorecard with pass rates, latencies, and GMI list prices for all 9 models.</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="report-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>About This Technical Report</h4>
+          <p>
+            Run-01 evaluates checklist compliance on four locked prompts routed through GMI Cloud. All 69 originals were SHA-256 verified, blindly hashed before evaluation, and scored by three independent pinned vision judges with 207/207 valid reviews and zero schema errors.
+          </p>
+          <p>
+            Public hygiene check: no API keys, signed URLs, local filesystem paths, session identifiers, GMI request UUIDs, internal credit figures, or third-party reference artwork are included in this repository.
+          </p>
+        </div>
+        <div>
+          <h4>Methodological References</h4>
+          <ul>
+            <li><a href="https://arxiv.org/abs/2310.11513" target="_blank" rel="noopener">GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment (arXiv:2310.11513)</a></li>
+            <li><a href="https://arxiv.org/abs/2505.18985" target="_blank" rel="noopener">STRICT: Structured Rubrics for Visual Instruction Compliance Testing (arXiv:2505.18985)</a></li>
+            <li><a href="https://arxiv.org/abs/2505.11493" target="_blank" rel="noopener">GIE-Bench: Fine-Grained Image Editing Evaluation (arXiv:2505.11493)</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Tooltip for Interactive SVG Charts -->
+  <div id="chart-tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- Lightbox Modal for Gallery Image Inspection -->
+  <div class="modal-backdrop" id="image-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <div class="modal-panel" id="modal-panel"></div>
+    </div>
+  </div>
+
+  <script src="./data/report-data.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

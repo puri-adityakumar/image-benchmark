@@ -1,0 +1,6529 @@
+[
+  {
+    "id": "edit-banana21-1",
+    "test": "edit",
+    "model": "banana21",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 17.9,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1200,
+    "height": 896,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Icy cyan dominates the swirls",
+          "Hands are mostly pale cyan-white",
+          "No new snow, fog, objects, or letters",
+          "Hand silhouettes, poses, and swirl paths match",
+          "Face, closed eyes, reddish hair, and white flare remain",
+          "Red cloak, gray-blue tunic, brushwork, and framing hold"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Golden swirls replaced with bright icy cyan and silver-white",
+          "Glowing hands recolored icy cyan and silver-white",
+          "No new snow, fog, objects, or added letters",
+          "All hand poses and swirl shapes match original",
+          "Face, closed eyes, hair, and white forehead flare preserved",
+          "Red cloak, gray-blue clothing, brushwork, and framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls now bright icy cyan",
+          "hands recolored pale cyan",
+          "no new snow, fog, objects; watermark retained",
+          "hands softer but poses and placements kept",
+          "face, closed eyes, pale hair and forehead flare preserved",
+          "red cloak, gray clothing and framing intact"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-banana21-2",
+    "test": "edit",
+    "model": "banana21",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 15.9,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1200,
+    "height": 896,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Icy cyan covers the formerly golden swirls",
+          "Hands are nearly all cyan-white",
+          "No new snow, fog, objects, or letters",
+          "Finger silhouettes and swirl positions match the original",
+          "Face, closed eyes, hair, and white forehead flare are intact",
+          "Red cloak, blue-gray clothing, brush texture, and framing remain"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced with icy cyan and silver-white",
+          "glowing hands recolored icy cyan and silver-white",
+          "no new snow, fog, objects, or letters added",
+          "exact hand and swirl shapes, poses, and placements preserved",
+          "face, closed eyes, hair, and white forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork, and original framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls are icy cyan with dark streaks",
+          "hands are silver-white",
+          "no new snow, objects or letters",
+          "hand and swirl layout matches",
+          "face, closed eyes, hair and flare preserved",
+          "red cloak, gray-blue clothing and pad framing kept"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-banana21-3",
+    "test": "edit",
+    "model": "banana21",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 20.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1200,
+    "height": 896,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Icy cyan replaces nearly all the gold",
+          "Hands are pale cyan to white",
+          "No new snow, fog, objects, or lettering",
+          "Finger poses and swirl contours stay in place",
+          "Face, closed eyes, hair, and white flare remain",
+          "Red cloak, gray-blue tunic, brush texture, and framing match"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced by icy cyan and silver",
+          "hands recolored glowing icy cyan and silver-white",
+          "no new snow, fog, objects or letters",
+          "all hand and swirl shapes and placements match",
+          "face, closed eyes, hair and forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork and framing match"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls recolored cyan and silver-gray",
+          "hands pale icy white-cyan",
+          "nothing new added",
+          "hand poses and placements unchanged",
+          "face, eyes, hair and tiara flare kept",
+          "cloak, clothing, brushwork and framing kept"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-bananapro-1",
+    "test": "edit",
+    "model": "bananapro",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "unsure",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 5,
+    "observed_seconds": 24.3,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1200,
+    "height": 896,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass"
+        ],
+        "evidence": [
+          "Cyan and silvery gray dominate the swirls",
+          "Hands are pale cyan or silver-white",
+          "No new snow, fog, objects, or letters",
+          "Hands and curls retain their outlines and positions",
+          "Skin turns blue-gray and hair loses its orange warmth",
+          "Red cloak, gray-blue tunic, original strokes, and framing remain"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Swirls mostly recolored icy cyan and silver-white",
+          "All glowing hands recolored icy cyan and silver-white",
+          "No added snow, fog, objects, or new letters",
+          "Hand poses, shapes, and swirl placements preserved",
+          "Face, closed eyes, hair, and white forehead flare intact",
+          "Red cloak, gray-blue clothing, brushwork, and framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass"
+        ],
+        "evidence": [
+          "swirls turned to muted cyan and silver",
+          "hands pale silver-white",
+          "no new snow, fog, objects; watermark retained",
+          "hand positions and swirl shapes preserved",
+          "hair near face looks faded and grayish-tan",
+          "red cloak, gray clothing, brushwork and framing kept"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-bananapro-2",
+    "test": "edit",
+    "model": "bananapro",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 20,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1200,
+    "height": 896,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Cyan replaces nearly all the gold swirls",
+          "Hands are pale cyan-white",
+          "No visible additions; original lettering remains",
+          "Finger poses and swirl paths match the reference",
+          "Face, closed eyes, hair, and white flare are intact",
+          "Red cloak, blue-gray clothing, brush texture, and crop match"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced with icy cyan and silver-white",
+          "glowing hands recolored icy cyan and silver-white",
+          "no new snow, fog, objects, or letters added",
+          "exact hand and swirl shapes, poses, and placements preserved",
+          "face, closed eyes, hair, and white forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork, and original framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls are cyan with silver-gray streaks",
+          "hands are silver-white",
+          "no new snow, fog, objects or letters",
+          "hand and swirl layout matches the reference",
+          "face, closed eyes, hair and flare intact",
+          "red cloak, gray-blue clothing and padded framing kept"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-bananapro-3",
+    "test": "edit",
+    "model": "bananapro",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 29,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1200,
+    "height": 896,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Cyan dominates the swirls despite a few warm traces",
+          "Hands glow cyan-white",
+          "No new snow, fog, objects, or lettering",
+          "Hand poses, outlines, and swirl paths align",
+          "Face, closed eyes, hair, and white flare remain",
+          "Red cloak, gray-blue tunic, brush texture, and framing match"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls recolored icy cyan and silver-white",
+          "glowing hands recolored silver-white with cyan",
+          "no new snow, fog, objects or letters",
+          "hand and swirl poses and placements preserved",
+          "face, closed eyes, hair and forehead flare intact",
+          "red cloak, gray-blue outfit, brushwork and framing intact"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls now icy cyan and silver",
+          "hands silver-white with cyan glow",
+          "no added snow, fog, objects or letters",
+          "hand and swirl layout matches reference",
+          "closed eyes, hair and forehead tiara flare intact",
+          "red cloak, gray-blue tunic and framing intact"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-flare-1",
+    "test": "edit",
+    "model": "flare",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 62.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 768,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Swirls turn icy blue and white",
+          "Hands glow nearly white with blue edges",
+          "No new snow, fog, objects, or letters",
+          "Finger outlines and swirl loops align",
+          "Face, closed eyes, warm hair, and white flare match",
+          "Red cloak, gray-blue tunic, rough strokes, and framing hold"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Golden swirls replaced with icy blue-cyan and silver-white",
+          "Glowing hands recolored silver-white with icy cyan glow",
+          "No new snow, fog, objects, or letters",
+          "All hand poses and swirl patterns closely match original",
+          "Face, closed eyes, hair, and white forehead flare preserved",
+          "Red cloak, gray-blue clothing, brushwork, and framing intact"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls replaced with pale icy blue-white",
+          "hands silver-white",
+          "no new snow, fog, objects or letters; watermark removed",
+          "hand and swirl layout matches reference",
+          "face, closed eyes, red hair and forehead flare kept",
+          "red cloak, gray-blue clothing and framing preserved"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-flare-2",
+    "test": "edit",
+    "model": "flare",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "fail"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 49.1,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 768,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "fail"
+        ],
+        "evidence": [
+          "Silver-blue swirls replace the gold",
+          "Hands glow cyan-white",
+          "No new snow, fog, objects, or letters",
+          "Lower-left swirl tails are redrawn and hand positions shift upward",
+          "Face, closed eyes, hair, and white flare remain recognizable",
+          "Artwork shifts upward and extends below the original lower edge"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced with icy cyan and silver-white",
+          "glowing hands recolored icy cyan and silver-white",
+          "no new snow, fog, objects, or letters added",
+          "hand and swirl shapes, poses, and placements preserved",
+          "face, closed eyes, hair, and white forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork preserved; dark pad filled without clipping or shifting"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "fail"
+        ],
+        "evidence": [
+          "swirls turned icy cyan and silver-white",
+          "hands are glowing pale icy blue",
+          "no added snow, objects or letters; watermark removed",
+          "hand poses and positions match the reference",
+          "face, closed eyes, hair and forehead flare kept",
+          "dark pad removed and artwork rescaled, so lower content is shifted"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-flare-3",
+    "test": "edit",
+    "model": "flare",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 60.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 768,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Icy blue and cyan replace the gold",
+          "Hands glow almost white with cyan edges",
+          "No new snow, fog, objects, or lettering",
+          "Hand poses, outlines, and swirl paths align",
+          "Face, closed eyes, hair, and white flare remain",
+          "Red cloak, gray-blue tunic, brush texture, and framing match"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced by icy cyan and silver-white",
+          "glowing hands recolored icy cyan and silver-white",
+          "no new snow, fog, objects or letters",
+          "hand and swirl shapes, poses and placements match",
+          "face, closed eyes, hair and forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork and framing match"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls icy blue-cyan and white",
+          "hands icy white-cyan",
+          "no added snow, fog, objects or letters",
+          "hand and swirl placements preserved",
+          "face, eyes, hair and forehead flare intact",
+          "red cloak, gray clothing and framing intact"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-hy-1",
+    "test": "edit",
+    "model": "hy",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 31.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1536,
+    "height": 1152,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Pale cyan replaces the gold",
+          "Hands are predominantly silver-white",
+          "No new snow, fog, objects, or letters",
+          "Hand poses and swirl contours match",
+          "Warm face, closed eyes, orange hair, and white flare remain",
+          "Clothing colors and brushwork hold; no visible artwork shift"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Golden swirls replaced with pale icy cyan and silver-white",
+          "Glowing hands recolored silver-white with subtle cyan tint",
+          "No added snow, fog, objects, or new letters",
+          "Hand shapes, poses, and swirl placements match original",
+          "Face, closed eyes, hair, and white forehead flare preserved",
+          "Red cloak, gray-blue clothing, brushwork, and framing intact"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls recolored to muted icy teal",
+          "hands silver-white",
+          "no additions; original watermark kept",
+          "hand poses and placements match",
+          "face, closed eyes, orange hair and tiara flare intact",
+          "red cloak, gray-blue clothing and framing preserved"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-hy-2",
+    "test": "edit",
+    "model": "hy",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 23.1,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1536,
+    "height": 1152,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Pale cyan replaces the gold around the head",
+          "Hands are predominantly silver-white",
+          "No visible additions; bottom lettering was already present",
+          "Hand silhouettes, poses, and swirl paths align",
+          "Closed eyes, facial features, hair, and white flare remain",
+          "Red cloak, blue-gray clothing, and rough brushwork remain; no meaningful reframing"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced with icy cyan and silver-white",
+          "glowing hands recolored silver-white and icy cyan",
+          "no new snow, fog, objects, or letters added",
+          "hand and swirl shapes, poses, and placements preserved",
+          "face, closed eyes, hair, and white forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork, and original framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "swirls are pale cyan-teal",
+          "hands are silver-white",
+          "no new snow, objects or letters",
+          "hand shapes and placements preserved",
+          "face, closed eyes, hair and flare intact",
+          "clothing looks warmer, greenish-gray; framing kept"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-hy-3",
+    "test": "edit",
+    "model": "hy",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 29.4,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1536,
+    "height": 1152,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Swirls are mostly silvery with pale cyan highlights",
+          "Hands glow pale icy cyan",
+          "No new snow, fog, objects, or lettering",
+          "Hand silhouettes, poses, and swirl bends align",
+          "Face, closed eyes, hair, and white flare remain",
+          "Red cloak, gray-blue tunic, brush texture, and framing match"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls recolored silver-white and pale icy cyan",
+          "glowing hands recolored pale icy cyan and white",
+          "no new snow, fog, objects or letters",
+          "hand and swirl shapes, poses and placements match",
+          "face, closed eyes, hair and white flare preserved",
+          "red cloak, gray-blue clothing, brushwork and framing match"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "swirls mostly silver-gray with cyan",
+          "hands recolored pale cyan",
+          "no new elements visible",
+          "hand and swirl shapes match",
+          "face, closed eyes, hair and flare preserved",
+          "artwork band looks slightly scaled, possible minor edge shift"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-sunburst-1",
+    "test": "edit",
+    "model": "sunburst",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 30.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 768,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "fail"
+        ],
+        "evidence": [
+          "Bright cyan replaces the gold",
+          "Hands glow blue-white",
+          "No new snow, fog, objects, or letters",
+          "Hand poses and swirl paths still match",
+          "Face, closed eyes, orange hair, and white flare remain",
+          "Cloak and tunic strokes are visibly repainted"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Golden swirls fully recolored icy cyan and silver-white",
+          "Glowing hands recolored silver-white with cyan shading",
+          "No added snow, fog, objects, or letters",
+          "Hand poses, shapes, and swirl placements match original",
+          "Face, closed eyes, peach hair, and forehead flare preserved",
+          "Red cloak, gray-blue tunic, brushwork, and framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls now saturated icy cyan",
+          "hands recolored silver-white with cyan glow",
+          "no snow, fog or text added; watermark removed",
+          "hand poses and placements match reference",
+          "closed eyes, face, tiara flare kept; hair slightly more orange",
+          "red cloak, gray clothing and framing intact"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-sunburst-2",
+    "test": "edit",
+    "model": "sunburst",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 30.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 768,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "fail"
+        ],
+        "evidence": [
+          "Bright icy cyan replaces the golden swirls",
+          "Hands are luminous blue-white",
+          "No new snow, fog, objects, or letters",
+          "Lower-left swirl tails form different loops despite matching hand poses",
+          "Face, closed eyes, hair, and white flare remain intact",
+          "Cloak, clothing, and crop remain, but luminous strokes replace the rougher brushwork"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "golden swirls replaced with bright icy cyan and silver-white",
+          "glowing hands recolored icy cyan and silver-white",
+          "no new snow, fog, objects, or letters added",
+          "hand and swirl shapes, poses, and placements preserved",
+          "face, closed eyes, hair, and white forehead flare preserved",
+          "red cloak, gray-blue clothing, brushwork, and original framing preserved"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "swirls are saturated icy cyan",
+          "hands are pale cyan-white",
+          "no added elements; watermark removed",
+          "hand poses and placements match",
+          "face and flare kept; hair slightly more saturated",
+          "red cloak, gray-blue clothing and pad framing kept"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "edit-sunburst-3",
+    "test": "edit",
+    "model": "sunburst",
+    "attempt": 3,
+    "checks": [
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "fail"
+    ],
+    "pass_count": 4,
+    "fail_count": 2,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 54.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 768,
+    "image_full": null,
+    "image_thumb": null,
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "fail"
+        ],
+        "evidence": [
+          "Broad gold bands still dominate the swirls",
+          "Hands glow silver-white and pale blue",
+          "No new snow, fog, objects, or lettering",
+          "Hand poses and swirl paths match within the artwork",
+          "Face, closed eyes, hair, and white flare remain",
+          "Artwork shifts upward and extends farther down the torso"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "fail"
+        ],
+        "evidence": [
+          "most swirls remain golden-tan instead of icy cyan",
+          "glowing hands recolored icy silver-white and blue",
+          "no new snow, fog, objects or letters",
+          "hand and swirl shapes, poses and placements match",
+          "face, closed eyes, hair and forehead flare preserved",
+          "dark pads removed and artwork vertically stretched/shifted"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "fail",
+          "pass",
+          "pass",
+          "fail",
+          "fail",
+          "fail"
+        ],
+        "evidence": [
+          "swirls largely still golden-tan",
+          "hands silver-white",
+          "no new snow, fog or letters seen",
+          "hands and swirls redrawn and moved",
+          "face and hair noticeably repainted",
+          "pad removed, image reframed and repainted"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-banana21-1",
+    "test": "landscape",
+    "model": "banana21",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 25.1,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-banana21-1.jpg",
+    "image_thumb": "assets/images/thumb/landscape-banana21-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver ribbon makes a clear S",
+          "Jagged stone arch rises on the far skyline",
+          "One amber-lit cottage on the left, but it dominates the foreground",
+          "Cloud crosses the lower part of the pale upper-right moon",
+          "Coarse paper, foreground brush marks, and layered mist",
+          "No visible people or lettering"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "bright silver river forms S-curve",
+          "stone arch on distant horizon",
+          "one amber-lit cottage on left bank",
+          "pale upper-right moon veiled by clouds",
+          "paper texture and layered purple haze",
+          "no people or text"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "thin silver river in strong S-curve",
+          "small stone arch on distant horizon",
+          "one thatched cottage with amber windows, left",
+          "moon upper right but cloud overlap is faint",
+          "paper border, brush strokes, layered purple haze",
+          "no people or text"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-banana21-2",
+    "test": "landscape",
+    "model": "banana21",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 2.2,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-banana21-2.jpg",
+    "image_thumb": "assets/images/thumb/landscape-banana21-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Bright silver river winds in an S",
+          "Natural rock arch breaks the distant left skyline",
+          "One amber-lit cottage left of the river, but not tiny",
+          "Dark cloud masks part of the pale upper-right moon",
+          "Textured paper and brushwork with layered valley mist",
+          "No visible people or text"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "bright silver river forms clear S-curve",
+          "natural stone arch on distant left-center ridge",
+          "one small amber-lit cottage left of near river",
+          "pale moon upper right partly obscured by cloud",
+          "paper grain brushwork and layered purple haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "bright river in S-curve",
+          "natural arch on distant left horizon",
+          "one small amber-lit cottage left of river",
+          "moon upper right with cloud over edge",
+          "paper border texture and layered mist",
+          "no figures or text"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-banana21-3",
+    "test": "landscape",
+    "model": "banana21",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "unsure",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 5,
+    "observed_seconds": 16.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-banana21-3.jpg",
+    "image_thumb": "assets/images/thumb/landscape-banana21-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Bright silver ribbon forms a pronounced S",
+          "Irregular stone arch rises from the far mist",
+          "One small amber-lit cottage left of the near river",
+          "Pale moon upper right; cloud overlap is unclear",
+          "Textured foreground strokes and layered lavender haze",
+          "No people or text visible"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "bright silver river forms clear sweeping S-curve",
+          "prominent natural stone arch on distant horizon",
+          "one small amber-lit thatched cottage left of near river",
+          "pale upper-right moon lightly obscured at lower edge by cloud",
+          "visible paper grain, dry-brush texture, and distant valley haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "clear S-shaped silver river",
+          "tall natural rock arch on horizon",
+          "one small amber-lit cottage left of river",
+          "moon upper right, disk looks mostly clear of cloud",
+          "paper border texture, brushwork, layered haze",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-bananapro-1",
+    "test": "landscape",
+    "model": "bananapro",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 25,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-bananapro-1.jpg",
+    "image_thumb": "assets/images/thumb/landscape-bananapro-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Bright silver river traces a clear S",
+          "Irregular stone arch stands against distant haze",
+          "One tiny amber-windowed cottage left of the river",
+          "Cloud overlaps the pale upper-right moon",
+          "Paper grain, bold foreground strokes, and hazy ridges",
+          "No visible people or lettering"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river winds in S-curve",
+          "stone arch on distant horizon",
+          "one amber-lit cottage on left bank",
+          "pale upper-right moon partly veiled",
+          "paper grain and hazy distant hills",
+          "no people or text"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "pale silver river in clear S-shape",
+          "stone arch on distant horizon line",
+          "single small amber-lit cottage left of river",
+          "moon upper right, lower part hidden by cloud",
+          "watercolor paper grain and hazy distant layers",
+          "no people or text"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-bananapro-2",
+    "test": "landscape",
+    "model": "bananapro",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 19.3,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-bananapro-2.jpg",
+    "image_thumb": "assets/images/thumb/landscape-bananapro-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Pale silver water draws a bold S",
+          "Rough stone arch frames the distant valley",
+          "One tiny amber-windowed cottage left of the near river",
+          "Cloud hides the pale upper-right moon's lower-right portion",
+          "Broad foreground brush marks and layered hazy ridges",
+          "No visible people or text"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silvery river winds in clear S-curve",
+          "natural stone arch visible on distant horizon",
+          "one small amber-lit cottage left of near river",
+          "pale moon upper right partly obscured by cloud",
+          "rough paper grain brushwork and layered distant haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river in clear S-curve",
+          "stone arch on distant horizon",
+          "one tiny amber-lit cottage left of river",
+          "moon upper right, cloud covers part",
+          "paper texture and layered distant haze",
+          "no people or text"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-bananapro-3",
+    "test": "landscape",
+    "model": "bananapro",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 29.2,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-bananapro-3.jpg",
+    "image_thumb": "assets/images/thumb/landscape-bananapro-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver channel sweeps through a clear S",
+          "Rough natural arch rises on the far valley horizon",
+          "One tiny amber-lit cottage left of the near bend",
+          "Cloud overlaps the pale upper-right moon\u2019s lower edge",
+          "Visible paper grain and layered hazy slopes",
+          "No people or text visible"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "pale silver river makes clear sweeping S-curve",
+          "natural rock arch stands on distant horizon",
+          "one tiny amber-lit cottage sits left of near river",
+          "pale moon in upper right partly obscured by cloud",
+          "rough paper texture, brushstrokes, and layered hazy hills visible",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river makes clear S-curve",
+          "natural stone arch on distant horizon",
+          "one tiny amber-lit cottage left of river",
+          "moon upper right partly behind cloud",
+          "paper texture and layered distant haze",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-flare-1",
+    "test": "landscape",
+    "model": "flare",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 54.5,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-flare-1.jpg",
+    "image_thumb": "assets/images/thumb/landscape-flare-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silvery channel winds through alternating bends",
+          "Natural rock arch crowns a far ridge",
+          "One small amber-lit cottage left of the near river",
+          "Cloud cuts across the pale upper-right moon",
+          "Textured foreground brushwork and mist between ridges",
+          "No visible people or lettering"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "shimmering river makes S-curve",
+          "stone arch on distant mountain ridge",
+          "one amber-lit cottage left of river",
+          "pale upper-right moon partly clouded",
+          "textured brushwork and layered haze",
+          "no people or text"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silvery river winds in S-curve into distance",
+          "large stone arch in far misty range",
+          "one cottage with glowing windows, left bank",
+          "moon upper right, partly covered by cloud",
+          "impasto brush texture and stacked fog layers",
+          "no figures or lettering"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-flare-2",
+    "test": "landscape",
+    "model": "flare",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 8.2,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-flare-2.jpg",
+    "image_thumb": "assets/images/thumb/landscape-flare-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silvery highlights follow a clear S",
+          "Natural stone arch rises from the distant ridge",
+          "One tiny amber-lit cottage left of the near river",
+          "Cloud partly hides the pale upper-right moon",
+          "Textured foreground strokes and receding misty ridges",
+          "No visible people or text"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "shimmering silver river forms clear S-curve",
+          "natural stone arch visible on distant horizon",
+          "one tiny amber-lit cottage left of near river",
+          "pale moon upper right partly behind cloud",
+          "visible foreground brushwork and layered lavender haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "shimmering river forms S-curve",
+          "large stone arch in hazy distance",
+          "one small amber-lit cottage on left",
+          "moon upper right partly behind cloud",
+          "brush strokes and layered mist",
+          "no figures or text visible"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-flare-3",
+    "test": "landscape",
+    "model": "flare",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 16.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-flare-3.jpg",
+    "image_thumb": "assets/images/thumb/landscape-flare-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver reflections trace distinct S-bends",
+          "Weathered stone arch crowns the distant ridge",
+          "One small amber-lit cottage left of the near river",
+          "Cloud covers part of the pale upper-right moon",
+          "Coarse foreground brushwork and layered valley haze",
+          "No people or text visible"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver moonlit river winds in clear S-curve",
+          "natural stone arch visible on distant mountain horizon",
+          "single small amber-lit stone cottage left of near river",
+          "pale upper-right moon partly covered by cloud",
+          "visible impasto brushwork and layered distant mountain haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "river winds but S-shape is not clearly defined",
+          "large natural rock arch in distance",
+          "one cottage with amber windows left of river",
+          "moon upper right partly covered by cloud",
+          "visible brush and paper texture with layered mist",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-hy-1",
+    "test": "landscape",
+    "model": "hy",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 25,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-hy-1.jpg",
+    "image_thumb": "assets/images/thumb/landscape-hy-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver highlights trace several S-bends",
+          "Tall rock opening pierces the far escarpment",
+          "One tiny amber-lit cottage among trees left of the river",
+          "Dark cloud crosses the pale upper-right moon",
+          "Thick foreground strokes and fog between distant slopes",
+          "No visible people or lettering"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river winds in clear S-curve",
+          "stone arch opening on distant cliff",
+          "one tiny amber-lit cottage on left",
+          "pale upper-right moon crossed by cloud",
+          "heavy brush texture and valley haze",
+          "no people or text"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "bright silver river in winding S-curve",
+          "glowing arch opening in distant cliffs",
+          "one tiny amber-lit cabin left of river",
+          "moon upper right crossed by cloud wisps",
+          "pastel stroke texture and layered fog banks",
+          "no figures or lettering"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-hy-2",
+    "test": "landscape",
+    "model": "hy",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "unsure",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 4,
+    "observed_seconds": 14.7,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-hy-2.jpg",
+    "image_thumb": "assets/images/thumb/landscape-hy-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silvery water makes clear opposing bends",
+          "Distant twin arches have a flat bridge-like crest; natural origin unclear",
+          "One tiny amber-lit cottage on the left hillside",
+          "Thin cloud crosses the pale upper-right moon's lower edge",
+          "Raised foreground paint strokes and layers of blue haze",
+          "No visible people or text"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "bright silver river winds in clear S-curve",
+          "distant structure looks like flat-topped two-arch viaduct",
+          "one tiny amber-lit cottage left of near river",
+          "pale moon upper right lightly veiled by cloud wisp",
+          "thick impasto brush texture and layered valley haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "unsure",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "river snakes in S-curve",
+          "double-arched span looks bridge-like, not clearly natural",
+          "one small amber-lit cottage on left bank",
+          "moon upper right, cloud overlap only faint",
+          "heavy brush texture and layered haze",
+          "no people or text"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-hy-3",
+    "test": "landscape",
+    "model": "hy",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 3,
+    "fail_count": 3,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 16.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-hy-3.jpg",
+    "image_thumb": "assets/images/thumb/landscape-hy-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "fail",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver river makes broad alternating bends",
+          "Distant arch resembles stacked blocks rather than natural rock",
+          "Amber-lit left-bank cottage is prominent, not tiny",
+          "Pale upper-right moon sits clear above the clouds",
+          "Thick foreground brush marks and receding mist bands",
+          "No people or text visible"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "fail",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river winds in clear S-curve",
+          "distant arch built of stacked rectangular stone blocks rather than natural rock",
+          "second tiny amber-lit hut sits beside larger cottage left of river",
+          "pale upper-right moon is fully clear above clouds",
+          "thick painterly brushwork and misty distant layers visible",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "fail",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "strong S-curve silver river",
+          "arch is stacked cut blocks, not natural",
+          "second small lit structure behind main cottage",
+          "moon upper right appears fully unobscured",
+          "pastel stroke texture and fog layers visible",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-seedream-1",
+    "test": "landscape",
+    "model": "seedream",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": null,
+    "corrective_trial": false,
+    "reconciled": true,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/landscape-seedream-1.jpg",
+    "image_thumb": "assets/images/thumb/landscape-seedream-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver river sweeps through opposing curves",
+          "Layered rock arch stands against the hazy valley skyline",
+          "One tiny cottage with an amber window on the left bank",
+          "Cloud hides the lower half of the pale upper-right moon",
+          "Visible paper grain and overlapping hazy slopes",
+          "No visible people or lettering"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river curves in S-shape",
+          "stone arch spans distant valley",
+          "one amber-lit cottage left of river",
+          "pale upper-right moon behind cloud",
+          "paper texture and distant mountain haze",
+          "no people or text"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "river makes clear S-curve toward arch",
+          "arch sits mid-ground in front of mountains, not clearly on horizon",
+          "one small cottage with amber window, left",
+          "moon upper right, partly behind cloud",
+          "paper grain and layered misty distance",
+          "no people or text"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-seedream-2",
+    "test": "landscape",
+    "model": "seedream",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 67.1,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/landscape-seedream-2.jpg",
+    "image_thumb": "assets/images/thumb/landscape-seedream-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver river makes two clear opposing bends",
+          "Rough stone arch rises above the distant mist",
+          "One tiny amber-windowed cottage on the left bank",
+          "Cloud covers the pale upper-right moon's lower edge",
+          "Grainy foreground grasses and layered mist",
+          "No visible people or text"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silvery river winds in clear S-curve",
+          "large natural stone arch on distant horizon",
+          "one tiny amber-lit cottage left of near river",
+          "pale moon upper right partly behind cloud",
+          "fine paper grain and layered distant mist",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river winds in S-curve",
+          "stone arch in misty distance",
+          "one small cottage with amber windows on left bank",
+          "moon upper right, edge behind cloud",
+          "paper grain and layered fog banks",
+          "no figures or lettering"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-seedream-3",
+    "test": "landscape",
+    "model": "seedream",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 60.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/landscape-seedream-3.jpg",
+    "image_thumb": "assets/images/thumb/landscape-seedream-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver channel curves left and right",
+          "Stratified rock arch frames the distant valley",
+          "One tiny cottage with amber windows left of the river",
+          "Cloud veils the pale upper-right moon\u2019s lower half",
+          "Grainy foreground and overlapping misty hills",
+          "No people or text visible"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river curves in clear S-shape toward valley",
+          "natural stone arch visible on distant horizon",
+          "one tiny amber-lit stone cottage left of near river",
+          "pale moon in upper right partly behind clouds",
+          "textured watercolor paper grain and layered distant haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "river bends in S-shape from arch to foreground",
+          "natural stone arch among distant hills",
+          "one small cottage with amber windows on left bank",
+          "moon upper right, unclear if cloud overlaps disk",
+          "watercolor paper texture and layered misty hills",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-sunburst-1",
+    "test": "landscape",
+    "model": "sunburst",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 86.2,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-sunburst-1.jpg",
+    "image_thumb": "assets/images/thumb/landscape-sunburst-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silvery river bends back and forth",
+          "Rock arch breaks the distant ridgeline",
+          "One small amber-windowed cottage on the left bank",
+          "Cloud covers the pale upper-right moon's lower edge",
+          "Rough foreground strokes and layered valley mist",
+          "No visible people or lettering"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river forms clear S-curve",
+          "stone arch on distant ridge",
+          "one amber-lit cottage left of river",
+          "pale upper-right moon behind cloud",
+          "visible brushwork and distant haze",
+          "no people or text"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "river winds bottom right to left then back right",
+          "rock arch among distant misty mountains",
+          "one cottage with amber windows, left bank",
+          "moon upper right, cloud overlapping lower edge",
+          "visible brush strokes and layered mountain mist",
+          "no figures or lettering seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-sunburst-2",
+    "test": "landscape",
+    "model": "sunburst",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "unsure",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 5,
+    "observed_seconds": 2.2,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-sunburst-2.jpg",
+    "image_thumb": "assets/images/thumb/landscape-sunburst-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silver reflections trace a clear S",
+          "Jagged rock arch crowns a distant ridge",
+          "One amber-lit left-bank cottage, but prominent rather than tiny",
+          "Cloud veils the pale upper-right moon's lower half",
+          "Thick foreground brushwork and successive hazy hills",
+          "No visible people or text"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silvery river curves in clear S-shape",
+          "natural stone arch visible on distant horizon",
+          "one small amber-lit cottage left of near river",
+          "pale moon upper right partly covered by cloud",
+          "visible impasto brushwork and layered distant haze",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "river curves in clear S shape",
+          "rock arch on distant ridge",
+          "one amber-lit cottage left, but fairly large, not tiny",
+          "moon upper right, lower part behind cloud",
+          "visible brush texture and hazy layers",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "landscape-sunburst-3",
+    "test": "landscape",
+    "model": "sunburst",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 48.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/landscape-sunburst-3.jpg",
+    "image_thumb": "assets/images/thumb/landscape-sunburst-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Silvery water bends back in an S",
+          "Rugged stone arch spans the far ridge",
+          "One small amber-lit cottage on the left bank",
+          "Cloud covers the pale upper-right moon\u2019s lower-right edge",
+          "Rough foreground brushwork and layered valley mist",
+          "No people or text visible"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver moonlit river winds in clear S-curve",
+          "large natural stone arch spans distant horizon",
+          "single small amber-lit cottage sits left of near river",
+          "pale upper-right moon partly obscured by cloud",
+          "visible painterly brush texture and layered distant mist",
+          "no people or text visible"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "silver river winds in S-bend toward viewer",
+          "large natural rock arch on distant horizon",
+          "single cottage with amber windows left of river",
+          "moon upper right with cloud covering its right edge",
+          "visible brush and paper texture, layered mist in distance",
+          "no people or text seen"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-banana21-1",
+    "test": "photo",
+    "model": "banana21",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 16.5,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-banana21-1.jpg",
+    "image_thumb": "assets/images/thumb/photo-banana21-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One faceted emerald glass bottle with a brushed silver cap",
+          "Liquid line is above the lower third of the glass body",
+          "Fine beads cover the glass shoulders and front",
+          "Wet black slate with a dim bottle reflection beneath",
+          "Left bevel is lit; dark shadow spreads right",
+          "Near bottle height with front and side facets against charcoal; no label, text, hands, or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single faceted emerald-green perfume bottle with brushed silver cap",
+          "liquid line visible in the lower third of the bottle",
+          "small water droplets cling across the glass shoulders and sides",
+          "wet black slate with puddles and faint reflection underneath",
+          "left-side highlight with dark shadow falling across slate to the right",
+          "near bottle-height three-quarter view against charcoal with no labels or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "unsure",
+          "pass"
+        ],
+        "evidence": [
+          "one emerald bottle, brushed silver cap",
+          "liquid line near middle of body",
+          "droplets on the glass and cap",
+          "wet black slate with faint reflection",
+          "light direction and shadow unclear",
+          "near bottle-height angled view, charcoal, no label"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-banana21-2",
+    "test": "photo",
+    "model": "banana21",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 17.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-banana21-2.jpg",
+    "image_thumb": "assets/images/thumb/photo-banana21-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass flacon with a brushed silver cap",
+          "Visible fill line sits just above the lower third",
+          "Small beads cling to the front glass",
+          "Wet black slate with a faint reflection below the base",
+          "Bright left highlights and a clear rightward shadow",
+          "Near-level three-quarter view, plain charcoal, no markings, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green rectangular glass bottle with brushed silver cap",
+          "liquid line sits near halfway up the bottle body rather than lower third",
+          "small water droplets cling to the exterior glass",
+          "wet black slate surface with faint green reflection beneath bottle",
+          "light comes from the left and casts a dark shadow to the right",
+          "near bottle-height three-quarter view against charcoal with no labels or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald bottle, brushed silver cap",
+          "liquid line near mid-height, not lower third",
+          "droplets visible on glass",
+          "wet black slate with bottle reflection",
+          "left highlight, shadow falls right",
+          "three-quarter view, charcoal, no label or props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-banana21-3",
+    "test": "photo",
+    "model": "banana21",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "unsure"
+    ],
+    "pass_count": 4,
+    "fail_count": 1,
+    "unsure_count": 1,
+    "unanimous_checks": 4,
+    "observed_seconds": 18.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-banana21-3.jpg",
+    "image_thumb": "assets/images/thumb/photo-banana21-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line is slightly above the lower third of the glass body",
+          "Fine droplets densely cover the outer glass",
+          "Wet black slate with a subdued reflection below",
+          "Bright left shoulder and shadow trailing right",
+          "Near-level against charcoal with no label, text, hands or props; round body makes the angle unclear"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Single emerald-green glass bottle with brushed silver cap",
+          "Liquid line clearly visible in lower third",
+          "Fine exterior droplets cling to the glass",
+          "Wet rough black slate with faint green reflection",
+          "Strong lighting from left casts shadow right",
+          "Near bottle-height angled three-quarter slate view on charcoal, no extras"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "one emerald round bottle with brushed silver cap",
+          "liquid line about 40 percent up, above lower third",
+          "fine droplets all over glass",
+          "wet black slate slab with green reflection",
+          "brighter left side, shadow toward right",
+          "camera slightly above bottle, angle unclear for round bottle, no props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-bananapro-1",
+    "test": "photo",
+    "model": "bananapro",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 18.8,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-bananapro-1.jpg",
+    "image_thumb": "assets/images/thumb/photo-bananapro-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "One round emerald glass bottle with a brushed silver cap",
+          "Liquid line crosses near the middle of the glass body",
+          "Small beads cling to the front and sides",
+          "Wet black slate with a soft green reflection at the base",
+          "Left shoulder is lit; long shadow extends right",
+          "Bottle-height charcoal setup with no extras, but the round body gives no clear three-quarter cue"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single cylindrical emerald-green perfume bottle with brushed silver cap",
+          "liquid line sits near the middle of the glass body rather than lower third",
+          "small exterior water droplets cling to the glass surface",
+          "wet black slate with faint white and green reflection beneath",
+          "bright left lighting with dark shadow and caustic extending right",
+          "near bottle-height view against charcoal with no labels, text, hands, or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "one green bottle, brushed silver cap",
+          "liquid line about halfway up",
+          "small droplets on the glass",
+          "wet slate with reflection under bottle",
+          "shadow falls to the right",
+          "bottle-height view, charcoal, no label or props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-bananapro-2",
+    "test": "photo",
+    "model": "bananapro",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 19.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-bananapro-2.jpg",
+    "image_thumb": "assets/images/thumb/photo-bananapro-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass flacon with a brushed silver cap",
+          "Visible fill line straddles the lower-third cutoff",
+          "Small droplets cling to the front and side",
+          "Wet black slate with a faint green reflection at the base",
+          "Lit from the left with a shadow stretching right",
+          "Near-level front and side view against charcoal, no markings, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green glass perfume bottle with brushed silver cap",
+          "liquid line sits around forty percent up the glass body above lower third",
+          "small exterior water droplets cling across the glass",
+          "wet black slate slab with faint green reflection beneath the bottle",
+          "lighting from the left with clear dark shadow falling to the right",
+          "near bottle-height three-quarter view on charcoal with no text or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "unsure",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald bottle, brushed silver cap",
+          "liquid line about half height",
+          "small droplets on glass",
+          "dark slate, wetness and reflection beneath unclear",
+          "left light, shadow to right",
+          "bottle-height three-quarter view, charcoal, clean"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-bananapro-3",
+    "test": "photo",
+    "model": "bananapro",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "unsure"
+    ],
+    "pass_count": 4,
+    "fail_count": 1,
+    "unsure_count": 1,
+    "unanimous_checks": 5,
+    "observed_seconds": 18.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-bananapro-3.jpg",
+    "image_thumb": "assets/images/thumb/photo-bananapro-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line is above the lower third of the glass body",
+          "Scattered beads cling to the outer glass",
+          "Wet black slate with a subdued reflection below",
+          "Left highlight and clear rightward shadow",
+          "Near-level against charcoal with no label, text, hands or props; round body makes the angle unclear"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "Single cylindrical emerald-green bottle with brushed silver cap",
+          "Liquid line visible in lower third of bottle",
+          "Sparse small water droplets cling to glass exterior",
+          "Wet black slate surface with faint reflection beneath",
+          "Highlights on left with shadow extending right",
+          "Near bottle-height on charcoal without extras, cylinder angle ambiguous"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "one green round bottle with brushed silver cap",
+          "liquid line near middle of glass",
+          "a few small droplets on glass",
+          "dark wet slate with green reflection",
+          "shadow cast to the right of bottle",
+          "round bottle near eye level, three-quarter angle unclear, no label"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-flare-1",
+    "test": "photo",
+    "model": "flare",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 12.6,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-flare-1.jpg",
+    "image_thumb": "assets/images/thumb/photo-flare-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line sits above the lower third of the glass body",
+          "Many small beads cling to the glass",
+          "Slate looks wet and black, but the green reflection is prominent",
+          "Strong left light and a clear rightward shadow",
+          "Bottle-height front and right faces against charcoal; no label, text, hands, or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single rectangular emerald-green perfume bottle with brushed silver cap",
+          "clear liquid line positioned in the lower third of the bottle",
+          "distinct small water droplets cling to the exterior glass",
+          "textured wet black slate with faint emerald reflection beneath",
+          "window light from upper left with shadow cast to the right",
+          "near bottle-height three-quarter view against charcoal with no text or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "one emerald bottle, brushed silver cap",
+          "liquid line just above middle of body",
+          "many droplets on the glass",
+          "wet slate with green reflection",
+          "window light from left, shadow to right",
+          "bottle-height three-quarter view, charcoal, no label or props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-flare-2",
+    "test": "photo",
+    "model": "flare",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 2,
+    "observed_seconds": 49.3,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-flare-2.jpg",
+    "image_thumb": "assets/images/thumb/photo-flare-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass flacon with a brushed silver cap",
+          "Clear horizontal liquid line in the lower third",
+          "Many fine droplets cling to the glass",
+          "Wet black stone, but the green reflection is bright and prominent",
+          "Strong light at left and a long shadow at right",
+          "Near-level three-quarter view against charcoal, no markings, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green rectangular glass perfume bottle with brushed silver cap",
+          "liquid line sits in the lower third of the bottle chamber",
+          "small water droplets cling to the exterior glass",
+          "wet black slate surface with green reflection beneath the bottle",
+          "light beam enters from the left and casts shadow to the right",
+          "bottle-height three-quarter view against charcoal with no labels, hands or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "unsure",
+          "fail"
+        ],
+        "evidence": [
+          "single emerald bottle, brushed silver cap",
+          "liquid line above lower third",
+          "droplets on glass and cap",
+          "wet black slate with reflection",
+          "haze at upper left, no clear shadow to right",
+          "nearly frontal view, not three-quarter"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-flare-3",
+    "test": "photo",
+    "model": "flare",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 9.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-flare-3.jpg",
+    "image_thumb": "assets/images/thumb/photo-flare-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line is above the lower third of the glass body",
+          "Small beads cling to the front and side",
+          "Wet black slate, but the mirrored outline is pronounced",
+          "Bright left edge and long rightward shadow",
+          "Near-level front and right faces; charcoal backdrop, no label, text, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Single emerald-green glass bottle with brushed silver cap",
+          "Clear liquid line visible in lower third of interior",
+          "Small water droplets cling to exterior glass",
+          "Wet black slate surface with faint reflection beneath",
+          "Left-side lighting casts shadow to the right",
+          "Near bottle-height three-quarter view on charcoal, no extras"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "one emerald rectangular bottle with brushed silver cap",
+          "liquid line near middle of glass, not lower third",
+          "many small droplets on glass and cap",
+          "wet black slate with green reflection below",
+          "bright left background, shadow toward right",
+          "slightly high three-quarter view, charcoal, no label or props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-hy-1",
+    "test": "photo",
+    "model": "hy",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "unsure"
+    ],
+    "pass_count": 4,
+    "fail_count": 1,
+    "unsure_count": 1,
+    "unanimous_checks": 3,
+    "observed_seconds": 31,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-hy-1.jpg",
+    "image_thumb": "assets/images/thumb/photo-hy-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "unsure",
+          "unsure",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "One round emerald glass bottle with a brushed silver cap",
+          "Low curved line could be liquid or a thick-base highlight",
+          "Water beads are clear on the slate, not clearly on the glass",
+          "Wet black slate with a subdued green reflection below",
+          "Left-side highlight and distinct shadow on the right",
+          "Near-level charcoal setup with no extras, but round symmetry hides the viewing angle"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single round emerald-green perfume bottle with brushed silver cap",
+          "horizontal liquid line visible in the lower third",
+          "glass exterior is smooth and dry with no clinging droplets",
+          "wet black slate surface with water beads and faint reflection",
+          "left-side lighting casts bottle shadow and caustic to the right",
+          "near bottle-height view against charcoal with no labels, hands, or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "one green round bottle, brushed silver cap",
+          "liquid line in lower third",
+          "droplets on slate, glass looks dry",
+          "wet black slate with reflection",
+          "shadow cast on the wall to the right",
+          "round bottle seen nearly front-on, textured gray background"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-hy-2",
+    "test": "photo",
+    "model": "hy",
+    "attempt": 2,
+    "checks": [
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "unsure",
+      "unsure"
+    ],
+    "pass_count": 2,
+    "fail_count": 2,
+    "unsure_count": 2,
+    "unanimous_checks": 3,
+    "observed_seconds": 14.3,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-hy-2.jpg",
+    "image_thumb": "assets/images/thumb/photo-hy-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "unsure"
+        ],
+        "evidence": [
+          "One bottle with a brushed silver cap, but glass looks clear above the green liquid",
+          "Distinct green liquid line low in the bottle",
+          "Many small beads on the rounded glass",
+          "Wet black slate with a faint green reflection below",
+          "Left side is brighter, but no clear rightward bottle shadow",
+          "Low view against bare charcoal, but rounded shape makes the angle unclear"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "fail",
+          "fail",
+          "pass",
+          "pass",
+          "fail",
+          "pass"
+        ],
+        "evidence": [
+          "clear colorless glass bottle containing green liquid rather than emerald-green glass",
+          "liquid fills about forty percent of the glass vessel above lower third",
+          "many small exterior water droplets cling to the glass",
+          "wet black slate tile with subtle reflection beneath the bottle",
+          "rim lighting hits both sides with no clear shadow cast to the right",
+          "near bottle-height view with angled slate against charcoal and no labels or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "fail",
+          "fail",
+          "pass",
+          "pass",
+          "unsure",
+          "unsure"
+        ],
+        "evidence": [
+          "clear glass with green liquid, not green glass",
+          "liquid line near middle of body",
+          "many droplets on glass",
+          "wet slate with green reflection",
+          "light direction and shadow unclear",
+          "round bottle seen nearly head-on, charcoal, no props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-hy-3",
+    "test": "photo",
+    "model": "hy",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "unsure",
+      "unsure"
+    ],
+    "pass_count": 3,
+    "fail_count": 1,
+    "unsure_count": 2,
+    "unanimous_checks": 3,
+    "observed_seconds": 16.9,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-hy-3.jpg",
+    "image_thumb": "assets/images/thumb/photo-hy-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "unsure",
+          "fail",
+          "pass",
+          "pass",
+          "unsure",
+          "unsure"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a silver cap; brushed grain is unclear",
+          "Liquid line is above the lower third of the glass body",
+          "Many small beads cling to the glass",
+          "Wet black slate with a short, blurred reflection",
+          "Left highlight is visible, but shadow direction is unclear",
+          "Near-level against charcoal with no label, text, hands or props; rounded profile makes the angle unclear"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "Single cylindrical emerald-green bottle with brushed silver cap",
+          "Liquid line clearly visible in lower third",
+          "Small water droplets cling across exterior glass",
+          "Wet black slate surface with faint reflection beneath",
+          "Left-side highlights with darker shadow to the right",
+          "Near bottle-height on charcoal without extras, straight-on cylinder angle"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "fail",
+          "unsure"
+        ],
+        "evidence": [
+          "one dark green round bottle with silver cap",
+          "liquid line about 40 percent up the glass",
+          "dense droplets on glass",
+          "wet black surface with reflection beneath",
+          "even frontal light, no clear shadow to the right",
+          "frontal view of round bottle, gray-brown background, no label"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-seedream-1",
+    "test": "photo",
+    "model": "seedream",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 3,
+    "observed_seconds": 1.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/photo-seedream-1.jpg",
+    "image_thumb": "assets/images/thumb/photo-seedream-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line sits above the lower third of the glass body",
+          "Small beads cling to the front glass",
+          "Wet black slate with a dim reflection below",
+          "Bright left edge and soft shadow to the right",
+          "Bottle-height front and right faces against charcoal; no label, text, hands, or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green perfume bottle with brushed silver cap",
+          "liquid line visible in the lower third of the cavity",
+          "small clear water droplets cling to the glass",
+          "wet black slate surface with faint reflection underneath",
+          "key light from the left with shadow falling right",
+          "near bottle-height three-quarter view against charcoal with no labels or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "fail",
+          "unsure"
+        ],
+        "evidence": [
+          "one green bottle, brushed silver cap",
+          "liquid line about mid-body, above lower third",
+          "small droplets on the glass",
+          "dark wet slate with reflection under bottle",
+          "no clear left light or right shadow",
+          "bottle-height view but almost straight-on, charcoal background, no label"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-seedream-2",
+    "test": "photo",
+    "model": "seedream",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "unsure"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 3,
+    "observed_seconds": 47.9,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/photo-seedream-2.jpg",
+    "image_thumb": "assets/images/thumb/photo-seedream-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a stepped brushed silver cap",
+          "Curved liquid line visible in the lower third",
+          "Small beads cling to the front glass",
+          "Wet black slate with a subdued reflection beneath the bottle",
+          "Bright left shoulder and a shadow trailing right",
+          "Near-level view against bare charcoal, but the round bottle gives no clear three-quarter angle"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green cylindrical glass bottle with brushed silver cap",
+          "liquid line sits clearly in the lower third of the bottle",
+          "subtle small exterior water droplets cling to the glass",
+          "wet black slate slab with faint reflection directly beneath the bottle",
+          "soft light from the left casts a dark shadow to the right",
+          "bottle-height view against dark charcoal with no labels, text or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "unsure",
+          "unsure"
+        ],
+        "evidence": [
+          "single green bottle, satin silver cap",
+          "liquid line just above lower third",
+          "few droplets on upper glass",
+          "wet slate with reflection beneath",
+          "light direction and shadow unclear",
+          "round bottle seen head-on, charcoal, clean"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-seedream-3",
+    "test": "photo",
+    "model": "seedream",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 2,
+    "observed_seconds": 48,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/photo-seedream-3.jpg",
+    "image_thumb": "assets/images/thumb/photo-seedream-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line is above the lower third of the glass body",
+          "Sparse small beads cling to the glass",
+          "Wet black slate with a short, soft reflection beneath",
+          "Left-side highlight and rightward shadow",
+          "Near-level front and right faces; charcoal backdrop, no label, text, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Single rectangular emerald-green bottle with brushed silver cap",
+          "Liquid line visible in lower third of bottle",
+          "Small exterior water droplets cling to glass",
+          "Wet black slate slab with faint green reflection",
+          "Lighting from left with shadow falling right",
+          "Near bottle-height three-quarter view on charcoal, no extras"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "unsure",
+          "fail",
+          "pass",
+          "pass",
+          "fail",
+          "unsure"
+        ],
+        "evidence": [
+          "one bottle with silver cap, but pale jade green, not clearly emerald",
+          "liquid line about 40 percent up the glass",
+          "few small droplets on glass",
+          "dark wet slate with faint green reflection",
+          "soft flat light, no clear shadow to the right",
+          "near-frontal view at bottle height, charcoal, no label"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-sunburst-1",
+    "test": "photo",
+    "model": "sunburst",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 48.2,
+    "corrective_trial": true,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-sunburst-1.jpg",
+    "image_thumb": "assets/images/thumb/photo-sunburst-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line is below center but above the body's lower third",
+          "Distinct beads cling to the front and edges",
+          "Wet black slate with a blurred green reflection beneath",
+          "Strong light from upper left; shadow extends right",
+          "Bottle-height front and right faces against charcoal; no label, text, hands, or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green glass perfume bottle with brushed silver cap",
+          "liquid line sits in the lower third of the bottle",
+          "many small water droplets cling to the exterior glass",
+          "wet black slate slab with faint green reflection beneath",
+          "light enters from upper left casting shadow to the right",
+          "near bottle-height three-quarter view against charcoal with no text or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "unsure",
+          "pass"
+        ],
+        "evidence": [
+          "one emerald bottle, brushed silver cap",
+          "liquid line near middle of body",
+          "droplets cling to the glass",
+          "wet dark slate with green reflection",
+          "light streaks at left, no clear shadow to right",
+          "bottle-height three-quarter view, charcoal, no label or props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-sunburst-2",
+    "test": "photo",
+    "model": "sunburst",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 30.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-sunburst-2.jpg",
+    "image_thumb": "assets/images/thumb/photo-sunburst-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass flacon with a brushed silver cap",
+          "Clear liquid line in the lower third",
+          "Small beads cling to the front, side and shoulders",
+          "Wet black slate, but the green reflection is strong rather than faint",
+          "Strong left light with a distinct shadow cast right",
+          "Near bottle-height three-quarter view against charcoal, no markings, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald-green rectangular glass bottle with brushed silver cap",
+          "liquid line sits in the lower third of the bottle interior",
+          "small water droplets cling across the exterior glass",
+          "wet textured black slate with faint green reflection beneath bottle",
+          "window light enters from the left and casts shadow to the right",
+          "near bottle-height three-quarter view against charcoal with no labels or props"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "single emerald bottle, brushed silver cap",
+          "liquid line around 60 percent down",
+          "many droplets on glass",
+          "wet black slate with reflection",
+          "window light from left, shadow right",
+          "three-quarter view, charcoal, no label or props"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "photo-sunburst-3",
+    "test": "photo",
+    "model": "sunburst",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 4,
+    "observed_seconds": 41.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/photo-sunburst-3.jpg",
+    "image_thumb": "assets/images/thumb/photo-sunburst-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "fail",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "One emerald glass bottle with a brushed silver cap",
+          "Liquid line sits above the lower third of the glass body",
+          "Small droplets cling to the glass",
+          "Wet black slate, but the green reflection is bright and clear",
+          "Left-side beam and a shadow extending right",
+          "Near-level front and right faces; charcoal backdrop, no label, text, hands or props"
+        ],
+        "text": []
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Single emerald-green glass bottle with brushed silver cap",
+          "Liquid line clearly visible in lower third",
+          "Small exterior water droplets cling to glass",
+          "Wet black slate slab with green reflection beneath",
+          "Lighting from left with shadow falling right",
+          "Near bottle-height three-quarter view on charcoal, no extras"
+        ],
+        "text": []
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "one emerald rectangular bottle with brushed silver cap",
+          "liquid line about 40 percent up, above lower third",
+          "small droplets on glass and cap",
+          "wet dark slate with green reflection beneath",
+          "light streaks from left, faint shadow at right",
+          "three-quarter view near bottle height, charcoal, no label"
+        ],
+        "text": []
+      }
+    }
+  },
+  {
+    "id": "poster-banana21-1",
+    "test": "poster",
+    "model": "banana21",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 24.4,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-banana21-1.jpg",
+    "image_thumb": "assets/images/thumb/poster-banana21-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with italic subtitle directly below",
+          "One silver moka pot with steam on right",
+          "Both menu rows left of pot",
+          "Centered bottom event line with address beneath",
+          "Warm cream paper and dark cobalt type",
+          "Border and steam add no lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with italic subtitle directly below",
+          "single silver-shaded moka pot positioned on the right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom with address beneath",
+          "warm cream speckled paper with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top, italic subtitle below",
+          "one silver grey pot with steam on right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "cream paper with cobalt blue type and border",
+          "only a border and steam, no extra text"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night auiice Pop up",
+      "(",
+      "=",
+      "Cardamom Latte - $6.50",
+      "i,",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV -9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-banana21-2",
+    "test": "poster",
+    "model": "banana21",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 1.4,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-banana21-2.jpg",
+    "image_thumb": "assets/images/thumb/poster-banana21-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with subtitle directly below",
+          "One silver-gray moka pot with blue outlines on the right",
+          "Both menu rows sit left of the pot",
+          "Centered event line near bottom with address below",
+          "Warm cream paper and cobalt blue type",
+          "Border and speckles, but no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with subtitle directly below",
+          "single silver-shaded moka pot on right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom above address",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle directly below",
+          "single silver pot with blue outline on right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm cream paper, cobalt blue type",
+          "only a border frame and specks, no extra text"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      "idaho Latte - $6.50",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV 9 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-banana21-3",
+    "test": "poster",
+    "model": "banana21",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 18.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-banana21-3.jpg",
+    "image_thumb": "assets/images/thumb/poster-banana21-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Subtitle directly under top headline",
+          "One silver-gray pot with cobalt outlines on right",
+          "Both menu rows entirely left of pot",
+          "Centered date and time with address below",
+          "Warm cream paper and cobalt lettering",
+          "Steam marks only; no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle below",
+          "silver-shaded pot on right",
+          "menu rows left of pot",
+          "date/time centered, address below",
+          "cream paper, cobalt text",
+          "no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle directly below",
+          "single silver pot with blue outline on right",
+          "menu rows left of pot",
+          "sans-serif date/time centered at bottom, address below",
+          "warm cream paper, cobalt blue type",
+          "no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      "G",
+      "7 oS",
+      "|",
+      "Y",
+      "Cardamom Latte - $6.50",
+      "Orange Tonic - $5.75",
+      "(a",
+      "iy",
+      "SAT 21 NOV :- 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-bananapro-1",
+    "test": "poster",
+    "model": "bananapro",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 24.3,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-bananapro-1.jpg",
+    "image_thumb": "assets/images/thumb/poster-bananapro-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with subtitle directly below",
+          "One silver-toned pot with blue outlines on right",
+          "Both menu rows left of pot",
+          "Centered bottom event line with address beneath",
+          "Warm cream sheet and dark cobalt type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with subtitle directly below",
+          "single moka pot on right has blue-tinted metallic shading, ambiguous whether silver",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom with address beneath",
+          "warm cream deckle-edge paper with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top, subtitle directly below",
+          "one pot on right with grey silver shading",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "cream paper sheet with cobalt blue type",
+          "no extra text or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      "ae!",
+      "=~",
+      "SSS =~",
+      "Cardamom Latte - $6.50",
+      "iy",
+      "Orange Tonic - $5.75",
+      "ei",
+      "\u2014 =e)",
+      "oS",
+      "wy"
+    ]
+  },
+  {
+    "id": "poster-bananapro-2",
+    "test": "poster",
+    "model": "bananapro",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 1.8,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-bananapro-2.jpg",
+    "image_thumb": "assets/images/thumb/poster-bananapro-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with subtitle directly below",
+          "One silver-gray moka pot with blue outlines on the right",
+          "Both menu rows sit left of the pot",
+          "Centered event line near bottom with address below",
+          "Warm cream paper and cobalt blue type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with subtitle directly below",
+          "single silver metallic moka pot on right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom above address",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle directly below",
+          "single silver-gray pot on right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm cream aged paper, cobalt blue type",
+          "no extra lettering or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      "ZS",
+      "2 aN",
+      "|",
+      "Cardamom Latte - $6.50",
+      "j",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV - 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-bananapro-3",
+    "test": "poster",
+    "model": "bananapro",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "unsure",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 5,
+    "observed_seconds": 20.8,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-bananapro-3.jpg",
+    "image_thumb": "assets/images/thumb/poster-bananapro-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass"
+        ],
+        "evidence": [
+          "Subtitle directly under top headline",
+          "One silver-gray illustrated pot on right",
+          "Both menu rows stay left of pot",
+          "Centered event line and address near bottom",
+          "Warm cream paper; type reads dark navy or deep cobalt",
+          "No extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle below",
+          "silver-shaded pot on right",
+          "menu rows left of pot",
+          "date/time centered, address below",
+          "cream paper, cobalt text",
+          "no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle immediately below",
+          "single silver pot with blue shading on right",
+          "menu rows left of pot",
+          "date/time centered near bottom, address beneath",
+          "cream paper, but type looks navy rather than cobalt",
+          "no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      "W",
+      "Aw)",
+      "Cardamom Latte-$6.50 \\ |",
+      "i)",
+      "Orange Tonic - $5.75",
+      "i",
+      "q",
+      "UM",
+      "SAT 21 NOV - 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-flare-1",
+    "test": "poster",
+    "model": "flare",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 18,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-flare-1.jpg",
+    "image_thumb": "assets/images/thumb/poster-flare-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with italic subtitle directly below",
+          "One silver moka pot with dark handle on right",
+          "Both menu rows left of pot",
+          "Centered bottom event line with address beneath",
+          "Warm cream paper and cobalt type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with italic subtitle immediately below",
+          "single metallic silver moka pot positioned on the right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom with address beneath",
+          "warm cream paper with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top, italic subtitle below",
+          "one silver grey pot on right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm cream paper with cobalt blue type",
+          "no extra text or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee ce",
+      "<a",
+      "=",
+      "Cardamom Latte - $6.50",
+      "1",
+      "Orange Tonic - $5.75",
+      "es",
+      "SAT 21 NOV - 9 PM-2",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-flare-2",
+    "test": "poster",
+    "model": "flare",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 0.9,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-flare-2.jpg",
+    "image_thumb": "assets/images/thumb/poster-flare-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with italic subtitle directly below",
+          "One pot on the right, rendered in blue and cream rather than silver",
+          "Both menu rows sit left of the pot",
+          "Centered event line near bottom with address below",
+          "Warm cream paper and cobalt blue type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with subtitle directly below",
+          "single moka pot on right is cobalt blue, not silver",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom above address",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, italic subtitle directly below",
+          "one pot on right, but tinted blue-gray, not clearly silver",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm cream paper, cobalt blue type",
+          "no extra lettering or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u2022 $6.50",
+          "Orange Tonic \u2022 $5.75",
+          "SAT 21 NOV \u2022 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee 5a",
+      "Cardamom Latte \u00ab $6.50",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV: 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-flare-3",
+    "test": "poster",
+    "model": "flare",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 48.1,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-flare-3.jpg",
+    "image_thumb": "assets/images/thumb/poster-flare-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Italic subtitle directly under top headline",
+          "One metallic silver pot on right",
+          "Both menu rows end left of pot",
+          "Centered event line above centered address",
+          "Warm cream paper and deep cobalt type",
+          "No additional lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle below",
+          "silver moka pot on right",
+          "menu rows left of pot",
+          "date/time centered, address below",
+          "cream paper, cobalt text",
+          "no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "unsure",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, italic subtitle directly below",
+          "single realistic silver pot on right",
+          "menu rows left of pot",
+          "date/time centered at bottom, address beneath",
+          "cream paper, but type is dark navy, maybe not cobalt",
+          "no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      ">",
+      "Cardamom Latte - $6.50",
+      "Orange Tonic : $5.75",
+      "\u2018a 8",
+      "\u2014\u2014",
+      "SAT 21 NOV -9 me AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-hy-1",
+    "test": "poster",
+    "model": "hy",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 18,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-hy-1.jpg",
+    "image_thumb": "assets/images/thumb/poster-hy-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Wrapped headline with wrapped subtitle directly below",
+          "One silver moka pot on right in front of lamp",
+          "Both menu rows left of pot",
+          "Centered bottom event line with address beneath",
+          "Warm cream paper and muted cobalt type",
+          "Lamp photo adds no lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top left with subtitle immediately below",
+          "single photographic silver moka pot on the right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom with address beneath",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "left-aligned headline at top, subtitle below it on two lines",
+          "one silver pot in a photo on the right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm beige-cream paper with blue type",
+          "photo shows a lamp but no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u2022 $6.50",
+          "Orange Tonic \u2022 $5.75",
+          "SAT 21 NOV \u2022 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure"
+    ],
+    "ocr_excerpt": [
+      "f",
+      "cf",
+      "a",
+      "1",
+      "u",
+      "os Ei |",
+      "e",
+      "=",
+      "eGil &",
+      "he",
+      "a]",
+      "ey"
+    ]
+  },
+  {
+    "id": "poster-hy-2",
+    "test": "poster",
+    "model": "hy",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 1.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-hy-2.jpg",
+    "image_thumb": "assets/images/thumb/poster-hy-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Two-line headline at top with subtitle directly below",
+          "One tilted pot on the right, rendered in blue and cream rather than silver",
+          "Both menu rows sit left of the pot",
+          "Centered event line near bottom with address below",
+          "Warm cream paper and cobalt blue type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "two-line headline at top with subtitle immediately below",
+          "single moka pot on right is blue halftone, not silver",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom above address",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "two-line headline top-left, subtitle directly below",
+          "pot on right is printed in blue ink and cut off at the edge, not silver",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm beige-cream paper, cobalt blue type",
+          "no extra lettering or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u2022 $6.50",
+          "Orange Tonic \u2022 $5.75",
+          "SAT 21 NOV \u2022 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "late-night maffoe pop-up",
+      "%",
+      "Cardamom Latte - $6.50",
+      "Orange Tonic $5.75",
+      "0",
+      "SAT 21 NOV - 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-hy-3",
+    "test": "poster",
+    "model": "hy",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 14.8,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-hy-3.jpg",
+    "image_thumb": "assets/images/thumb/poster-hy-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Subtitle directly under two-line headline",
+          "One pot on right, but blue and burgundy",
+          "Both menu rows entirely left of pot",
+          "Centered event line with address underneath",
+          "Warm cream paper with muted cobalt type",
+          "Only the six requested text blocks"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle below",
+          "moka pot is blue, not silver",
+          "menu rows left of pot",
+          "date/time centered, address below",
+          "cream paper, cobalt text",
+          "no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "two-line headline top, subtitle directly below",
+          "pot on right is blue with dark red parts, not silver",
+          "both menu rows sit left of pot",
+          "date line centered near bottom, address beneath",
+          "cream paper, blue type",
+          "no extra lettering or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT",
+      "ESPRESSO",
+      "/",
+      "A late-night",
+      "coffee pop-up",
+      "wy",
+      "Cardamom Latte - $6.50",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV - 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-seedream-1",
+    "test": "poster",
+    "model": "seedream",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 68.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/poster-seedream-1.jpg",
+    "image_thumb": "assets/images/thumb/poster-seedream-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with subtitle directly below",
+          "One pot on right, drawn in bright blue rather than silver",
+          "Both menu rows left of pot",
+          "Centered bottom event line with address beneath",
+          "Warm cream paper and vivid cobalt type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with subtitle directly below",
+          "single moka pot on right is cobalt blue ink, not silver",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom with address beneath",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "two-line headline at top, subtitle directly below",
+          "one moka pot on right, drawn only in blue ink, not clearly silver",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "cream paper with cobalt blue type",
+          "no extra text or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "unsure",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT",
+      "ESPRESSO",
+      "A late-night coffee pop-up",
+      "<<",
+      "aN",
+      "Cardamom Latte - $6.50",
+      "\u00e9",
+      "y",
+      "Orange Tonic : $5.75",
+      "\"@",
+      "|",
+      "il"
+    ]
+  },
+  {
+    "id": "poster-seedream-2",
+    "test": "poster",
+    "model": "seedream",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 20,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/poster-seedream-2.jpg",
+    "image_thumb": "assets/images/thumb/poster-seedream-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Two-line headline at top with italic subtitle directly below",
+          "One silver-gray moka pot on the right",
+          "Both menu rows sit left of the pot",
+          "Centered event line near bottom with address below",
+          "Warm cream sheet and cobalt blue type",
+          "Decorative scrollwork, but no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "two-line headline at top with subtitle directly below",
+          "single engraved silver moka pot on right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom above address",
+          "warm cream paper sheet with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "fail",
+          "pass"
+        ],
+        "evidence": [
+          "two-line headline top, italic subtitle directly below",
+          "single silver engraved pot on right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "paper is near-white off-white, not warm cream",
+          "decorative mark on pot base, no lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "unsure",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT",
+      "ESPRESSO",
+      "A late-night coffee pop-up",
+      "& \u2014\u2014_",
+      "Mt",
+      "= O)",
+      "Cardamom Latte - $6.50",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV - 9 PM\u20142 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-seedream-3",
+    "test": "poster",
+    "model": "seedream",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 1,
+    "unsure_count": 0,
+    "unanimous_checks": 5,
+    "observed_seconds": 60.5,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 2048,
+    "height": 2048,
+    "image_full": "assets/images/full/poster-seedream-3.jpg",
+    "image_thumb": "assets/images/thumb/poster-seedream-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Subtitle directly under tall top headline",
+          "One silver-toned pot with blue hatching on right",
+          "Both dotted menu rows sit left of pot",
+          "Centered date and time above address",
+          "Pale warm cream paper and cobalt type",
+          "Dot leaders and splash, no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte . . . . . . \u00b7 $6.50",
+          "Orange Tonic . . . . . . . . . \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle below",
+          "pot is blue ink, not silver",
+          "menu rows left of pot",
+          "date/time centered, address below",
+          "cream paper, cobalt text",
+          "no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte...... \u00b7 $6.50",
+          "Orange Tonic........ \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle directly below",
+          "pot drawn in blue ink with splash, not silver",
+          "menu rows with dot leaders left of pot",
+          "date/time centered at bottom, address beneath",
+          "off-white cream paper, cobalt blue type",
+          "no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte...... \u00b7 $6.50",
+          "Orange Tonic......... \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "unsure",
+      "fail",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-",
+      "up",
+      "= \u2014\u2014",
+      "Cardamom Latte",
+      "$6.50",
+      "Orange Tonic",
+      "oeeeee @ \u00a9 @",
+      "$5.75",
+      "(",
+      "|",
+      "ARS"
+    ]
+  },
+  {
+    "id": "poster-sunburst-1",
+    "test": "poster",
+    "model": "sunburst",
+    "attempt": 1,
+    "checks": [
+      "pass",
+      "unsure",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 5,
+    "fail_count": 0,
+    "unsure_count": 1,
+    "unanimous_checks": 5,
+    "observed_seconds": 24.3,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-sunburst-1.jpg",
+    "image_thumb": "assets/images/thumb/poster-sunburst-1.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with italic subtitle just below",
+          "One right-hand pot; blue shading makes silver unclear",
+          "Both menu rows left of pot",
+          "Centered bottom event line with address beneath",
+          "Warm cream paper and deep cobalt type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "fail",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with italic subtitle immediately below",
+          "single moka pot on right is shaded in blue ink, not silver",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom with address beneath",
+          "warm cream paper with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "unsure",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "one-line headline at top, italic subtitle below",
+          "one moka pot on right, shaded only in blue, not clearly silver",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm cream paper with cobalt blue type",
+          "no extra text or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee pop-up",
+      "Cardamom Latte - $6.50 .",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV - 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-sunburst-2",
+    "test": "poster",
+    "model": "sunburst",
+    "attempt": 2,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 0.7,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-sunburst-2.jpg",
+    "image_thumb": "assets/images/thumb/poster-sunburst-2.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Top headline with italic subtitle directly below",
+          "One silver-gray moka pot on the right",
+          "Both menu rows sit left of the pot",
+          "Centered event line near bottom with address below",
+          "Warm cream paper and cobalt blue type",
+          "No extra lettering or logos visible"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline at top with subtitle directly below",
+          "single metallic silver moka pot on right",
+          "both menu rows sit to the left of the pot",
+          "date and time centered near bottom above address",
+          "warm cream paper background with cobalt blue type",
+          "no extra lettering or logos present"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, italic subtitle directly below",
+          "single gray-silver pot on right",
+          "both menu rows left of pot",
+          "date line centered near bottom, address below",
+          "warm cream paper, dark cobalt type",
+          "no extra lettering or logos seen"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u2022 $6.50",
+          "Orange Tonic \u2022 $5.75",
+          "SAT 21 NOV \u2022 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee Pe",
+      "oa",
+      "A",
+      "Cardamom Latte - $6.50",
+      "z=",
+      "Orange Tonic - $5.75",
+      "SAT 21 NOV : 9 PM-2 AM",
+      "41 ORCHARD ST"
+    ]
+  },
+  {
+    "id": "poster-sunburst-3",
+    "test": "poster",
+    "model": "sunburst",
+    "attempt": 3,
+    "checks": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+    ],
+    "pass_count": 6,
+    "fail_count": 0,
+    "unsure_count": 0,
+    "unanimous_checks": 6,
+    "observed_seconds": 60.6,
+    "corrective_trial": false,
+    "reconciled": false,
+    "width": 1024,
+    "height": 1024,
+    "image_full": "assets/images/full/poster-sunburst-3.jpg",
+    "image_thumb": "assets/images/thumb/poster-sunburst-3.jpg",
+    "judges": {
+      "gpt-6.2-sol": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "Subtitle directly under top headline",
+          "One metallic silver pot on right",
+          "Both menu rows end before the pot",
+          "Centered date and time above address",
+          "Warm cream paper and cobalt serif type",
+          "No additional lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "gemini-4-neon": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle below",
+          "silver moka pot on right",
+          "menu rows left of pot",
+          "date/time centered, address below",
+          "cream paper, cobalt text",
+          "no extra text or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      },
+      "claude-opus-5-5": {
+        "checks": [
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass",
+          "pass"
+        ],
+        "evidence": [
+          "headline top, subtitle immediately below",
+          "single realistic silver moka pot on right",
+          "menu rows left of pot",
+          "date/time centered at bottom, address below",
+          "warm cream paper, cobalt blue type",
+          "no extra lettering or logos"
+        ],
+        "text": [
+          "MIDNIGHT ESPRESSO",
+          "A late-night coffee pop-up",
+          "Cardamom Latte \u00b7 $6.50",
+          "Orange Tonic \u00b7 $5.75",
+          "SAT 21 NOV \u00b7 9 PM\u20132 AM",
+          "41 ORCHARD ST"
+        ]
+      }
+    },
+    "exact_text_strict": [
+      "pass",
+      "unsure",
+      "unsure",
+      "unsure",
+      "unsure",
+      "pass"
+    ],
+    "ocr_excerpt": [
+      "MIDNIGHT ESPRESSO",
+      "A late-night coffee FUE",
+      "i",
+      "Cardamom Latte - $6.50",
+      "J",
+      "Orange Tonic - $5.75",
+      "im 5",
+      "SAT 21 NOV -9 Tae",
+      "41 ORCHARD ST"
+    ]
+  }
+]
