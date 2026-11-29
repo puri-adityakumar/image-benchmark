@@ -1,0 +1,227 @@
+.op-plot {
+  min-width: 0;
+}
+
+.op-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+  font-size: 11px;
+  fill: var(--ink, #1c1b18);
+  font-variant-numeric: tabular-nums;
+}
+
+.op-chart text {
+  font-family: inherit;
+}
+
+.op-name {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.op-value {
+  font-weight: 600;
+}
+
+.op-muted {
+  fill: var(--muted, #75726b);
+}
+
+/* A background-colored outline keeps value labels readable where gridlines pass behind them. */
+.op-halo {
+  paint-order: stroke;
+  stroke: var(--bg, #faf9f5);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.op-rule,
+.op-axis {
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.op-rule { stroke: var(--rule, #e4e1d8); }
+.op-axis { stroke: var(--rule-strong, #cfcbc0); }
+
+.op-dot { fill: var(--ink, #1c1b18); }
+
+.op-call {
+  fill: var(--ink-2, #4a4843);
+  fill-opacity: .55;
+}
+
+.op-call-hollow {
+  fill: var(--bg, #faf9f5);
+  stroke: var(--ink-2, #4a4843);
+  stroke-width: 1;
+}
+
+.op-median {
+  stroke: var(--ink, #1c1b18);
+  stroke-width: 1.5;
+}
+
+.op-fresh {
+  fill: var(--bg, #faf9f5);
+  stroke: var(--muted, #75726b);
+  stroke-width: 1;
+}
+
+.op-bar { fill: var(--s2, #5d5a52); }
+
+.op-bar-hollow {
+  fill: var(--well, #f1efe8);
+  stroke: var(--ink-2, #4a4843);
+  stroke-width: 1;
+}
+
+.op-pass { fill: var(--pass, #2f6b40); }
+.op-fail { fill: var(--fail, #a43d2a); }
+.op-unsure { fill: var(--unsure, #b27c16); }
+
+.op-s1 { fill: var(--s1, #1c1b18); }
+.op-s2 { fill: var(--s2, #5d5a52); }
+.op-s3 { fill: var(--s3, #9a958a); }
+.op-s4 { fill: var(--s4, #cfcabd); }
+
+.op-on-dark { fill: var(--paper, #fff); }
+.op-on-light { fill: var(--ink, #1c1b18); }
+
+.op-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin: 0 0 12px;
+  color: var(--ink-2, #4a4843);
+  font: 11px/1.5 var(--mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+}
+
+.op-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.op-mark {
+  flex: none;
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+}
+
+.op-mark-hollow {
+  border: 1px solid var(--ink-2, #4a4843);
+  border-radius: 50%;
+  background: var(--bg, #faf9f5);
+}
+
+.op-mark-median {
+  width: 2px;
+  height: 13px;
+  margin-inline: 3px;
+  background: var(--ink, #1c1b18);
+}
+
+.op-mark-fresh {
+  width: 7px;
+  height: 7px;
+  margin-inline: 1px;
+  border: 1px solid var(--muted, #75726b);
+  background: var(--bg, #faf9f5);
+  transform: rotate(45deg);
+}
+
+.op-mark-s1 { background: var(--s1, #1c1b18); }
+.op-mark-s2 { background: var(--s2, #5d5a52); }
+.op-mark-s3 { background: var(--s3, #9a958a); }
+.op-mark-s4 { background: var(--s4, #cfcabd); }
+
+.op-flow-wrap {
+  container-type: inline-size;
+}
+
+.op-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink, #1c1b18);
+  font: 12px/1.45 var(--mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+}
+
+.op-flow > .op-step {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+  padding: 9px 11px 10px;
+  border: 1px solid var(--rule-strong, #cfcbc0);
+  background: var(--paper, #fff);
+}
+
+.op-step-num {
+  flex: none;
+  color: var(--muted, #75726b);
+}
+
+.op-step-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.op-step + .op-step::before,
+.op-step + .op-step::after {
+  content: "";
+  position: absolute;
+}
+
+.op-step + .op-step::before {
+  top: -23px;
+  left: 19px;
+  width: 1px;
+  height: 20px;
+  background: var(--ink-2, #4a4843);
+}
+
+.op-step + .op-step::after {
+  top: -10px;
+  left: 16.5px;
+  width: 6px;
+  height: 6px;
+  border-right: 1px solid var(--ink-2, #4a4843);
+  border-bottom: 1px solid var(--ink-2, #4a4843);
+  transform: rotate(45deg);
+}
+
+@container (min-width: 760px) {
+  .op-flow {
+    flex-direction: row;
+    gap: 26px;
+  }
+
+  .op-flow > .op-step {
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .op-step + .op-step::before {
+    top: 50%;
+    left: -27px;
+    width: 23px;
+    height: 1px;
+  }
+
+  .op-step + .op-step::after {
+    top: calc(50% - 3px);
+    left: -12px;
+    transform: rotate(-45deg);
+  }
+}
