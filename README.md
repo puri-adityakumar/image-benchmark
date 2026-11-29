@@ -29,6 +29,17 @@ The appendix covers run settings, token use, judge instructions, data downloads,
 
 No build step is needed to view the report. Google Fonts is optional.
 
+## Rebuilding the page
+
+`index.html` is generated from `tools/index.template.html` and the files in `data/`. Edit the template, not `index.html`, then run:
+
+```bash
+python3 tools/build.py .
+python3 tools/validate.py .
+```
+
+`build.py` fills in every table, prompt, check list, figure and table number, and the contents list. `validate.py` checks structure, links, mounts, and style rules.
+
 The edit scores are public, but the source artwork and 15 edit outputs are not. Prices are GMI Cloud list prices before discounts and exclude judge costs.
 
 ## Local preview
