@@ -1,0 +1,51 @@
+name: Validate and deploy reports
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Pillow for pipeline tests
+        run: python3 -m pip install --quiet pillow
+      - name: Rebuild v1 report and verify generated HTML matches
+        run: |
+          python3 reports/v1/tools/build.py reports/v1
+          git diff --exit-code reports/v1/index.html
+      - name: Validate v1 report
+        run: python3 reports/v1/tools/validate.py reports/v1
+      - name: Run run-01 pipeline unit tests
+        run: python3 -m unittest discover -s pipeline/run-01/scripts -p "test_*.py" -v
+
+  deploy:
+    needs: validate
+    if: ${{ !github.event.repository.private && github.ref == 'refs/heads/main' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: reports
+      - id: deployment
+        uses: actions/deploy-pages@v4

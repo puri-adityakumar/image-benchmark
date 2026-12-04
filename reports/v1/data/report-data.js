@@ -1,7 +1,7 @@
 // Sanitized benchmark data bundle for static/offline rendering
 window.BENCHMARK_SUMMARY = {
   "meta": {
-    "title": "GMI Cloud Image Model Benchmark (Run-01)",
+    "title": "Image Benchmark (v1.0)",
     "run_id": "run-01",
     "date": "2026-11-26",
     "hosting_provider": "GMI Cloud",

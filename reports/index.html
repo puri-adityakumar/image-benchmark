@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Image benchmark</title>
+  <meta name="description" content="Versioned technical reports measuring checklist accuracy, cost, and latency across image generation models.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf9f5;
+      --paper: #ffffff;
+      --ink: #1c1b18;
+      --ink-2: #4a4843;
+      --muted: #75726b;
+      --rule: #e4e1d8;
+      --rule-strong: #cfcbc0;
+      --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1.125rem/1.6 var(--serif);
+    }
+    .page {
+      width: min(820px, 100%);
+      margin-inline: auto;
+      padding: clamp(2.5rem, 7vw, 5rem) clamp(1rem, 4vw, 2rem) 4rem;
+    }
+    header {
+      padding-bottom: 1.25rem;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 2.25rem;
+    }
+    h1 {
+      margin: 0 0 0.35em;
+      font-size: clamp(2.1rem, 5vw, 3.1rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 2.25rem 0 0.75rem;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+    .dek {
+      margin: 0 0 0.9rem;
+      max-width: 38em;
+      color: var(--ink-2);
+      font-size: 1.15rem;
+      line-height: 1.5;
+    }
+    .meta, footer {
+      color: var(--muted);
+      font: 0.78rem/1.6 var(--mono);
+    }
+    a {
+      color: var(--ink);
+      text-decoration-color: var(--rule-strong);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+    a:hover { text-decoration-color: currentColor; }
+    .latest {
+      display: block;
+      background: var(--paper);
+      border: 1px solid var(--rule-strong);
+      padding: 1.25rem 1.4rem;
+      text-decoration: none;
+      margin-bottom: 2rem;
+    }
+    .latest:hover { border-color: var(--ink); }
+    .latest-tag {
+      font: 600 0.75rem/1.4 var(--mono);
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .latest-title {
+      display: block;
+      margin: 0.25rem 0 0.4rem;
+      font-size: 1.45rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .latest-desc {
+      margin: 0;
+      color: var(--ink-2);
+      font-size: 1rem;
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font: 0.85rem/1.5 var(--mono);
+    }
+    th, td {
+      text-align: left;
+      padding: 0.65rem 0.75rem 0.65rem 0;
+      border-bottom: 1px solid var(--rule);
+      vertical-align: top;
+    }
+    th {
+      font-weight: 600;
+      color: var(--ink-2);
+      border-bottom: 1px solid var(--ink);
+    }
+    ul {
+      margin: 0 0 1.25rem;
+      padding-left: 1.35em;
+    }
+    li + li { margin-top: 0.4rem; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Image benchmark</h1>
+      <p class="dek">Versioned technical reports measuring prompt adherence, cost, and latency across image generation models. Image models are served through GMI Cloud.</p>
+      <p class="meta">Latest: v1.0 · Updated 26 November 2026</p>
+    </header>
+
+    <main>
+      <a class="latest" href="./v1/">
+        <span class="latest-tag">Latest report · v1.0</span>
+        <span class="latest-title">Image benchmark v1.0 (Run 01) &rarr;</span>
+        <p class="latest-desc">9 models tested, 6 returned images, 4 locked prompts, 24 yes/no checks, 69 scored images. GPT Image 2.6 Flare led with 68 of 72 checks (94.4%), one check ahead of Nano Banana 2.1.</p>
+      </a>
+
+      <h2>Versions</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Version</th>
+              <th>Date</th>
+              <th>Scope</th>
+              <th>Top score</th>
+              <th>Report</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>v1.0</td>
+              <td>2026-11-26</td>
+              <td>9 models, 4 prompts, 69 images</td>
+              <td>GPT Image 2.6 Flare (68/72)</td>
+              <td><a href="./v1/">Open v1</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>How versions work</h2>
+      <ul>
+        <li><strong>Minor updates (v1.0 &rarr; v1.1):</strong> a new model is added, or a previously blocked route succeeds, using the exact same locked prompts and checks. Scores stay directly comparable inside <code>v1/</code>.</li>
+        <li><strong>Major updates (v1 &rarr; v2):</strong> prompts, checks, or scoring rules change. The previous major report stays frozen and a new version directory opens.</li>
+      </ul>
+    </main>
+
+    <footer>
+      <span>Image generation provider: GMI Cloud</span>
+      <a href="https://github.com/puri-adityakumar/image-benchmark">Source repository on GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -35,10 +35,12 @@ bad=[h for h in p.hrefs if h.startswith("#") and h[1:] not in p.ids]; print("bro
 toc = re.search(r'<nav class="toc".*?</nav>', src, re.S).group(0)
 print("toc links:", len(re.findall(r'href="#', toc)))
 locals_=[x for x in p.srcs+p.hrefs if not re.match(r"(https?:|#|mailto:)", x)]
-missing=[x for x in locals_ if not (repo / x).exists()]
+missing=[x for x in locals_ if not (repo / x).resolve().exists()]
 print("local refs:", len(locals_), "missing:", missing)
 # dash / banned checks
-files = {"index.html": src, "assets/styles.css": (repo/"assets/styles.css").read_text(), "assets/toc.js": (repo/"assets/toc.js").read_text(), "README.md": (repo/"README.md").read_text()}
+files = {"index.html": src, "assets/styles.css": (repo/"assets/styles.css").read_text(), "assets/toc.js": (repo/"assets/toc.js").read_text()}
+if (repo / "README.md").exists():
+    files["README.md"] = (repo / "README.md").read_text()
 for name, t in files.items():
     em=[m.start() for m in re.finditer("\u2014", t)]
     en=[t[max(0,m.start()-12):m.start()+6] for m in re.finditer("\u2013", t)]
@@ -56,3 +58,6 @@ def words(x):
     import html as h; return len(h.unescape(x).split())
 prose = re.sub(r'<nav class="toc".*?</nav>|<table.*?</table>|<blockquote.*?</blockquote>|<pre>.*?</pre>|<figcaption>.*?</figcaption>|<ol class="checks".*?</ol>', "", body, flags=re.S)
 print("words total visible:", words(body), "prose only:", words(prose))
+missing_ids = [i for i in required + mounts if p.ids.get(i) != 1]
+if p.errors or p.stack or dupes or missing_ids or nonempty or bad or missing:
+    sys.exit(1)

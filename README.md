@@ -1,57 +1,57 @@
-# GMI Cloud image model benchmark: run 01
+# Image Benchmark
 
-A static technical report on how nine image models handled four locked prompts on GMI Cloud. Three AI judges scored 69 outputs blind, without seeing which model made them. Report v1.1.
+Versioned technical benchmark measuring prompt adherence, cost, and latency across image generation models. All image generation models in this benchmark are served through **GMI Cloud**.
 
-## Contents of the report
+## Repository layout
 
-1. Summary, with key figures
-2. Models and routes
-3. Test design
-4. Method: generation, blind judging, and the poster text audit
-5. Overall results
-6. Results by test
-7. Results by model
-8. Cost
-9. Latency
-10. Judge panel
-11. Limitations
+Each report version and each blog post keeps its own images and data inside its own folder. There is no shared top-level `assets/` directory.
 
-The appendix covers run settings, token use, judge instructions, data downloads, and method references.
-
-## Files
-
-- `index.html`: The report. Static tables are generated from the files in `data/`.
-- `assets/styles.css`: Page layout, type, tables, and the contents rail.
-- `assets/toc.js`: Highlights the current section in the contents and opens appendix entries when linked.
-- `assets/app.js`, `assets/ops.js`, `assets/app.css`, and `assets/ops.css`: Charts, image grids, and model profiles that fill the empty figure mounts in `index.html`.
-- `assets/images/`: All 54 text-to-image outputs and an archived first-attempt poster grid.
-- `data/`: Benchmark summary, per-image scores, judge token counts, model roster, and the browser data bundle (`report-data.js`).
-
-No build step is needed to view the report. Google Fonts is optional.
-
-## Rebuilding the page
-
-`index.html` is generated from `tools/index.template.html` and the files in `data/`. Edit the template, not `index.html`, then run:
-
-```bash
-python3 tools/build.py .
-python3 tools/validate.py .
+```text
+image-benchmark/
+├── reports/                      # Public static site deployed to GitHub Pages
+│   ├── index.html                # Version index
+│   └── v1/                       # Major version 1 report (self-contained HTML, data, images, build tools)
+├── docs/
+│   ├── decisions/                # Versioning rules, scope notes, pipeline architecture
+│   └── blog/                     # Narrative articles for Medium, X, etc. (one folder per post with its own images)
+└── pipeline/
+    ├── README.md                 # Current archive vs standalone pipeline roadmap
+    ├── RUNBOOK.md                # Step-by-step guide to add models (v1.x) or new tests (v2.0)
+    └── run-01/                   # Archived run-01 config, blind judge prompts, scripts, and unit tests
 ```
 
-`build.py` fills in every table, prompt, check list, figure and table number, and the contents list. `validate.py` checks structure, links, mounts, and style rules.
+## Versioning
 
-The edit scores are public, but the source artwork and 15 edit outputs are not. Prices are GMI Cloud list prices before discounts and exclude judge costs.
+- **Minor bump (`v1.0` -> `v1.1`):** a new model is added, or a previously blocked model succeeds, against the same locked prompts and checks. Updated inside `reports/v1/` and tagged in Git.
+- **Major bump (`v1` -> `v2`):** prompts, checks, or scoring rules change. `reports/v1/` stays frozen and a new `reports/v2/` directory is created.
 
-## Local preview
+See `docs/decisions/001-versioning-and-scope.md` for full rules.
 
-Open `index.html` in a browser or run a static server from the report directory:
+## Previewing the reports locally
 
 ```bash
-python3 -m http.server 8765
+python3 -m http.server 8765 --directory reports
 ```
 
-Then visit `http://localhost:8765`.
+Then open `http://localhost:8765` (version index) or `http://localhost:8765/v1/` (v1.0 report).
 
-## Hosting on GitHub Pages
+## Rebuilding and validating v1
 
-In the repository's Pages settings, choose **Deploy from a branch** and select `main` and `/ (root)`. `.nojekyll` lets GitHub serve the report and data directly.
+`reports/v1/index.html` is generated from `reports/v1/tools/index.template.html` and the files in `reports/v1/data/`. Edit the template or data, then run:
+
+```bash
+python3 reports/v1/tools/build.py reports/v1
+python3 reports/v1/tools/validate.py reports/v1
+```
+
+## Running pipeline tests
+
+```bash
+python3 -m unittest discover -s pipeline/run-01/scripts -p "test_*.py" -v
+```
+
+## Privacy and published media
+
+- Public text-to-image outputs (54 images in `v1.0`) and all scored data (including edit scores) are included in `reports/v1/`.
+- The third-party edit source artwork, the 15 edit outputs, raw run logs, and provider credentials are kept local and ignored by Git.
+- Prices reported are GMI Cloud list prices before discounts and exclude judge LLM token spend.
