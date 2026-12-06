@@ -1,57 +1,55 @@
+![Image benchmark](reports/v1/assets/images/og-image.jpg)
+
 # Image Benchmark
 
-Versioned technical benchmark measuring prompt adherence, cost, and latency across image generation models. All image generation models in this benchmark are served through **GMI Cloud**.
+A blind, checklist-driven benchmark testing how well image models follow hard prompts, preserve edits, and balance speed and price.
+
+**[Read the v1.0 report](https://puri-adityakumar.github.io/image-benchmark/v1/)** · **[All versions](https://puri-adityakumar.github.io/image-benchmark/)**
+
+## Overview
+
+Product demos and vibe-based galleries rarely show whether an image model obeys every detail in a dense prompt, edits only the target region without drifting the rest of an illustration, or justifies its per-image price and wait time. This benchmark measures checklist accuracy, list cost, and end-to-end latency on a fixed set of constrained tasks so builders can compare models on hard requirements rather than cherry-picked aesthetics.
+
+Version 1.0 evaluates **9 image models** across six labs served through [GMI Cloud](https://docs.gmicloud.ai/model-quickstarts/image/about) on **4 locked prompts** and **24 binary yes/no checks** (**69 scored images** from 6 working routes; 3 blocked routes documented transparently). In v1.0, **GPT Image 2.6 Flare** and **Nano Banana 2.1** tied for first at **70 of 72 checks (97.2%)**.
+
+## How it works
+
+Every image is assigned a random blind ID, shuffled into 12 batches, and scored independently by five read-only vision judges across five labs (GPT-6.2 Astra, Claude Fable 5.2, Gemini 4 Neon, Grok 4.7, and Kimi K3.1 Pro). Three matching votes decide each check; poster text is audited separately with Tesseract OCR.
+
+![Benchmark harness pipeline](reports/v1/assets/images/pipeline-diagram.png)
 
 ## Repository layout
 
-Each report version and each blog post keeps its own images and data inside its own folder. There is no shared top-level `assets/` directory.
-
 ```text
-image-benchmark/
-├── reports/                      # Public static site deployed to GitHub Pages
-│   ├── index.html                # Version index
-│   └── v1/                       # Major version 1 report (self-contained HTML, data, images, build tools)
-├── docs/
-│   ├── decisions/                # Versioning rules, scope notes, pipeline architecture
-│   └── blog/                     # Narrative articles for Medium, X, etc. (one folder per post with its own images)
-└── pipeline/
-    ├── README.md                 # Current archive vs standalone pipeline roadmap
-    ├── RUNBOOK.md                # Step-by-step guide to add models (v1.x) or new tests (v2.0)
-    └── run-01/                   # Archived run-01 config, blind judge prompts, scripts, and unit tests
+reports/         # Static site for GitHub Pages (index + self-contained reports/v1/)
+pipeline/run-01/ # Locked prompts, 5-judge blind runner, exporter, and unit tests
+docs/            # Versioning rules, scope decisions, and narrative blog drafts
 ```
 
-## Versioning
-
-- **Minor bump (`v1.0` -> `v1.1`):** a new model is added, or a previously blocked model succeeds, against the same locked prompts and checks. Updated inside `reports/v1/` and tagged in Git.
-- **Major bump (`v1` -> `v2`):** prompts, checks, or scoring rules change. `reports/v1/` stays frozen and a new `reports/v2/` directory is created.
-
-See `docs/decisions/001-versioning-and-scope.md` for full rules.
-
-## Previewing the reports locally
+## Run locally
 
 ```bash
+# Preview the static report site at http://localhost:8765/v1/
 python3 -m http.server 8765 --directory reports
-```
 
-Then open `http://localhost:8765` (version index) or `http://localhost:8765/v1/` (v1.0 report).
-
-## Rebuilding and validating v1
-
-`reports/v1/index.html` is generated from `reports/v1/tools/index.template.html` and the files in `reports/v1/data/`. Edit the template or data, then run:
-
-```bash
+# Rebuild and validate reports/v1/index.html
 python3 reports/v1/tools/build.py reports/v1
 python3 reports/v1/tools/validate.py reports/v1
-```
 
-## Running pipeline tests
-
-```bash
+# Run pipeline unit tests
 python3 -m unittest discover -s pipeline/run-01/scripts -p "test_*.py" -v
 ```
 
-## Privacy and published media
+### Privacy and methodology notes
 
-- Public text-to-image outputs (54 images in `v1.0`) and all scored data (including edit scores) are included in `reports/v1/`.
-- The third-party edit source artwork, the 15 edit outputs, raw run logs, and provider credentials are kept local and ignored by Git.
-- Prices reported are GMI Cloud list prices before discounts and exclude judge LLM token spend.
+- Public text-to-image outputs (54 images) and all scored data (including edit scores) live in `reports/v1/`.
+- The third-party edit source illustration, 15 edit outputs, raw run logs, and credentials stay local and gitignored.
+- Prices reflect GMI Cloud list prices before discounts and exclude judge token spend.
+
+## Author
+
+Built by **Aditya Kumar Puri**
+
+- Portfolio: [adityalogs.xyz](https://adityalogs.xyz)
+- X (Twitter): [@adityawaslost](https://x.com/adityawaslost)
+- LinkedIn: [linkedin.com/in/puriadityakumar](https://www.linkedin.com/in/puriadityakumar/)
