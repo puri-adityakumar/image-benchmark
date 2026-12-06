@@ -7,7 +7,7 @@
   <meta name="description" content="Versioned technical benchmark reports testing how well image models follow hard prompts, preserve edits, and balance speed and price.">
   <meta name="author" content="Aditya (@adityawaslost)">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#3b636a">
+  <meta name="theme-color" content="#193756">
   <link rel="canonical" href="https://puri-adityakumar.github.io/image-benchmark/">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <meta property="og:type" content="website">
@@ -39,6 +39,7 @@
     "url": "https://puri-adityakumar.github.io/image-benchmark/",
     "image": "https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg",
     "inLanguage": "en",
+    "dateModified": "2026-12-06",
     "author": {
       "@type": "Person",
       "name": "Aditya",
@@ -46,7 +47,9 @@
       "url": "https://x.com/adityawaslost",
       "sameAs": [
         "https://x.com/adityawaslost",
-        "https://github.com/puri-adityakumar"
+        "https://github.com/puri-adityakumar",
+        "https://www.linkedin.com/in/puriadityakumar/",
+        "https://adityalogs.xyz"
       ]
     },
     "hasPart": [
@@ -64,174 +67,443 @@
     :root {
       --bg: #faf9f5;
       --paper: #ffffff;
+      --well: #f1efe8;
       --ink: #1c1b18;
       --ink-2: #4a4843;
       --muted: #75726b;
       --rule: #e4e1d8;
       --rule-strong: #cfcbc0;
+      --accent: #1f4d7a;
       --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
       --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --page: 1040px;
+      --gutter: clamp(1rem, 4vw, 2rem);
     }
+
     *, *::before, *::after { box-sizing: border-box; }
+
     body {
       margin: 0;
       background: var(--bg);
       color: var(--ink);
       font: 1.125rem/1.6 var(--serif);
+      -webkit-font-smoothing: antialiased;
     }
-    .page {
-      width: min(820px, 100%);
-      margin-inline: auto;
-      padding: clamp(2.5rem, 7vw, 5rem) clamp(1rem, 4vw, 2rem) 4rem;
-    }
-    header {
-      padding-bottom: 1.25rem;
-      border-bottom: 2px solid var(--ink);
-      margin-bottom: 2.25rem;
-    }
-    h1 {
-      margin: 0 0 0.35em;
-      font-size: clamp(2.1rem, 5vw, 3.1rem);
+
+    h1, h2 {
+      margin: 0 0 0.55em;
       font-weight: 600;
-      line-height: 1.12;
-      letter-spacing: -0.02em;
+      line-height: 1.15;
+      text-wrap: balance;
     }
-    h2 {
-      margin: 2.25rem 0 0.75rem;
-      font-size: 1.45rem;
-      font-weight: 600;
-      line-height: 1.2;
-      letter-spacing: -0.01em;
-    }
-    .dek {
-      margin: 0 0 0.9rem;
-      max-width: 38em;
-      color: var(--ink-2);
-      font-size: 1.15rem;
-      line-height: 1.5;
-    }
-    .meta, footer {
-      color: var(--muted);
-      font: 0.78rem/1.6 var(--mono);
-    }
+
+    p { margin: 0 0 1em; }
+
     a {
       color: var(--ink);
       text-decoration-color: var(--rule-strong);
       text-decoration-thickness: 1px;
       text-underline-offset: 0.18em;
     }
+
     a:hover { text-decoration-color: currentColor; }
-    .latest {
-      display: block;
-      background: var(--paper);
-      border: 1px solid var(--rule-strong);
-      padding: 1.25rem 1.4rem;
-      text-decoration: none;
-      margin-bottom: 2rem;
+
+    :focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
     }
-    .latest:hover { border-color: var(--ink); }
-    .latest-tag {
-      font: 600 0.75rem/1.4 var(--mono);
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
+
+    .page {
+      width: min(var(--page), 100%);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
     }
-    .latest-title {
-      display: block;
-      margin: 0.25rem 0 0.4rem;
-      font-size: 1.45rem;
-      font-weight: 600;
-      line-height: 1.25;
-      color: var(--ink);
-    }
-    .latest-desc {
-      margin: 0;
-      color: var(--ink-2);
-      font-size: 1rem;
-    }
-    .table-wrap { overflow-x: auto; }
-    table {
+
+    /* Cover header in shades of blue. */
+
+    .report-header {
+      position: relative;
       width: 100%;
-      border-collapse: collapse;
-      font: 0.85rem/1.5 var(--mono);
+      overflow: hidden;
+      background: #193756;
+      color: var(--bg);
+      border-bottom: 2px solid var(--ink);
     }
-    th, td {
-      text-align: left;
-      padding: 0.65rem 0.75rem 0.65rem 0;
-      border-bottom: 1px solid var(--rule);
-      vertical-align: top;
+
+    .cover-banner-img {
+      position: absolute;
+      inset: auto 0 0 0;
+      display: block;
+      width: 100%;
+      height: auto;
+      pointer-events: none;
     }
-    th {
-      font-weight: 600;
-      color: var(--ink-2);
-      border-bottom: 1px solid var(--ink);
+
+    .header-inner {
+      position: relative;
+      z-index: 1;
+      width: min(var(--page), 100%);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+      padding-block: clamp(1.75rem, 3.8vw, 2.75rem) clamp(11.5rem, 29.5vw, 26.5rem);
     }
-    ul {
-      margin: 0 0 1.25rem;
-      padding-left: 1.35em;
+
+    .report-header h1 {
+      max-width: 15em;
+      margin-bottom: 0.2em;
+      color: var(--bg);
+      font-size: clamp(2.65rem, 6.2vw, 4.35rem);
+      letter-spacing: -0.022em;
     }
-    li + li { margin-top: 0.4rem; }
-    footer {
-      margin-top: 3rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--rule);
+
+    .byline {
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.75rem;
+      margin: 0 0 1.2rem;
+      color: rgba(250, 249, 245, 0.88);
+      font: clamp(0.88rem, 1.3vw, 1rem)/1.4 var(--mono);
+    }
+
+    .byline a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      color: var(--bg);
+      white-space: nowrap;
+      text-decoration-color: rgba(250, 249, 245, 0.45);
+    }
+
+    .byline a:hover { text-decoration-color: var(--bg); }
+
+    .byline-avatar-frame {
+      flex: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      padding: 1.5px;
+      background: rgba(250, 249, 245, 0.82);
+      clip-path: circle(50%);
+    }
+
+    .byline-avatar {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      clip-path: circle(50%);
+    }
+
+    .byline-icon { flex: none; display: block; }
+    .byline-sep { opacity: 0.65; }
+
+    .dek {
+      max-width: 34em;
+      margin-bottom: 1rem;
+      color: rgba(250, 249, 245, 0.92);
+      font-size: clamp(1.1rem, 2.15vw, 1.3rem);
+      line-height: 1.45;
+    }
+
+    .report-header .meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem 0.6rem;
+      margin: 0;
+      color: rgba(250, 249, 245, 0.9);
+      font: 0.8125rem/1.6 var(--mono);
+    }
+
+    .meta-sep { opacity: 0.65; }
+
+    .report-header :focus-visible { outline-color: var(--bg); }
+
+    .version-pill {
+      display: inline-block;
+      padding: 0.08rem 0.5rem;
+      border: 1px solid rgba(250, 249, 245, 0.75);
+      border-radius: 2px;
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .version-pill:hover {
+      border-color: var(--paper);
+      background: var(--paper);
+    }
+
+    /* Main column: Versions list only. */
+
+    main {
+      padding-block: clamp(2.5rem, 6vw, 4rem) 0;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
       justify-content: space-between;
-      gap: 0.5rem 1.5rem;
+      gap: 1rem;
+      padding-top: 0.85rem;
+      border-top: 2px solid var(--ink);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(1.5rem, 3vw, 1.9rem);
+      letter-spacing: -0.01em;
+    }
+
+    .section-note {
+      color: var(--muted);
+      font: 0.75rem/1.4 var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    .cta {
+      display: inline-block;
+      color: var(--accent);
+      font: 600 0.85rem/1.4 var(--mono);
+      white-space: nowrap;
+      text-decoration-color: rgba(31, 77, 122, 0.35);
+    }
+
+    .cta:hover { text-decoration-color: var(--accent); }
+
+    /* Versions table */
+
+    .table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+      width: 100%;
+      min-width: 640px;
+      border-collapse: collapse;
+      font: 0.85rem/1.5 var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    th, td {
+      padding: 0.85rem 1.1rem 0.85rem 0;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    thead th {
+      color: var(--ink-2);
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    tbody tr { transition: background-color 120ms ease; }
+    tbody tr:hover { background: var(--well); }
+    tbody tr:last-child td { border-bottom: 2px solid var(--ink); }
+
+    th:first-child, td:first-child { padding-left: 0.6rem; }
+    th:last-child, td:last-child { padding-right: 0.6rem; }
+
+    .nowrap { white-space: nowrap; }
+    .num { font-variant-numeric: tabular-nums; }
+    .col-report { text-align: right; }
+
+    .badge {
+      display: inline-block;
+      padding: 0.05rem 0.45rem;
+      border: 1px solid var(--rule-strong);
+      border-radius: 2px;
+      background: var(--well);
+      color: var(--ink);
+      font: 600 0.78rem/1.5 var(--mono);
+      white-space: nowrap;
+    }
+
+    .cell-strong { color: var(--ink); }
+    .cell-muted { color: var(--ink-2); }
+
+    /* Footer: colophon, then full-bleed blue landscape banner. */
+
+    .colophon {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem 2rem;
+      margin-top: clamp(3rem, 7vw, 4.5rem);
+      padding-block: 1.1rem 1.25rem;
+      border-top: 1px solid var(--rule-strong);
+      color: var(--muted);
+      font: 0.78rem/1.6 var(--mono);
+    }
+
+    .colophon p { margin: 0; }
+
+    .colophon ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.25rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .colophon a { color: var(--ink-2); white-space: nowrap; }
+    .colophon a:hover { color: var(--ink); }
+
+    .report-footer { width: 100%; }
+
+    .footer-banner {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .footer-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 520px;
+      object-fit: cover;
+      object-position: center bottom;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      tbody tr { transition: none; }
+    }
+
+    @media (max-width: 48rem) {
+      .cover-banner-img {
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 62% bottom;
+      }
+
+      .header-inner { padding-bottom: 17.5rem; }
+
+      table { min-width: 0; }
+      thead { display: none; }
+
+      tbody tr {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        gap: 0.45rem 0.75rem;
+        align-items: baseline;
+        padding: 0.95rem 0;
+        border-top: 1px solid var(--rule-strong);
+        border-bottom: 2px solid var(--ink);
+      }
+
+      tbody tr:hover { background: transparent; }
+
+      tbody td,
+      tbody tr:last-child td {
+        padding: 0;
+        border: 0;
+      }
+
+      th:first-child, td:first-child,
+      th:last-child, td:last-child {
+        padding-left: 0;
+        padding-right: 0;
+      }
+
+      tbody td:nth-child(1) { grid-column: 1; grid-row: 1; }
+      tbody td:nth-child(2) { grid-column: 2; grid-row: 1; color: var(--muted); }
+      tbody td:nth-child(5) { grid-column: 3; grid-row: 1; text-align: right; }
+      tbody td:nth-child(3) { grid-column: 1 / -1; grid-row: 2; }
+      tbody td:nth-child(4) { grid-column: 1 / -1; grid-row: 3; }
+      tbody td:nth-child(4)::before {
+        content: "Top score: ";
+        color: var(--muted);
+        font-weight: 400;
+      }
+    }
+
+    @media (max-width: 35rem) {
+      .byline-sep { display: none; }
+      .section-note { display: none; }
     }
   </style>
 </head>
 <body>
-  <div class="page">
-    <header>
+  <header class="report-header">
+    <img class="cover-banner-img" src="./index-cover-banner.jpg" width="2000" height="1126" alt="" decoding="async" fetchpriority="high">
+    <div class="header-inner">
       <h1>Image benchmark</h1>
+      <p class="byline">
+        <span>by</span>
+        <a href="https://x.com/adityawaslost" target="_blank" rel="noopener author"><span class="byline-avatar-frame" aria-hidden="true"><img class="byline-avatar" src="./v1/assets/images/author-avatar.jpg" width="160" height="160" alt="" decoding="async"></span><svg class="byline-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>@adityawaslost</a>
+        <span class="byline-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/puri-adityakumar" target="_blank" rel="noopener author"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path></svg>puri-adityakumar</a>
+        <span class="byline-sep" aria-hidden="true">·</span>
+        <a href="https://adityalogs.xyz" target="_blank" rel="noopener author"><svg class="byline-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 2.75a9.25 9.25 0 1 0 0 18.5 9.25 9.25 0 0 0 0-18.5zM2.75 12h18.5M12 2.75c2.4 2.5 3.6 5.6 3.6 9.25S14.4 18.75 12 21.25M12 2.75C9.6 5.25 8.4 8.35 8.4 12s1.2 6.75 3.6 9.25"></path></svg>adityalogs.xyz</a>
+      </p>
       <p class="dek">A blind, checklist-driven test of how well image models follow hard prompts, preserve edits, and balance speed and price.</p>
-      <p class="meta">Latest: v1.0 · Last updated <time datetime="2026-12-06">6 December 2026</time></p>
-    </header>
+      <p class="meta"><a class="version-pill" href="./v1/" title="Open the v1.0 report" aria-label="Version 1.0, open the latest report">v1.0</a> <span class="meta-sep" aria-hidden="true">·</span> <span>Last updated <time datetime="2026-12-06">6 December 2026</time></span></p>
+    </div>
+  </header>
 
+  <div class="page">
     <main>
-      <a class="latest" href="./v1/">
-        <span class="latest-tag">Latest report · v1.0</span>
-        <span class="latest-title">Image benchmark v1.0 &rarr;</span>
-        <p class="latest-desc">9 models tested, 6 returned images, 4 locked prompts, 24 yes/no checks, 69 scored images, 5 blind judges. GPT Image 2.6 Flare and Nano Banana 2.1 tied for first with 70 of 72 checks (97.2%).</p>
-      </a>
-
-      <h2>Versions</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Version</th>
-              <th>Date</th>
-              <th>Scope</th>
-              <th>Top score</th>
-              <th>Report</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>v1.0</td>
-              <td>2026-12-06</td>
-              <td>9 models, 4 prompts, 69 images, 5 blind judges</td>
-              <td>GPT Image 2.6 Flare &amp; Nano Banana 2.1 (70/72)</td>
-              <td><a href="./v1/">Open v1</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>How versions work</h2>
-      <ul>
-        <li><strong>Minor updates (v1.0 &rarr; v1.1):</strong> a new model is added, or a previously blocked route succeeds, using the exact same locked prompts and checks. Scores stay directly comparable inside <code>v1/</code>.</li>
-        <li><strong>Major updates (v1 &rarr; v2):</strong> prompts, checks, or scoring rules change. The previous major report stays frozen and a new version directory opens.</li>
-      </ul>
+      <section aria-labelledby="versions-title">
+        <div class="section-head">
+          <h2 id="versions-title">Versions</h2>
+          <span class="section-note">1 report</span>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col" class="nowrap">Version</th>
+                <th scope="col" class="nowrap">Date</th>
+                <th scope="col">Scope</th>
+                <th scope="col">Top score</th>
+                <th scope="col" class="nowrap col-report">Report</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="nowrap"><span class="badge">v1.0</span></td>
+                <td class="nowrap num"><time datetime="2026-12-06">2026-12-06</time></td>
+                <td class="cell-muted">9 models, 4 prompts, 69 images, 5 blind judges</td>
+                <td class="cell-strong">GPT Image 2.6 Flare &amp; Nano Banana 2.1 <span class="num nowrap">(70/72)</span></td>
+                <td class="nowrap col-report"><a class="cta" href="./v1/">Open v1&nbsp;&rarr;</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
     </main>
 
-    <footer>
-      <span>By <a href="https://x.com/adityawaslost" rel="noopener author">@adityawaslost</a> · Image provider: GMI Cloud</span>
-      <a href="https://github.com/puri-adityakumar/image-benchmark">Source repository on GitHub</a>
-    </footer>
+    <div class="colophon">
+      <p>Image benchmark by Aditya · Image provider: GMI Cloud</p>
+      <ul>
+        <li><a href="https://adityalogs.xyz" target="_blank" rel="noopener author">Portfolio</a></li>
+        <li><a href="https://x.com/adityawaslost" target="_blank" rel="noopener author">X</a></li>
+        <li><a href="https://www.linkedin.com/in/puriadityakumar/" target="_blank" rel="noopener author">LinkedIn</a></li>
+        <li><a href="https://github.com/puri-adityakumar/image-benchmark" target="_blank" rel="noopener">GitHub repo</a></li>
+      </ul>
+    </div>
   </div>
+
+  <footer class="report-footer">
+    <div class="footer-banner" aria-hidden="true">
+      <img src="./index-footer-banner.jpg" width="2000" height="856" alt="" decoding="async">
+    </div>
+  </footer>
 </body>
 </html>
