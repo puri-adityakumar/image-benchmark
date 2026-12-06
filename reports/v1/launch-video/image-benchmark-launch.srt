@@ -1,0 +1,91 @@
+1
+00:00:00,610 --> 00:00:03,920
+Most image leaderboards are beauty contests.
+
+2
+00:00:03,920 --> 00:00:05,650
+A polished render wins the vote,
+
+3
+00:00:05,650 --> 00:00:07,300
+even when it misses the brief,
+
+4
+00:00:07,300 --> 00:00:09,900
+drops a detail, or breaks an edit.
+
+5
+00:00:10,700 --> 00:00:12,350
+So I built Image Benchmark:
+
+6
+00:00:12,350 --> 00:00:15,030
+an open, checklist-driven test of nine models
+
+7
+00:00:15,030 --> 00:00:16,730
+across four hard prompts
+
+8
+00:00:16,730 --> 00:00:20,430
+three text-to-image, and one real image edit.
+
+9
+00:00:20,910 --> 00:00:23,270
+Every model runs the exact same prompt
+
+10
+00:00:23,270 --> 00:00:25,760
+through GMI Cloud, three times each.
+
+11
+00:00:25,760 --> 00:00:27,840
+Outputs are stripped of model names
+
+12
+00:00:27,840 --> 00:00:30,520
+and shuffled into blind batches.
+
+13
+00:00:31,010 --> 00:00:33,290
+Instead of one biased grader,
+
+14
+00:00:33,290 --> 00:00:36,020
+five vision models judge every image independently:
+
+15
+00:00:36,020 --> 00:00:39,260
+GPT-6.2 Astra, Claude Fable 5.2,
+
+16
+00:00:39,260 --> 00:00:44,810
+Gemini 4 Neon, Grok 4.7, and Kimi K3.1 Pro.
+
+17
+00:00:45,410 --> 00:00:48,500
+Each judge scores six binary yes-or-no checks
+
+18
+00:00:48,500 --> 00:00:49,690
+with zero cross-talk.
+
+19
+00:00:49,690 --> 00:00:52,620
+A check only passes with three-of-five consensus
+
+20
+00:00:52,620 --> 00:00:54,640
+alongside tracked speed and cost.
+
+21
+00:00:55,710 --> 00:01:00,220
+In v1.0, GPT Image 2.6 Flare
+
+22
+00:01:00,220 --> 00:01:04,640
+and Nano Banana 2.1 tied at seventy of seventy-two.
+
+23
+00:01:04,640 --> 00:01:07,010
+The full report is live.

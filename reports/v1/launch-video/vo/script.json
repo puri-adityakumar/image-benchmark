@@ -1,0 +1,13 @@
+{
+  "language": "en-IN",
+  "pace": 1.3,
+  "stockSpeaker": "shubh_en_narration",
+  "scenes": [
+    { "id": "problem", "say": "Most image leaderboards are beauty contests. A polished render wins the vote, even when it misses the brief, drops a detail, or breaks an edit." },
+    { "id": "scope", "say": "So I built Image Benchmark: an open, checklist-driven test of nine models across four hard prompts. Three text-to-image, and one real image edit." },
+    { "id": "pipeline", "say": "Every model runs the exact same prompt through GMI Cloud, three times each. Outputs are stripped of model names, and shuffled into blind batches." },
+    { "id": "judges", "say": "Instead of one biased grader, five vision models judge every image independently: GPT six point two Astra, Claude Fable five point two, Gemini four Neon, Grok four point seven, and Kimi K three point one Pro." },
+    { "id": "evaluation", "say": "Each judge scores six binary, yes-or-no checks, with zero cross-talk. A check only passes with three-of-five consensus, alongside tracked speed and cost." },
+    { "id": "results", "say": "In version one point oh, GPT Image two point six Flare and Nano Banana two point one tied at seventy of seventy-two. The full report is live." }
+  ]
+}

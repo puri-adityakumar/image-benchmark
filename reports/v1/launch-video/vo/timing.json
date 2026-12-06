@@ -1,0 +1,866 @@
+{
+  "problem": {
+    "file": "build/voice/scene-1-problem.wav",
+    "raw": 11.167,
+    "duration": 9.183,
+    "errors": 0,
+    "transcript": "Most image leaderboards are beauty contests. A polished render wins the vote even when it misses the brief, drops a detail, or breaks an edit.",
+    "words": [
+      {
+        "text": "Most",
+        "start": 0.013,
+        "end": 0.286
+      },
+      {
+        "text": "image",
+        "start": 0.286,
+        "end": 0.556
+      },
+      {
+        "text": "leaderboards",
+        "start": 0.563,
+        "end": 1.106
+      },
+      {
+        "text": "are",
+        "start": 1.107,
+        "end": 1.371
+      },
+      {
+        "text": "beauty",
+        "start": 1.774,
+        "end": 2.11
+      },
+      {
+        "text": "contests.",
+        "start": 2.316,
+        "end": 2.968
+      },
+      {
+        "text": "A",
+        "start": 3.322,
+        "end": 3.365
+      },
+      {
+        "text": "polished",
+        "start": 3.365,
+        "end": 3.685
+      },
+      {
+        "text": "render",
+        "start": 3.685,
+        "end": 4.034
+      },
+      {
+        "text": "wins",
+        "start": 4.034,
+        "end": 4.336
+      },
+      {
+        "text": "the",
+        "start": 4.336,
+        "end": 4.435
+      },
+      {
+        "text": "vote",
+        "start": 4.441,
+        "end": 4.784
+      },
+      {
+        "text": "even",
+        "start": 5.055,
+        "end": 5.32
+      },
+      {
+        "text": "when",
+        "start": 5.32,
+        "end": 5.438
+      },
+      {
+        "text": "it",
+        "start": 5.438,
+        "end": 5.569
+      },
+      {
+        "text": "misses",
+        "start": 5.572,
+        "end": 5.836
+      },
+      {
+        "text": "the",
+        "start": 5.836,
+        "end": 5.915
+      },
+      {
+        "text": "brief,",
+        "start": 5.921,
+        "end": 6.329
+      },
+      {
+        "text": "drops",
+        "start": 6.699,
+        "end": 6.983
+      },
+      {
+        "text": "a",
+        "start": 7.024,
+        "end": 7.029
+      },
+      {
+        "text": "detail,",
+        "start": 7.029,
+        "end": 7.468
+      },
+      {
+        "text": "or",
+        "start": 7.892,
+        "end": 8.003
+      },
+      {
+        "text": "breaks",
+        "start": 8.004,
+        "end": 8.375
+      },
+      {
+        "text": "an",
+        "start": 8.376,
+        "end": 8.462
+      },
+      {
+        "text": "edit.",
+        "start": 8.463,
+        "end": 8.804
+      }
+    ]
+  },
+  "scope": {
+    "file": "build/voice/scene-2-scope.wav",
+    "raw": 11.444,
+    "duration": 9.581,
+    "errors": 0,
+    "transcript": "So I built Image Benchmark, an open checklist-driven test of nine models across four hard prompts: three text-to-image and one real image edit.",
+    "words": [
+      {
+        "text": "So",
+        "start": 0.003,
+        "end": 0.105
+      },
+      {
+        "text": "I",
+        "start": 0.175,
+        "end": 0.18
+      },
+      {
+        "text": "built",
+        "start": 0.18,
+        "end": 0.422
+      },
+      {
+        "text": "Image",
+        "start": 0.424,
+        "end": 0.703
+      },
+      {
+        "text": "Benchmark,",
+        "start": 0.704,
+        "end": 1.272
+      },
+      {
+        "text": "an",
+        "start": 1.65,
+        "end": 1.737
+      },
+      {
+        "text": "open",
+        "start": 1.737,
+        "end": 2.066
+      },
+      {
+        "text": "checklist-driven",
+        "start": 2.186,
+        "end": 3.154
+      },
+      {
+        "text": "test",
+        "start": 3.154,
+        "end": 3.502
+      },
+      {
+        "text": "of",
+        "start": 3.502,
+        "end": 3.703
+      },
+      {
+        "text": "nine",
+        "start": 3.707,
+        "end": 3.936
+      },
+      {
+        "text": "models",
+        "start": 3.936,
+        "end": 4.334
+      },
+      {
+        "text": "across",
+        "start": 4.334,
+        "end": 4.716
+      },
+      {
+        "text": "four",
+        "start": 4.717,
+        "end": 4.974
+      },
+      {
+        "text": "hard",
+        "start": 4.974,
+        "end": 5.229
+      },
+      {
+        "text": "prompts:",
+        "start": 5.23,
+        "end": 5.667
+      },
+      {
+        "text": "three",
+        "start": 6.033,
+        "end": 6.208
+      },
+      {
+        "text": "text-to-image",
+        "start": 6.208,
+        "end": 7.209
+      },
+      {
+        "text": "and",
+        "start": 7.584,
+        "end": 7.751
+      },
+      {
+        "text": "one",
+        "start": 7.752,
+        "end": 8.008
+      },
+      {
+        "text": "real",
+        "start": 8.008,
+        "end": 8.354
+      },
+      {
+        "text": "image",
+        "start": 8.653,
+        "end": 8.896
+      },
+      {
+        "text": "edit.",
+        "start": 8.896,
+        "end": 9.229
+      }
+    ]
+  },
+  "pipeline": {
+    "file": "build/voice/scene-3-pipeline.wav",
+    "raw": 10.472,
+    "duration": 9.473,
+    "errors": 0,
+    "transcript": "Every model runs the exact same prompt through GMI Cloud three times each. Outputs are stripped of model names and shuffled into blind batches.",
+    "words": [
+      {
+        "text": "Every",
+        "start": 0.013,
+        "end": 0.247
+      },
+      {
+        "text": "model",
+        "start": 0.248,
+        "end": 0.636
+      },
+      {
+        "text": "runs",
+        "start": 0.784,
+        "end": 1.082
+      },
+      {
+        "text": "the",
+        "start": 1.082,
+        "end": 1.167
+      },
+      {
+        "text": "exact",
+        "start": 1.167,
+        "end": 1.627
+      },
+      {
+        "text": "same",
+        "start": 1.71,
+        "end": 1.933
+      },
+      {
+        "text": "prompt",
+        "start": 1.933,
+        "end": 2.226
+      },
+      {
+        "text": "through",
+        "start": 2.373,
+        "end": 2.617
+      },
+      {
+        "text": "GMI",
+        "start": 2.623,
+        "end": 2.978
+      },
+      {
+        "text": "Cloud",
+        "start": 2.981,
+        "end": 3.286
+      },
+      {
+        "text": "three",
+        "start": 3.686,
+        "end": 3.852
+      },
+      {
+        "text": "times",
+        "start": 3.852,
+        "end": 4.178
+      },
+      {
+        "text": "each.",
+        "start": 4.182,
+        "end": 4.476
+      },
+      {
+        "text": "Outputs",
+        "start": 4.863,
+        "end": 5.314
+      },
+      {
+        "text": "are",
+        "start": 5.315,
+        "end": 5.434
+      },
+      {
+        "text": "stripped",
+        "start": 5.434,
+        "end": 5.682
+      },
+      {
+        "text": "of",
+        "start": 5.682,
+        "end": 5.813
+      },
+      {
+        "text": "model",
+        "start": 5.816,
+        "end": 6.116
+      },
+      {
+        "text": "names",
+        "start": 6.116,
+        "end": 6.562
+      },
+      {
+        "text": "and",
+        "start": 6.941,
+        "end": 7.275
+      },
+      {
+        "text": "shuffled",
+        "start": 7.452,
+        "end": 7.857
+      },
+      {
+        "text": "into",
+        "start": 7.861,
+        "end": 8.209
+      },
+      {
+        "text": "blind",
+        "start": 8.21,
+        "end": 8.575
+      },
+      {
+        "text": "batches.",
+        "start": 8.576,
+        "end": 9.124
+      }
+    ]
+  },
+  "judges": {
+    "file": "build/voice/scene-4-judges.wav",
+    "raw": 15.436,
+    "duration": 13.37,
+    "errors": 1,
+    "transcript": "Instead of one biased grader, five vision models judge every image independently: GPT six point two, Astra, Claude Fable five point two, Gemini four, Neon, Grok four point seven, and Kimmy K three point one Pro.",
+    "words": [
+      {
+        "text": "Instead",
+        "start": 0.014,
+        "end": 0.398
+      },
+      {
+        "text": "of",
+        "start": 0.401,
+        "end": 0.71
+      },
+      {
+        "text": "one",
+        "start": 0.752,
+        "end": 1.096
+      },
+      {
+        "text": "biased",
+        "start": 1.096,
+        "end": 1.544
+      },
+      {
+        "text": "grader,",
+        "start": 1.545,
+        "end": 1.874
+      },
+      {
+        "text": "five",
+        "start": 2.291,
+        "end": 2.466
+      },
+      {
+        "text": "vision",
+        "start": 2.466,
+        "end": 2.714
+      },
+      {
+        "text": "models",
+        "start": 2.714,
+        "end": 3.091
+      },
+      {
+        "text": "judge",
+        "start": 3.093,
+        "end": 3.409
+      },
+      {
+        "text": "every",
+        "start": 3.544,
+        "end": 3.797
+      },
+      {
+        "text": "image",
+        "start": 3.797,
+        "end": 3.998
+      },
+      {
+        "text": "independently:",
+        "start": 3.998,
+        "end": 4.602
+      },
+      {
+        "text": "GPT",
+        "start": 5.016,
+        "end": 5.504
+      },
+      {
+        "text": "six",
+        "start": 5.589,
+        "end": 5.792
+      },
+      {
+        "text": "point",
+        "start": 5.793,
+        "end": 6.009
+      },
+      {
+        "text": "two,",
+        "start": 6.009,
+        "end": 6.112
+      },
+      {
+        "text": "Astra,",
+        "start": 6.113,
+        "end": 6.412
+      },
+      {
+        "text": "Claude",
+        "start": 6.789,
+        "end": 7.032
+      },
+      {
+        "text": "Fable",
+        "start": 7.032,
+        "end": 7.305
+      },
+      {
+        "text": "five",
+        "start": 7.306,
+        "end": 7.543
+      },
+      {
+        "text": "point",
+        "start": 7.543,
+        "end": 7.811
+      },
+      {
+        "text": "two,",
+        "start": 7.827,
+        "end": 8.15
+      },
+      {
+        "text": "Gemini",
+        "start": 8.257,
+        "end": 8.751
+      },
+      {
+        "text": "four,",
+        "start": 9.155,
+        "end": 9.373
+      },
+      {
+        "text": "Neon,",
+        "start": 9.597,
+        "end": 9.915
+      },
+      {
+        "text": "Grok",
+        "start": 10.115,
+        "end": 10.323
+      },
+      {
+        "text": "four",
+        "start": 10.323,
+        "end": 10.524
+      },
+      {
+        "text": "point",
+        "start": 10.525,
+        "end": 10.764
+      },
+      {
+        "text": "seven,",
+        "start": 10.765,
+        "end": 11.075
+      },
+      {
+        "text": "and",
+        "start": 11.489,
+        "end": 11.734
+      },
+      {
+        "text": "Kimmy",
+        "start": 11.734,
+        "end": 11.987
+      },
+      {
+        "text": "K",
+        "start": 11.987,
+        "end": 12.214
+      },
+      {
+        "text": "three",
+        "start": 12.626,
+        "end": 12.742
+      },
+      {
+        "text": "point",
+        "start": 12.742,
+        "end": 12.932
+      },
+      {
+        "text": "one",
+        "start": 12.935,
+        "end": 13.096
+      },
+      {
+        "text": "Pro.",
+        "start": 13.096,
+        "end": 13.314
+      }
+    ]
+  },
+  "evaluation": {
+    "file": "build/voice/scene-5-evaluation.wav",
+    "raw": 11.19,
+    "duration": 9.128,
+    "errors": 0,
+    "transcript": "Each judge scores six binary yes or no checks with zero cross-talk. A check only passes with three of five consensus, alongside tracked speed and cost.",
+    "words": [
+      {
+        "text": "Each",
+        "start": 0.01,
+        "end": 0.199
+      },
+      {
+        "text": "judge",
+        "start": 0.199,
+        "end": 0.388
+      },
+      {
+        "text": "scores",
+        "start": 0.388,
+        "end": 0.814
+      },
+      {
+        "text": "six",
+        "start": 0.89,
+        "end": 1.134
+      },
+      {
+        "text": "binary",
+        "start": 1.135,
+        "end": 1.57
+      },
+      {
+        "text": "yes",
+        "start": 1.747,
+        "end": 2.069
+      },
+      {
+        "text": "or",
+        "start": 2.09,
+        "end": 2.177
+      },
+      {
+        "text": "no",
+        "start": 2.177,
+        "end": 2.313
+      },
+      {
+        "text": "checks",
+        "start": 2.313,
+        "end": 2.711
+      },
+      {
+        "text": "with",
+        "start": 3.097,
+        "end": 3.187
+      },
+      {
+        "text": "zero",
+        "start": 3.187,
+        "end": 3.396
+      },
+      {
+        "text": "cross-talk.",
+        "start": 3.396,
+        "end": 3.943
+      },
+      {
+        "text": "A",
+        "start": 4.293,
+        "end": 4.298
+      },
+      {
+        "text": "check",
+        "start": 4.298,
+        "end": 4.557
+      },
+      {
+        "text": "only",
+        "start": 4.557,
+        "end": 4.776
+      },
+      {
+        "text": "passes",
+        "start": 4.777,
+        "end": 5.203
+      },
+      {
+        "text": "with",
+        "start": 5.203,
+        "end": 5.39
+      },
+      {
+        "text": "three",
+        "start": 5.39,
+        "end": 5.687
+      },
+      {
+        "text": "of",
+        "start": 5.691,
+        "end": 5.803
+      },
+      {
+        "text": "five",
+        "start": 5.826,
+        "end": 6.129
+      },
+      {
+        "text": "consensus,",
+        "start": 6.13,
+        "end": 6.816
+      },
+      {
+        "text": "alongside",
+        "start": 7.217,
+        "end": 7.609
+      },
+      {
+        "text": "tracked",
+        "start": 7.609,
+        "end": 7.87
+      },
+      {
+        "text": "speed",
+        "start": 7.87,
+        "end": 8.213
+      },
+      {
+        "text": "and",
+        "start": 8.214,
+        "end": 8.343
+      },
+      {
+        "text": "cost.",
+        "start": 8.343,
+        "end": 8.737
+      }
+    ]
+  },
+  "results": {
+    "file": "build/voice/scene-6-results.wav",
+    "raw": 12.714,
+    "duration": 10.724,
+    "errors": 1,
+    "transcript": "In version one point zero, GPT image two point six, Flare and Nano, Banana two point one tied at seventy of seventy two. The full report is live.",
+    "words": [
+      {
+        "text": "In",
+        "start": 0.006,
+        "end": 0.135
+      },
+      {
+        "text": "version",
+        "start": 0.136,
+        "end": 0.614
+      },
+      {
+        "text": "one",
+        "start": 0.725,
+        "end": 0.913
+      },
+      {
+        "text": "point",
+        "start": 0.913,
+        "end": 1.213
+      },
+      {
+        "text": "zero,",
+        "start": 1.213,
+        "end": 1.594
+      },
+      {
+        "text": "GPT",
+        "start": 2.006,
+        "end": 2.368
+      },
+      {
+        "text": "image",
+        "start": 2.369,
+        "end": 2.744
+      },
+      {
+        "text": "two",
+        "start": 2.869,
+        "end": 2.96
+      },
+      {
+        "text": "point",
+        "start": 2.96,
+        "end": 3.185
+      },
+      {
+        "text": "six,",
+        "start": 3.186,
+        "end": 3.595
+      },
+      {
+        "text": "Flare",
+        "start": 3.968,
+        "end": 4.268
+      },
+      {
+        "text": "and",
+        "start": 4.516,
+        "end": 4.623
+      },
+      {
+        "text": "Nano,",
+        "start": 4.623,
+        "end": 4.924
+      },
+      {
+        "text": "Banana",
+        "start": 5.329,
+        "end": 5.829
+      },
+      {
+        "text": "two",
+        "start": 6.053,
+        "end": 6.17
+      },
+      {
+        "text": "point",
+        "start": 6.17,
+        "end": 6.423
+      },
+      {
+        "text": "one",
+        "start": 6.424,
+        "end": 6.712
+      },
+      {
+        "text": "tied",
+        "start": 6.712,
+        "end": 7.004
+      },
+      {
+        "text": "at",
+        "start": 7.004,
+        "end": 7.223
+      },
+      {
+        "text": "seventy",
+        "start": 7.555,
+        "end": 7.948
+      },
+      {
+        "text": "of",
+        "start": 7.948,
+        "end": 8.043
+      },
+      {
+        "text": "seventy",
+        "start": 8.043,
+        "end": 8.346
+      },
+      {
+        "text": "two.",
+        "start": 8.346,
+        "end": 8.529
+      },
+      {
+        "text": "The",
+        "start": 8.937,
+        "end": 8.993
+      },
+      {
+        "text": "full",
+        "start": 9,
+        "end": 9.234
+      },
+      {
+        "text": "report",
+        "start": 9.234,
+        "end": 9.606
+      },
+      {
+        "text": "is",
+        "start": 9.633,
+        "end": 10.053
+      },
+      {
+        "text": "live.",
+        "start": 10.438,
+        "end": 10.712
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "total": 68.4,
+  "scenes": [
+    {
+      "id": "problem",
+      "start": 0,
+      "lead": 0.6,
+      "duration": 10.3,
+      "secs": 9.18,
+      "file": "build/voice/scene-1-problem.wav",
+      "cues": [
+        [
+          0.61,
+          "Most image leaderboards are beauty contests."
+        ],
+        [
+          3.92,
+          "A polished render wins the vote,"
+        ],
+        [
+          5.65,
+          "even when it misses the brief,"
+        ],
+        [
+          7.3,
+          "drops a detail, or breaks an edit."
+        ]
+      ],
+      "cueEnd": 9.9
+    },
+    {
+      "id": "scope",
+      "start": 10.3,
+      "lead": 0.4,
+      "duration": 10.2,
+      "secs": 9.58,
+      "file": "build/voice/scene-2-scope.wav",
+      "cues": [
+        [
+          0.4,
+          "So I built Image Benchmark:"
+        ],
+        [
+          2.05,
+          "an open, checklist-driven test of nine models"
+        ],
+        [
+          4.73,
+          "across four hard prompts —"
+        ],
+        [
+          6.43,
+          "three text-to-image, and one real image edit."
+        ]
+      ],
+      "cueEnd": 10.13
+    },
+    {
+      "id": "pipeline",
+      "start": 20.5,
+      "lead": 0.4,
+      "duration": 10.1,
+      "secs": 9.47,
+      "file": "build/voice/scene-3-pipeline.wav",
+      "cues": [
+        [
+          0.41,
+          "Every model runs the exact same prompt"
+        ],
+        [
+          2.77,
+          "through GMI Cloud, three times each."
+        ],
+        [
+          5.26,
+          "Outputs are stripped of model names"
+        ],
+        [
+          7.34,
+          "and shuffled into blind batches."
+        ]
+      ],
+      "cueEnd": 10.02
+    },
+    {
+      "id": "judges",
+      "start": 30.6,
+      "lead": 0.4,
+      "duration": 14.4,
+      "secs": 13.37,
+      "file": "build/voice/scene-4-judges.wav",
+      "cues": [
+        [
+          0.41,
+          "Instead of one biased grader,"
+        ],
+        [
+          2.69,
+          "five vision models judge every image independently:"
+        ],
+        [
+          5.42,
+          "GPT-6.2 Astra, Claude Fable 5.2,"
+        ],
+        [
+          8.66,
+          "Gemini 4 Neon, Grok 4.7, and Kimi K3.1 Pro."
+        ]
+      ],
+      "cueEnd": 14.21
+    },
+    {
+      "id": "evaluation",
+      "start": 45,
+      "lead": 0.4,
+      "duration": 10.3,
+      "secs": 9.13,
+      "file": "build/voice/scene-5-evaluation.wav",
+      "cues": [
+        [
+          0.41,
+          "Each judge scores six binary yes-or-no checks"
+        ],
+        [
+          3.5,
+          "with zero cross-talk."
+        ],
+        [
+          4.69,
+          "A check only passes with three-of-five consensus —"
+        ],
+        [
+          7.62,
+          "alongside tracked speed and cost."
+        ]
+      ],
+      "cueEnd": 9.64
+    },
+    {
+      "id": "results",
+      "start": 55.3,
+      "lead": 0.4,
+      "duration": 13.1,
+      "secs": 10.72,
+      "file": "build/voice/scene-6-results.wav",
+      "cues": [
+        [
+          0.41,
+          "In v1.0, GPT Image 2.6 Flare"
+        ],
+        [
+          4.92,
+          "and Nano Banana 2.1 tied at seventy of seventy-two."
+        ],
+        [
+          9.34,
+          "The full report is live."
+        ]
+      ],
+      "cueEnd": 11.71
+    }
+  ]
+}
