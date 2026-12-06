@@ -10,7 +10,6 @@
   const root = scriptSrc ? new URL("../", scriptSrc) : new URL("./", location.href);
   const asset = path => new URL(path, root).href;
 
-  const modelOrder = ["flare", "banana21", "sunburst", "bananapro", "hy", "seedream"];
   const shortNames = {
     flare: "Flare",
     banana21: "Nano Banana 2.1",
@@ -20,7 +19,14 @@
     seedream: "Seedream 5.0",
   };
   const allModels = Object.fromEntries(summary.models.map(model => [model.id, model]));
-  const models = modelOrder.map(id => allModels[id]).filter(model => model?.images_scored > 0);
+  const models = summary.models
+    .filter(model => model?.images_scored > 0)
+    .sort((a, b) => {
+      const ra = a.all_pass != null ? 0 : 1;
+      const rb = b.all_pass != null ? 0 : 1;
+      if (ra !== rb) return ra - rb;
+      return (b.all_pass ?? -1) - (a.all_pass ?? -1) || (b.t2i_pass ?? -1) - (a.t2i_pass ?? -1);
+    });
   const testsById = Object.fromEntries(summary.tests.map(test => [test.id, test]));
   const testIds = ["landscape", "poster", "photo", "edit"].filter(id => testsById[id]);
   const testNames = { landscape: "Landscape", poster: "Poster", photo: "Photo", edit: "Edit" };
@@ -32,12 +38,11 @@
     photo: ["one emerald bottle", "low liquid line", "droplets on glass", "wet slate reflection", "light from left", "angle and no props"],
     edit: ["swirls recolored", "hands recolored", "nothing added", "shapes preserved", "face and hair kept", "cloak and framing kept"],
   };
-  const judges = [
-    ["gpt-6.2-sol", "Sol"],
-    ["gemini-4-neon", "Neon"],
-    ["claude-opus-5-5", "Opus"],
-  ];
-  const verdicts = { pass: "Pass", fail: "Fail", unsure: "Unclear" };
+  const judges = (summary.judge_panel?.judges || []).map(judge => [
+    judge.model,
+    judge.id.slice(0, 1).toUpperCase() + judge.id.slice(1),
+  ]);
+  const verdicts = { pass: "Pass", fail: "Fail", unsure: "Unsure" };
 
   const esc = value => String(value ?? "").replace(/[&<>"']/g, char =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
@@ -148,9 +153,15 @@
     const barHeight = 22;
     let y = 2;
     let bars = "";
+    let splitDrawn = false;
     const values = [];
 
     for (const model of models) {
+      if (!ranked(model) && !splitDrawn) {
+        bars += line(0, y - 4, width, y - 4, "rb-divider");
+        y += 10;
+        splitDrawn = true;
+      }
       const name = shortName(model);
       if (compact) {
         bars += svgText(0, y + 11, name, "rb-chart-name");
@@ -181,22 +192,22 @@
       y += barHeight;
       if (!ranked(model)) {
         const note = `${missingNote(model)}, not ranked`;
-        bars += svgText(left, y + 15, clip(note, width - left), "rb-muted");
-        y += 20;
+        bars += svgText(left, y + 16, clip(note, width - left), "rb-muted rb-halo");
+        y += 30;
       }
       y += 14;
       values.push(`${model.name}: ${parts.join(", ")}; total ${total}${ranked(model) ? "" : ` text-to-image, ${missingNote(model)}, not ranked`}.`);
     }
 
-    const axisY = y - 6;
+    const axisY = y - 2;
     const ticks = compact ? [0, 36, 72] : [0, 18, 36, 54, 72];
     let grid = "";
     for (const tick of ticks.filter(value => value <= fullTotal)) {
       grid += line(x(tick), 0, x(tick), axisY, "rb-rule");
-      grid += svgText(x(tick), axisY + 16, tick, "rb-muted", tick === 0 ? "start" : "middle");
+      grid += svgText(x(tick), axisY + 17, tick, "rb-muted", tick === 0 ? "start" : "middle");
     }
     grid += line(left, axisY, right, axisY, "rb-axis");
-    return svg(width, axisY + 22, `Checks passed out of ${fullTotal} per model, by test`, values.join(" "), grid + bars);
+    return svg(width, axisY + 24, `Checks passed out of ${fullTotal} per model, by test`, values.join(" "), grid + bars);
   }
 
   // Shade only the cells that lost points, matching the per-test check tables.
@@ -294,23 +305,27 @@
   // Figure: poster exact-text audit by line.
   function ocrChart(width) {
     const lines = summary.poster_line_audit;
-    const sum = key => lines.reduce((total, row) => total + row[key], 0);
+    const panelSize = summary.judge_panel?.judges?.length || 3;
+    const majority = Math.floor(panelSize / 2) + 1;
+    const majorityLabel = `Judges ${majority} of ${panelSize}`;
+    const judgeMatchOf = row => row.judge_majority_match ?? row.judge_2of3_match ?? 0;
+    const sum = pick => lines.reduce((total, row) => total + pick(row), 0);
     const all = {
       expected: "All lines",
-      strict_pass: sum("strict_pass"),
-      strict_fail: sum("strict_fail"),
-      strict_unresolved: sum("strict_unresolved"),
-      judge_2of3_match: sum("judge_2of3_match"),
-      total_posters: sum("total_posters"),
+      strict_pass: sum(r => r.strict_pass),
+      strict_fail: sum(r => r.strict_fail),
+      strict_unresolved: sum(r => r.strict_unresolved),
+      judge_majority_match: sum(judgeMatchOf),
+      total_posters: sum(r => r.total_posters),
     };
     const compact = width < 600;
-    const judgeWidth = Math.ceil(textWidth("Judges 2 of 3")) + 4;
+    const judgeWidth = Math.ceil(textWidth(majorityLabel)) + 4;
     const labelWidth = compact ? 0 : Math.min(220, Math.ceil(Math.max(...lines.map(row => textWidth(row.expected)))) + 18);
     const left = labelWidth;
     const right = compact ? width : width - judgeWidth - 18;
     const segments = [["strict_pass", "pass"], ["strict_fail", "fail"], ["strict_unresolved", "unsure-light"]];
     const barHeight = 18;
-    let contents = svgText(width, 11, "Judges 2 of 3", "rb-muted", "end");
+    let contents = svgText(width, 11, majorityLabel, "rb-muted", "end");
     if (!compact) contents += svgText(left, 11, `Strict OCR match, of ${lines[0]?.total_posters ?? 18} posters`, "rb-muted");
     let y = 24;
     const values = [];
@@ -322,7 +337,7 @@
         y += 4;
       }
       const textY = compact ? y + 11 : y + barHeight / 2 + 4;
-      const judged = `${row.judge_2of3_match}/${row.total_posters}`;
+      const judged = `${judgeMatchOf(row)}/${row.total_posters}`;
       const room = compact ? width - textWidth(judged, 12) - 14 : left - 14;
       contents += svgText(0, textY, clip(row.expected, room, total ? 12 : 11), total ? "rb-chart-name" : "rb-ocr-line");
       contents += svgText(width, textY, judged, "rb-chart-count", "end");
@@ -341,7 +356,7 @@
         y += 20;
       }
       y += compact ? 14 : 10;
-      values.push(`${total ? "All lines" : `Line ${row.line_no ?? i + 1}, ${row.expected}`}: ${counts}; judges 2 of 3 matched ${judged}.`);
+      values.push(`${total ? "All lines" : `Line ${row.line_no ?? i + 1}, ${row.expected}`}: ${counts}; judges ${majority} of ${panelSize} matched ${judged}.`);
     });
     return svg(width, y - 6, "Poster exact-text audit by line", values.join(" "), contents);
   }
@@ -355,8 +370,8 @@
         const unsure = attempts.filter(item => item.checks[i] === "unsure").length;
         if (!fail && !unsure) return [];
         const of = attempts.length;
-        const detail = fail && unsure ? `${fail} missed, ${unsure} unclear of ${of}`
-          : fail ? `${fail} of ${of} missed` : `${unsure} of ${of} unclear`;
+        const detail = fail && unsure ? `${fail} missed, ${unsure} unsure of ${of}`
+          : fail ? `${fail} of ${of} missed` : `${unsure} of ${of} unsure`;
         return [`${checkName(test, i)} (${detail})`];
       });
       return misses.length ? [[test, misses]] : [];
@@ -406,9 +421,10 @@
     dialog.setAttribute("aria-labelledby", "rb-lightbox-name");
     dialog.innerHTML = `
       <div class="rb-lightbox-controls">
-        <button type="button" data-direction="-1">Previous</button>
-        <button type="button" data-direction="1">Next</button>
+        <button type="button" data-direction="-1"><span aria-hidden="true">← </span>Previous</button>
+        <button type="button" data-direction="1">Next<span aria-hidden="true"> →</span></button>
         <span class="rb-lightbox-count" aria-live="polite"></span>
+        <span class="rb-lightbox-hint" aria-hidden="true">← / → keys</span>
         <button type="button" class="rb-lightbox-close" autofocus>Close</button>
       </div>
       <div class="rb-lightbox-content">
@@ -499,18 +515,39 @@
   }
 
   function tileNotes(item) {
-    return [["fail", "Missed"], ["unsure", "Unclear"]].flatMap(([value, label]) => {
+    return [["fail", "Missed"], ["unsure", "Unsure"]].flatMap(([value, label]) => {
       const names = item.checks.flatMap((verdict, i) => verdict === value ? [checkName(item.test, i)] : []);
       return names.length ? [`${label}: ${names.join(", ")}`] : [];
     });
   }
 
-  // Image grid: models as columns, attempts as rows; narrow containers regroup to one row of attempts per model.
+  function renderTile(item, name, showModel) {
+    const total = item.checks.length;
+    const notes = tileNotes(item);
+    const label = `${name}, attempt ${item.attempt}, ${item.pass_count} of ${total} checks passed${notes.length ? `. ${notes.join(". ")}` : ""}`;
+    return `<button type="button" class="rb-tile" data-key="${esc(`${item.model}-${item.attempt}`)}" aria-haspopup="dialog" aria-label="${esc(label)}">
+      <img src="${esc(asset(item.image_thumb))}" alt="" loading="lazy" decoding="async" width="480" height="480">
+      ${showModel ? `<span class="rb-tile-model">${esc(name)}</span>` : ""}
+      <span class="rb-tile-score"><span class="rb-tile-attempt">Attempt ${item.attempt} · </span>${item.pass_count}/${total}</span>
+      ${notes.map(note => `<span class="rb-tile-note">${esc(note)}</span>`).join("")}
+    </button>`;
+  }
+
+  // Image grid: models as columns, attempts as rows; includes an All / Only misses filter.
   function mountGrid(mount, test, openLightbox) {
     const byKey = new Map(images.filter(item => item.test === test && item.image_thumb && item.image_full)
       .map(item => [`${item.model}-${item.attempt}`, item]));
     const columns = models.filter(model => testScore(model, test));
     const attempts = [...new Set([...byKey.values()].map(item => item.attempt))].sort((a, b) => a - b);
+
+    const allItems = [];
+    for (const attempt of attempts) {
+      for (const model of columns) {
+        const item = byKey.get(`${model.id}-${attempt}`);
+        if (item) allItems.push({ item, name: shortName(model) });
+      }
+    }
+    const missedItems = allItems.filter(({ item }) => item.pass_count < item.checks.length);
 
     const rowLabels = attempts.map((attempt, i) =>
       `<span class="rb-grid-row" style="grid-row:${i + 2}" aria-hidden="true">Attempt ${attempt}</span>`).join("");
@@ -518,34 +555,144 @@
       const name = shortName(model);
       const tiles = attempts.map(attempt => {
         const item = byKey.get(`${model.id}-${attempt}`);
-        if (!item) return `<span class="rb-tile rb-tile-empty">No image</span>`;
-        const total = item.checks.length;
-        const notes = tileNotes(item);
-        const label = `${name}, attempt ${attempt}, ${item.pass_count} of ${total} checks passed${notes.length ? `. ${notes.join(". ")}` : ""}`;
-        return `<button type="button" class="rb-tile" data-key="${esc(`${model.id}-${attempt}`)}" aria-haspopup="dialog" aria-label="${esc(label)}">
-          <img src="${esc(asset(item.image_thumb))}" alt="" loading="lazy" decoding="async" width="480" height="480">
-          <span class="rb-tile-score"><span class="rb-tile-attempt">Attempt ${attempt} · </span>${item.pass_count}/${total}</span>
-          ${notes.map(note => `<span class="rb-tile-note">${esc(note)}</span>`).join("")}
-        </button>`;
+        return item ? renderTile(item, name, false) : `<span class="rb-tile rb-tile-empty">No image</span>`;
       }).join("");
       return `<div class="rb-grid-model" style="grid-column:${c + 2}" role="group" aria-label="${esc(name)}">
         <span class="rb-grid-head">${esc(name)}</span>${tiles}</div>`;
     }).join("");
 
-    mount.innerHTML = `<div class="rb-grid-wrap"><div class="rb-grid" style="--rb-cols:${columns.length}">${rowLabels}${groups}</div></div>`;
-    const grid = mount.querySelector(".rb-grid");
-    grid.addEventListener("click", event => {
+    const filteredCards = missedItems.map(({ item, name }) => renderTile(item, name, true)).join("");
+
+    mount.innerHTML = `<div class="rb-grid-wrap">
+      <div class="rb-grid-bar" role="group" aria-label="Filter ${esc(testNames[test])} outputs">
+        <button type="button" class="rb-filter-btn" data-filter="all" aria-pressed="true">All (${allItems.length})</button>
+        <button type="button" class="rb-filter-btn" data-filter="misses" aria-pressed="false"${missedItems.length ? "" : " disabled"}>Only misses (${missedItems.length})</button>
+      </div>
+      <div class="rb-grid" style="--rb-cols:${columns.length}">${rowLabels}${groups}</div>
+      <div class="rb-grid-filtered" hidden>${filteredCards}</div>
+    </div>`;
+
+    const wrap = mount.querySelector(".rb-grid-wrap");
+    const fullGrid = mount.querySelector(".rb-grid");
+    const filteredGrid = mount.querySelector(".rb-grid-filtered");
+    const filterButtons = [...mount.querySelectorAll(".rb-filter-btn")];
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const missesOnly = btn.dataset.filter === "misses";
+        filterButtons.forEach(other => other.setAttribute("aria-pressed", String(other === btn)));
+        fullGrid.hidden = missesOnly;
+        filteredGrid.hidden = !missesOnly;
+      });
+    });
+
+    wrap.addEventListener("click", event => {
       const button = event.target.closest(".rb-tile[data-key]");
       if (!button) return;
-      // Lightbox order follows the layout on screen, so wide and narrow grids both page in reading order.
-      const placed = [...grid.querySelectorAll(".rb-tile[data-key]")].map(element => ({ element, box: element.getBoundingClientRect() }))
+      const container = button.closest(".rb-grid, .rb-grid-filtered");
+      if (!container) return;
+      // Lightbox order follows the visible layout on screen.
+      const placed = [...container.querySelectorAll(".rb-tile[data-key]")].map(element => ({ element, box: element.getBoundingClientRect() }))
         .sort((a, b) => Math.abs(a.box.top - b.box.top) > 8 ? a.box.top - b.box.top : a.box.left - b.box.left);
       const items = placed.map(({ element }) => byKey.get(element.dataset.key));
       openLightbox(items, placed.findIndex(({ element }) => element === button), button);
     });
   }
 
+  // Sortable scorecard table.
+  function initScorecardSort() {
+    const table = document.querySelector("table.scorecard");
+    if (!table) return;
+    const headers = [...table.querySelectorAll("thead th[data-sort-type]")];
+    const tbody = table.querySelector("tbody");
+    if (!headers.length || !tbody) return;
+
+    const baseRows = [...tbody.querySelectorAll("tr")].map((row, index) => ({ row, index }));
+    let activeCol = 2;
+    let activeDir = "desc";
+
+    const updateIndicators = () => {
+      headers.forEach((th, i) => {
+        const ind = th.querySelector(".rb-sort-ind");
+        if (i === activeCol) {
+          th.setAttribute("aria-sort", activeDir === "asc" ? "ascending" : "descending");
+          if (ind) ind.textContent = activeDir === "asc" ? "↑" : "↓";
+        } else {
+          th.removeAttribute("aria-sort");
+          if (ind) ind.textContent = "↕";
+        }
+      });
+    };
+
+    const sortBy = (col, dir) => {
+      const type = headers[col].dataset.sortType || "text";
+      const sorted = [...baseRows].sort((a, b) => {
+        const ca = a.row.children[col]?.dataset.sort;
+        const cb = b.row.children[col]?.dataset.sort;
+        const missingA = ca == null || ca === "";
+        const missingB = cb == null || cb === "";
+        if (missingA && missingB) return a.index - b.index;
+        if (missingA) return 1;
+        if (missingB) return -1;
+        const cmp = type === "num"
+          ? Number(ca) - Number(cb)
+          : ca.localeCompare(cb, undefined, { sensitivity: "base" });
+        if (cmp !== 0) return dir === "asc" ? cmp : -cmp;
+        return a.index - b.index;
+      });
+      sorted.forEach(({ row }) => tbody.append(row));
+      activeCol = col;
+      activeDir = dir;
+      updateIndicators();
+    };
+
+    headers.forEach((th, i) => {
+      const label = th.textContent.trim();
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "rb-sort-btn";
+      btn.innerHTML = `<span>${esc(label)}</span><span class="rb-sort-ind" aria-hidden="true">↕</span>`;
+      btn.addEventListener("click", () => {
+        const defaultDir = th.dataset.sortDefault || "asc";
+        const nextDir = i === activeCol ? (activeDir === "asc" ? "desc" : "asc") : defaultDir;
+        sortBy(i, nextDir);
+      });
+      th.textContent = "";
+      th.append(btn);
+    });
+
+    updateIndicators();
+  }
+
+  // Horizontal scroll indicator for wide tables on narrow viewports.
+  function initTableScrollCues() {
+    const wraps = [...document.querySelectorAll(".table-wrap")];
+    if (!wraps.length) return;
+    wraps.forEach(wrap => {
+      if (wrap.querySelector("table.kv")) return;
+      const hint = document.createElement("p");
+      hint.className = "table-scroll-hint";
+      hint.setAttribute("aria-hidden", "true");
+      hint.textContent = "Scroll sideways →";
+      wrap.before(hint);
+
+      const sync = () => {
+        const scrollable = wrap.scrollWidth > wrap.clientWidth + 2;
+        wrap.dataset.scrollable = String(scrollable);
+        hint.dataset.visible = String(scrollable);
+        const atEnd = !scrollable || wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2;
+        wrap.dataset.scrollEnd = String(atEnd);
+      };
+
+      wrap.addEventListener("scroll", sync, { passive: true });
+      new ResizeObserver(sync).observe(wrap);
+      sync();
+    });
+  }
+
   function init() {
+    initScorecardSort();
+    initTableScrollCues();
     mountChart("fig-overall", overallChart, legend([
       ...testIds.map(test => [testSwatch[test], testNames[test]]),
       ["missing", "Not scored"],

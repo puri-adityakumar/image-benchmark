@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://puri-adityakumar.github.io/image-benchmark/sitemap.xml

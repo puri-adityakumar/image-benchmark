@@ -4,39 +4,157 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Image benchmark: v1.0</title>
-  <meta name="description" content="Version 1.0 of Image Benchmark: checklist accuracy, cost, and latency for nine image models across four locked prompts, generated through GMI Cloud and scored blind by three AI judges.">
+  <meta name="description" content="A blind, five-judge checklist benchmark of nine image models across four locked prompts: accuracy, edit preservation, cost, and speed. Version 1.0.">
+  <meta name="author" content="Aditya (@adityawaslost)">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#3b636a">
+  <link rel="canonical" href="https://puri-adityakumar.github.io/image-benchmark/v1/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Image benchmark">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Image benchmark: v1.0">
+  <meta property="og:description" content="A blind, five-judge checklist test of how well nine image models follow hard prompts, preserve edits, and balance speed and price.">
+  <meta property="og:url" content="https://puri-adityakumar.github.io/image-benchmark/v1/">
+  <meta property="og:image" content="https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Image benchmark v1.0 cover illustration of coastal headlands and bay beneath the title, author handles, and summary">
+  <meta property="article:published_time" content="2026-11-26">
+  <meta property="article:modified_time" content="2026-12-06">
+  <meta property="article:author" content="https://x.com/adityawaslost">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@adityawaslost">
+  <meta name="twitter:title" content="Image benchmark: v1.0">
+  <meta name="twitter:description" content="A blind, five-judge checklist test of how well nine image models follow hard prompts, preserve edits, and balance speed and price.">
+  <meta name="twitter:image" content="https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Image benchmark v1.0 cover illustration of coastal headlands and bay beneath the title, author handles, and summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/styles.css">
   <link rel="stylesheet" href="./assets/app.css">
   <link rel="stylesheet" href="./assets/ops.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Image benchmark: v1.0",
+    "description": "A blind, five-judge checklist test of how well nine image models follow hard prompts, preserve edits, and balance speed and price.",
+    "url": "https://puri-adityakumar.github.io/image-benchmark/v1/",
+    "mainEntityOfPage": "https://puri-adityakumar.github.io/image-benchmark/v1/",
+    "image": "https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg",
+    "version": "1.0",
+    "datePublished": "2026-11-26",
+    "dateModified": "2026-12-06",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "name": "Aditya",
+      "alternateName": "@adityawaslost",
+      "url": "https://x.com/adityawaslost",
+      "image": "https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/author-avatar.jpg",
+      "sameAs": [
+        "https://x.com/adityawaslost",
+        "https://github.com/puri-adityakumar"
+      ]
+    },
+    "isPartOf": {
+      "@type": "CollectionPage",
+      "name": "Image benchmark",
+      "url": "https://puri-adityakumar.github.io/image-benchmark/"
+    }
+  }
+  </script>
 </head>
 <body>
-  <div class="page">
-    <header class="report-header">
+  <header class="report-header">
+    <img class="cover-banner-img" src="./assets/images/cover-banner.jpg" width="2000" height="1126" alt="" decoding="async" fetchpriority="high">
+    <div class="header-inner">
       <h1>Image benchmark</h1>
-      <p class="dek">Version 1.0 (Run 01). Checklist accuracy, cost, and latency for nine image models across four locked prompts, generated through GMI Cloud and scored blind by three AI judges.</p>
-      <p class="meta"><a href="../">All versions</a> · Version 1.0 · <time datetime="2026-11-26">26 November 2026</time> · Image provider: GMI Cloud</p>
-    </header>
+      <p class="byline">
+        <span>by</span>
+        <a href="https://x.com/adityawaslost" target="_blank" rel="noopener author"><span class="byline-avatar-frame" aria-hidden="true"><img class="byline-avatar" src="./assets/images/author-avatar.jpg" width="160" height="160" alt="" decoding="async"></span><svg class="byline-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>@adityawaslost</a>
+        <span class="byline-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/puri-adityakumar" target="_blank" rel="noopener author"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path></svg>puri-adityakumar</a>
+      </p>
+      <p class="dek">A blind, checklist-driven test of how well nine image models follow hard prompts, preserve edits, and balance speed and price.</p>
+      <p class="meta"><a class="version-pill" href="../" title="View all benchmark versions" aria-label="Version 1.0, view all benchmark versions">v1.0</a> <span class="meta-sep" aria-hidden="true">·</span> <span>Last updated <time datetime="2026-12-06">6 December 2026</time></span></p>
+    </div>
+  </header>
 
+  <div class="page">
 {{toc}}
 
     <main class="report" id="report">
-      <section id="summary">
-        <h2>1. Summary</h2>
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p class="why">Product demos and vibe-based galleries rarely show whether an image model obeys every detail in a dense prompt, edits only the target region without drifting the rest of an illustration, or justifies its per-image price and wait time. This benchmark measures checklist accuracy, list cost, and end-to-end latency on a fixed set of constrained tasks so builders can compare models on hard requirements rather than cherry-picked aesthetics.</p>
+        <p>Version 1.0 tests nine image generation models served through <a href="https://docs.gmicloud.ai/model-quickstarts/image/about" target="_blank" rel="noopener">GMI Cloud</a> across six labs: <a href="https://openai.com/index/introducing-images-2-6/" target="_blank" rel="noopener">OpenAI</a> (GPT Image 2.6 Flare and Sunburst), <a href="https://deepmind.google/models/model-cards/nano-banana-2-1/" target="_blank" rel="noopener">Google DeepMind</a> (Nano Banana 2.1 and <a href="https://blog.google/innovation-and-ai/products/nano-banana-pro/" target="_blank" rel="noopener">Nano Banana Pro</a>), <a href="https://seed.bytedance.com/en/seedream5_0_pro" target="_blank" rel="noopener">ByteDance</a> (Seedream 5.0 Pro), <a href="https://arxiv.org/abs/2509.23951" target="_blank" rel="noopener">Tencent</a> (Hy Image 3.5 Preview), <a href="https://bfl.ai/blog/flux-2" target="_blank" rel="noopener">Black Forest Labs</a> (FLUX.2 Dev and <a href="https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence" target="_blank" rel="noopener">FLUX.2 klein</a>), and <a href="https://www.alibabacloud.com/help/en/model-studio/wan-image-generation-and-editing-api-reference" target="_blank" rel="noopener">Alibaba</a> (Wan 2.7 Image Pro). The four locked tasks draw on object-checklist, text-stress, and edit-preservation frameworks (<a href="https://arxiv.org/abs/2310.11513" target="_blank" rel="noopener">GenEval</a>, <a href="https://arxiv.org/abs/2505.18985" target="_blank" rel="noopener">STRICT</a>, and <a href="https://arxiv.org/abs/2505.11493" target="_blank" rel="noopener">GIE-Bench</a>).</p>
+
+        <section id="overview-harness">
+          <h3>1.1 Harness and blind judges</h3>
+          <p>Before running a single request, all four prompts and 24 binary yes/no checks were locked in <code>benchmark.json</code> (<a href="https://github.com/puri-adityakumar/image-benchmark/tree/main/pipeline/run-01" target="_blank" rel="noopener">pipeline code on GitHub</a>). Each working route ran three independent attempts per prompt through GMI Cloud, yielding 69 scored images. The blinding harness assigned every image a random ID, shuffled outputs into 12 batches, and stripped all model names, prices, and timing fields.</p>
+          <p>Five independent read-only vision models across five labs judged every image: <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener">GPT-6.2 Astra</a> (<code>gpt-6.2-astra</code>, high reasoning), <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Claude Fable 5.2</a> (<code>claude-fable-5.2</code>, high), <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">Gemini 4 Neon</a> (<code>gemini-4-neon</code>, xhigh), <a href="https://spacexsi.com/news/grok-4-7" target="_blank" rel="noopener">Grok 4.7</a> (<code>grok-4.7</code>, max), and <a href="https://www.kimi.com/en" target="_blank" rel="noopener">Kimi K3.1 Pro</a> (<code>kimi-k3.1-pro</code>, max), each running in isolation via headless <a href="https://docs.factory.ai/" target="_blank" rel="noopener">Factory</a> droids. Each judge inspected images one by one and voted pass, fail, or unsure without seeing other judges' answers. Three matching votes decide a check; anything else stays unresolved. On the poster, a separate exact-text audit paired judge transcriptions with <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">Tesseract OCR</a> ([[ref-fig:pipeline]]). Section 6 documents the full harness and route settings.</p>
+
+          <figure class="report-figure">
+            <div id="fig-pipeline"></div>
+            <figcaption>[[fig:pipeline]] Benchmark harness pipeline, from locked prompt to blind five-judge consensus verdict.</figcaption>
+          </figure>
+        </section>
+
+        <p><strong>Headline findings from v1.0:</strong></p>
         <ol class="findings">
-          <li>Six of the nine models returned images. FLUX.2 Dev, FLUX.2 Klein, and Wan 2.7 Image Pro failed at the route level.</li>
-          <li>GPT Image 2.6 Flare ranked first with 68 of 72 checks (94.4%), one check ahead of Nano Banana 2.1.</li>
-          <li>Nano Banana 2.1 scored one check above Nano Banana Pro at less than a third of the list price per image.</li>
-          <li>Hy Image 3.5 Preview was the cheapest route and ranked last overall, but tied for first on the edit with 18 of 18.</li>
-          <li>The hardest check was the low liquid line in the perfume bottle: 4 of 18 images passed it.</li>
+          <li>Six of the nine routes returned images. FLUX.2 Dev, FLUX.2 Klein, and Wan 2.7 Image Pro failed at the route level and remain documented as blocked rather than scored as quality failures.</li>
+          <li>GPT Image 2.6 Flare and Nano Banana 2.1 tied for first overall with 70 of 72 checks (97.2%). Flare edged ahead on text-to-image (53 of 54 vs 52 of 54), while Nano Banana 2.1 finished with zero consensus failures and a flawless 18 of 18 edit.</li>
+          <li>Nano Banana 2.1 scored one check above Nano Banana Pro (70 vs 69) at less than a third of the list price per image and nearly half the median latency of GPT Image 2.6.</li>
+          <li>Hy Image 3.5 Preview was the cheapest and fastest route; it ranked fifth overall (58 of 72), yet tied both Nano Bananas for first on the edit with 18 of 18.</li>
+          <li>The hardest check across all models was the three-quarter bottle-height camera angle on the product photo: only 11 of 18 images passed it, while 7 stayed unresolved (including all three from Hy).</li>
         </ol>
 
-        <figure class="report-table">
-{{table:key}}
-          <figcaption>[[tab:key]] Key figures for run 01.</figcaption>
-        </figure>
+        <p class="changelog"><span class="changelog-ver">v1.0</span> · 6 Dec 2026: Rescored all 69 locked images with an upgraded five-judge blind panel (GPT-6.2 Astra, Claude Fable 5.2, Gemini 4 Neon, Grok 4.7, and Kimi K3.1 Pro at high/xhigh/max reasoning, three-of-five consensus). Initial nine-route generation release: 26 Nov 2026.</p>
+      </section>
+
+      <section id="results">
+        <h2>2. Overall results</h2>
+
+        <section id="results-scorecard">
+          <h3>2.1 Scorecard and ranking</h3>
+          <p>Five models finished all four tests and receive an overall ranking out of 72 checks ([[ref-tab:scorecard]], [[ref-fig:overall]]). Top scores tightened into two ties: GPT Image 2.6 Flare and Nano Banana 2.1 tied at 70 of 72 (Flare leads the text-to-image tiebreak, 53 vs 52), followed by GPT Image 2.6 Sunburst and Nano Banana Pro tied at 69 of 72 (53 vs 51 on text-to-image). Seedream 5.0 Pro matched Nano Banana Pro on text-to-image (51 of 54), but its edit route returned HTTP 400 and is shown unranked below the dashed divider. Three blocked routes produced no outputs and are documented separately in Section 5.7 and Section 6.1.</p>
+
+          <figure class="report-table">
+{{table:scorecard}}
+            <figcaption>[[tab:scorecard]] Scorecard. Three attempts per prompt, six checks per image. A perfect image passed all six checks. Prices are GMI Cloud list prices for text-to-image. Select a column header to sort.</figcaption>
+          </figure>
+
+          <figure class="report-figure">
+            <div id="fig-overall"></div>
+            <figcaption>[[fig:overall]] Checks passed per model, stacked by test.</figcaption>
+          </figure>
+        </section>
+
+        <section id="results-breakdown">
+          <h3>2.2 Breakdown by test and outcome</h3>
+          <p>Overall totals hide sharp per-task differences: Hy Image 3.5 Preview matched both Nano Bananas at 100% on the edit while dropping to 61.1% on the product photo, whereas both GPT Image 2.6 routes went 18 of 18 on the photo and dropped their edit points on preservation and framing ([[ref-fig:heatmap]], [[ref-fig:outcomes]]).</p>
+
+          <figure class="report-figure">
+            <div id="fig-test-heatmap"></div>
+            <figcaption>[[fig:heatmap]] Pass rate by model and test.</figcaption>
+          </figure>
+
+          <figure class="report-figure">
+            <div id="fig-outcomes"></div>
+            <figcaption>[[fig:outcomes]] Pass, fail, and unresolved checks per model.</figcaption>
+          </figure>
+
+          <p class="scope">Scope: this release measures checklist accuracy on four locked prompts, not general aesthetic preference. Prices are GMI Cloud list prices before discounts and exclude judge token spend. Full operational counts are in <a href="#appendix-settings">Appendix A</a> ([[ref-tab:key]]).</p>
+        </section>
+      </section>
+
+      <section id="by-test">
+        <h2>3. Results by test</h2>
+        <p>Each subsection states the exact locked prompt, lists its six yes/no checks, and shows how each model performed. In the check tables, each cell counts how many of a model's three attempts passed.</p>
 
         <figure class="cover">
           <div class="cover-images">
@@ -44,103 +162,21 @@
             <img src="./assets/images/full/poster-banana21-1.jpg" width="1024" height="1024" alt="A cream Midnight Espresso poster with blue lettering and a silver moka pot">
             <img src="./assets/images/full/photo-flare-1.jpg" width="1024" height="1024" alt="An emerald perfume bottle with water droplets on wet black slate">
           </div>
-          <figcaption>[[fig:cover]] Moonlit valley by GPT Image 2.6 Flare, Midnight espresso by Nano Banana 2.1, and After the rain by Flare.</figcaption>
+          <figcaption>[[fig:cover]] Representative outputs from the three published text-to-image tests: Moonlit valley by GPT Image 2.6 Flare, Midnight espresso by Nano Banana 2.1, and After the rain by Flare.</figcaption>
         </figure>
-
-        <p class="scope">Scope: this run measures checklist accuracy on four prompts, not taste. Prices are GMI list prices before discounts and exclude judge costs.</p>
-      </section>
-
-      <section id="models">
-        <h2>2. Models and routes</h2>
-        <p>All nine models ran through GMI Cloud routes ([[ref-tab:roster]]). Six returned images. Three routes failed during the pilot, and Seedream's edit route returned HTTP 400 ([[ref-tab:blocked]]).</p>
-        <p>Blocked routes are not scored as quality failures. They show what GMI served during this run, not what the models can do.</p>
-
-        <figure class="report-table">
-{{table:roster}}
-          <figcaption>[[tab:roster]] Models and GMI routes. Where two values appear, text-to-image is first and edit is second.</figcaption>
-        </figure>
-
-        <figure class="report-table">
-{{table:blocked}}
-          <figcaption>[[tab:blocked]] Routes that returned no images. Each attempt was a pilot request.</figcaption>
-        </figure>
-      </section>
-
-      <section id="tests">
-        <h2>3. Test design</h2>
-        <p>Three tests are text-to-image prompts. The fourth asks each model to recolor part of a supplied illustration and leave the rest alone ([[ref-tab:tests]]).</p>
-        <p>Each image gets six yes/no checks, 24 checks in total across the four tests. Section 6 lists every prompt and check.</p>
-
-        <figure class="report-table">
-{{table:tests}}
-          <figcaption>[[tab:tests]] The four tests.</figcaption>
-        </figure>
-      </section>
-
-      <section id="method">
-        <h2>4. Method</h2>
-        <p>The run had three stages: generation, blind judging, and a separate exact-text audit for the poster ([[ref-fig:pipeline]]).</p>
-
-        <section id="method-generation">
-          <h3>4.1 Generation</h3>
-          <p>I locked the four prompts and 24 checks before generating anything. A pilot of one poster and one edit per model found the routes that would not run.</p>
-          <p>Each model then got three attempts per prompt, with one active request per endpoint at a time. Failed requests were kept in the record alongside successes.</p>
-          <p>Text-to-image ran at 1024 × 1024, except Seedream at 2048 × 2048, its minimum. Edits ran at 4:3 or the closest size a route offered. GPT Image used medium quality, Nano Banana 2.1 used medium thinking, and FLUX and Hy used fixed seeds. Appendix A has the full settings.</p>
-        </section>
-
-        <section id="method-judging">
-          <h3>4.2 Blind judging</h3>
-          <p>Each image got a random ID, and each batch was shuffled. A headless <code>gpt-6.2-sol</code> dispatcher sent each of 12 batches to three read-only Factory droids running <code>gpt-6.2-sol</code>, <code>gemini-4-neon</code>, and <code>claude-opus-5-5</code> at medium reasoning effort. The judges never saw model names, prices, or each other's votes.</p>
-          <p>Each judge marked each check pass, fail, or unsure. Two matching votes decide a check. Anything else is unresolved.</p>
-
-          <figure class="report-figure">
-            <div id="fig-pipeline"></div>
-            <figcaption>[[fig:pipeline]] How one image moves through the run, from locked prompt to final verdict.</figcaption>
-          </figure>
-        </section>
-
-        <section id="method-ocr">
-          <h3>4.3 Text audit</h3>
-          <p>The poster prompt asks for six exact lines of text. In the strict audit, a line passes only when Tesseract OCR and two judges both read it exactly as written.</p>
-          <p>The audit is reported separately in section 6.2 and does not count toward the ranking.</p>
-        </section>
-      </section>
-
-      <section id="results">
-        <h2>5. Overall results</h2>
-        <p>Five models finished all four tests ([[ref-tab:scorecard]]). Seedream matched both Nano Bananas on text-to-image, but its edit route returned HTTP 400, so I excluded it from the overall ranking.</p>
-
-        <figure class="report-table">
-{{table:scorecard}}
-          <figcaption>[[tab:scorecard]] Scorecard. Three attempts per prompt, six checks per image. A perfect image passed all six checks. Prices are for text-to-image.</figcaption>
-        </figure>
-
-        <figure class="report-figure">
-          <div id="fig-overall"></div>
-          <figcaption>[[fig:overall]] Checks passed per model, stacked by test.</figcaption>
-        </figure>
-
-        <figure class="report-figure">
-          <div id="fig-test-heatmap"></div>
-          <figcaption>[[fig:heatmap]] Pass rate by model and test.</figcaption>
-        </figure>
-
-        <figure class="report-figure">
-          <div id="fig-outcomes"></div>
-          <figcaption>[[fig:outcomes]] Pass, fail, and unresolved checks per model.</figcaption>
-        </figure>
-      </section>
-
-      <section id="by-test">
-        <h2>6. Results by test</h2>
-        <p>Each subsection gives the prompt, its six checks, and what the judges found. In the check heatmaps, each cell counts how many of a model's three attempts passed.</p>
 
         <section id="test-landscape">
-          <h3>6.1 Moonlit valley</h3>
-          <blockquote class="prompt"><p>{{prompt:landscape}}</p></blockquote>
+          <h3>3.1 Moonlit valley</h3>
+          <div class="prompt-block">
+            <p class="block-label">Prompt</p>
+            <blockquote class="prompt"><p>{{prompt:landscape}}</p></blockquote>
+          </div>
+          <div class="checks-block">
+            <p class="block-label">Checklist · 6 yes/no checks</p>
 {{checks:landscape}}
-          <p>All 18 landscapes got the S-curve, the texture, and the haze right. Flare, Nano Banana Pro, and Seedream passed all 18 checks.</p>
-          <p>Hy's third attempt drew a cut-stone arch, a second lit hut, and a moon clear of the clouds. The judges split on whether Sunburst's cottage was tiny on attempt two.</p>
+          </div>
+          <p>All 18 landscapes got the S-curve river, the painted texture, and the misty haze right. Flare, Nano Banana Pro, and Seedream passed all 18 checks.</p>
+          <p>Sunburst failed check 3 on attempt two for the cottage requirement, and Nano Banana 2.1 split the panel on that same cottage check on attempt two (17 of 18 each). Hy finished at 13 of 18: its third attempt drew a cut-stone arch, a second lit hut, and a moon clear of the clouds, while its second attempt missed the stone arch and split on the moon.</p>
 
           <figure class="report-figure">
             <div id="fig-checks-landscape"></div>
@@ -154,10 +190,16 @@
         </section>
 
         <section id="test-poster">
-          <h3>6.2 Midnight espresso</h3>
-          <blockquote class="prompt"><p>{{prompt:poster}}</p></blockquote>
+          <h3>3.2 Midnight espresso</h3>
+          <div class="prompt-block">
+            <p class="block-label">Prompt</p>
+            <blockquote class="prompt"><p>{{prompt:poster}}</p></blockquote>
+          </div>
+          <div class="checks-block">
+            <p class="block-label">Checklist · 6 yes/no checks</p>
 {{checks:poster}}
-          <p>All 18 posters got the layout right, and Nano Banana 2.1 passed all 18 checks. Five posters drew a blue moka pot instead of a silver one, and a sixth split the judges. I meant cobalt for the type only.</p>
+          </div>
+          <p>All 18 posters passed the cream layout and all three text checks. Sunburst, Nano Banana 2.1, and Nano Banana Pro passed all 18 checks. Four posters drew a blue moka pot instead of a silver one (two each from Hy and Seedream), and a fifth (Flare's second attempt) split the judges. Cobalt was intended for the typography only.</p>
 
           <figure class="report-figure">
             <div id="fig-checks-poster"></div>
@@ -169,7 +211,7 @@
             <figcaption>[[fig:grid-poster]] Midnight espresso outputs. Rows are attempts, columns are models. Select an image for the judges' notes.</figcaption>
           </figure>
 
-          <p>The strict text audit passed 39 lines, failed 1, and left 68 unresolved of 108 ([[ref-fig:ocr]]). Tesseract misread the middle dots and dashes and split stacked headlines, so most lines could not be confirmed. The judges alone matched 106 of 108 lines on two of three votes. Both misses came from Seedream's third attempt, which added a row of dots before each price.</p>
+          <p>The strict text audit passed 39 lines, failed 2, and left 67 unresolved of 108 ([[ref-fig:ocr]]). Tesseract misread the middle dots and dashes and split stacked headlines, so most lines could not be confirmed. The five judges alone matched 106 of 108 lines on three-of-five votes. Both misses came from Seedream's third attempt, which added a row of dots before each price.</p>
 
           <figure class="report-figure">
             <div id="fig-ocr"></div>
@@ -178,11 +220,17 @@
         </section>
 
         <section id="test-photo">
-          <h3>6.3 After the rain</h3>
-          <blockquote class="prompt"><p>{{prompt:photo}}</p></blockquote>
+          <h3>3.3 After the rain</h3>
+          <div class="prompt-block">
+            <p class="block-label">Prompt</p>
+            <blockquote class="prompt"><p>{{prompt:photo}}</p></blockquote>
+          </div>
+          <div class="checks-block">
+            <p class="block-label">Checklist · 6 yes/no checks</p>
 {{checks:photo}}
-          <p>Every shot had the wet slate and the reflection. Only 4 of 18 bottles showed the liquid line in the lower third. Most looked 40% to 55% full, and neither Nano Banana got it right once. Flare and Sunburst tied for the best score at 16 of 18.</p>
-          <p>Hy made the glass look dry in one shot and clear instead of green in another. The judges could not agree where the light came from in two of its shots.</p>
+          </div>
+          <p>Every shot got the wet slate and reflection right, and Flare and Sunburst tied for the best score at 18 of 18, followed by Nano Banana 2.1 and Seedream at 17 of 18. The hardest check on the entire benchmark was the three-quarter bottle-height angle (check 6): only 11 of 18 shots passed, while 7 stayed unresolved across four models because a round bottle looks almost identical head-on and at a slight angle.</p>
+          <p>Seventeen of 18 bottles passed the low liquid line under the five-judge majority (only Nano Banana Pro's first attempt failed), though judges differed sharply on strictness: Grok 4.7 failed 9 of 18 bottles and Claude Fable 5.2 marked 7 unsure, while Astra, Neon, and Kimi passed nearly all of them. Hy finished at 11 of 18 after drawing dry glass on attempt one, clear glass on attempt two, and leaving light direction unresolved on two shots.</p>
 
           <figure class="report-figure">
             <div id="fig-checks-photo"></div>
@@ -196,11 +244,17 @@
         </section>
 
         <section id="test-edit">
-          <h3>6.4 Sunfire to ice</h3>
-          <blockquote class="prompt"><p>{{prompt:edit}}</p></blockquote>
+          <h3>3.4 Sunfire to ice</h3>
+          <div class="prompt-block">
+            <p class="block-label">Prompt</p>
+            <blockquote class="prompt"><p>{{prompt:edit}}</p></blockquote>
+          </div>
+          <div class="checks-block">
+            <p class="block-label">Checklist · 6 yes/no checks</p>
 {{checks:edit}}
-          <p>Nano Banana 2.1 and Hy passed all 18 checks. Sunburst's third attempt left broad bands of gold and changed the framing. Flare's second shifted the artwork, and the judges split on whether Nano Banana Pro's first faded the hair or skin tone.</p>
-          <p>The source is a third-party illustration, so I publish the scores but not the images. Seedream has no edit score because its edit route returned HTTP 400.</p>
+          </div>
+          <p>Nano Banana 2.1, Nano Banana Pro, and Hy Image 3.5 Preview tied with perfect 18 of 18 scores. Every miss on the edit was a unanimous five-of-five failure, with zero unresolved checks: Flare's second attempt shifted the artwork and framing (17 of 18), and Sunburst's third attempt left broad bands of gold and changed the framing (16 of 18).</p>
+          <p>Because the source is a third-party illustration, the scores are published without the generated images. Seedream has no edit score because its edit route returned HTTP 400.</p>
 
           <figure class="report-figure">
             <div id="fig-checks-edit"></div>
@@ -214,150 +268,203 @@
         </section>
       </section>
 
+      <section id="cost-latency">
+        <h2>4. Cost and latency</h2>
+
+        <section id="cost">
+          <h3>4.1 Cost</h3>
+          <p>The 69 scored images cost $4.21 at GMI Cloud list price. All 84 submitted requests, including 7 blocked pilots and 8 archived retries, cost $4.96. Judge token costs are excluded.</p>
+          <p>Cost per passed check divides a model's list spend by the checks it passed. Hy was the cheapest per passed check and Nano Banana Pro the most expensive ([[ref-fig:cost]], [[ref-fig:spend]]). Full cost figures are in <a href="#appendix-cost-latency">Appendix B</a> ([[ref-tab:cost]]).</p>
+
+          <figure class="report-figure">
+            <div id="fig-cost"></div>
+            <figcaption>[[fig:cost]] Text-to-image pass rate against list price per image.</figcaption>
+          </figure>
+
+          <figure class="report-figure">
+            <div id="fig-spend"></div>
+            <figcaption>[[fig:spend]] List spend per model and cost per passed check.</figcaption>
+          </figure>
+        </section>
+
+        <section id="latency">
+          <h3>4.2 Latency</h3>
+          <p>Times run from submission to result through GMI Cloud, with polling every 6 seconds, so they reflect end-to-end serving latency rather than raw GPU generation time. Eight calls returned in under 3 seconds, likely served from an earlier identical request; fresh medians exclude calls under 3 seconds.</p>
+          <p>Nano Banana 2.1 and Nano Banana Pro sat in the fast, high-accuracy region at 17.7 s and 20.4 s median latency, roughly twice as fast as GPT Image 2.6 Flare and Sunburst and three times faster than Seedream 5.0 Pro ([[ref-fig:speed-quality]], [[ref-fig:speed]]). Exact min, median, fresh median, and max values are in <a href="#appendix-cost-latency">Appendix B</a> ([[ref-tab:latency]]).</p>
+
+          <figure class="report-figure">
+            <div id="fig-speed-quality"></div>
+            <figcaption>[[fig:speed-quality]] Text-to-image pass rate against median end-to-end latency on GMI Cloud.</figcaption>
+          </figure>
+
+          <figure class="report-figure">
+            <div id="fig-speed"></div>
+            <figcaption>[[fig:speed]] Time per call by model, from submission to result through GMI Cloud.</figcaption>
+          </figure>
+        </section>
+      </section>
+
       <section id="by-model">
-        <h2>7. Results by model</h2>
-        <p>Models appear in ranking order, with Seedream after the five ranked models. Each profile lists where the model lost points.</p>
+        <h2>5. Results by model</h2>
+        <p>Models appear in ranking order, with Seedream after the five ranked models. Each entry links to the lab's launch post, model card, or architecture paper and lists where the model lost points.</p>
 
         <section id="model-flare">
-          <h3>7.1 GPT Image 2.6 Flare (OpenAI)</h3>
-          <p>The most accurate model overall, with a perfect landscape and no unresolved checks. It lost points on the low liquid line, one blue moka pot, and one edit that shifted the artwork.</p>
+          <h3>5.1 GPT Image 2.6 Flare (OpenAI)</h3>
+          <p class="model-refs"><a href="https://openai.com/index/introducing-images-2-6/" target="_blank" rel="noopener">Introducing Images 2.6</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-6" target="_blank" rel="noopener">System Card</a> · Native multimodal image generation and editing route.</p>
+          <p>Tied for first overall (70 of 72) and tied for first on text-to-image (53 of 54), with perfect landscape and photo scores. It dropped only two checks across the entire run: an unresolved moka pot color on poster attempt two, and one edit that shifted the artwork.</p>
           <div id="profile-flare"></div>
         </section>
 
         <section id="model-banana21">
-          <h3>7.2 Nano Banana 2.1 (Google)</h3>
-          <p>Flawless on the poster and the edit, and one of the fastest routes. Almost all of its lost points came from the photo, where no bottle showed the low liquid line.</p>
+          <h3>5.2 Nano Banana 2.1 (Google DeepMind)</h3>
+          <p class="model-refs"><a href="https://deepmind.google/models/model-cards/nano-banana-2-1/" target="_blank" rel="noopener">Model Card</a> · <a href="https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1" target="_blank" rel="noopener">Gemini API docs</a> · Gemini 3 Flash-tier native multimodal image model (tested with medium thinking).</p>
+          <p>Tied for first overall (70 of 72) with zero consensus failures, flawless poster and edit scores, and one of the fastest routes. Its only two non-passing checks were unresolved splits on landscape attempt two's cottage and photo attempt three's angle.</p>
           <div id="profile-banana21"></div>
         </section>
 
         <section id="model-sunburst">
-          <h3>7.3 GPT Image 2.6 Sunburst (OpenAI)</h3>
-          <p>Close behind Flare at the same price, with the joint best photo score. It lost points on the liquid line and on its third edit, which left gold bands and changed the framing.</p>
+          <h3>5.3 GPT Image 2.6 Sunburst (OpenAI)</h3>
+          <p class="model-refs"><a href="https://openai.com/index/introducing-images-2-6/" target="_blank" rel="noopener">Introducing Images 2.6</a> · <a href="https://deploymentsafety.openai.com/chatgpt-images-2-6" target="_blank" rel="noopener">System Card</a> · Sibling GPT Image 2.6 generation and editing route.</p>
+          <p>Tied for third overall (69 of 72) at the same price as Flare, matching Flare on text-to-image (53 of 54) with perfect poster and photo scores and zero unresolved checks. It lost one landscape cottage check and two checks on its third edit, which left gold bands and changed the framing.</p>
           <div id="profile-sunburst"></div>
         </section>
 
         <section id="model-bananapro">
-          <h3>7.4 Nano Banana Pro (Google)</h3>
-          <p>Matched Nano Banana 2.1 on text-to-image and drew a perfect landscape, at more than three times the price. Like 2.1, it never drew the low liquid line.</p>
+          <h3>5.4 Nano Banana Pro (Google DeepMind)</h3>
+          <p class="model-refs"><a href="https://blog.google/innovation-and-ai/products/nano-banana-pro/" target="_blank" rel="noopener">Launch post</a> · <a href="https://deepmind.google/models/gemini-image/pro/" target="_blank" rel="noopener">Model page</a> · Gemini 3 Pro-tier native multimodal image model.</p>
+          <p>Tied for third overall (69 of 72) with perfect landscape, poster, and edit scores, at more than three times the price of Nano Banana 2.1. All three of its missed points came on the product photo (one liquid-line failure and two unresolved angle checks).</p>
           <div id="profile-bananapro"></div>
         </section>
 
         <section id="model-hy">
-          <h3>7.5 Hy Image 3.5 Preview (Tencent)</h3>
-          <p>The cheapest and fastest route, and flawless on the edit. It lost most of its points on the photo and the landscape, where it missed the glass color, the droplets, the arch, the cottage, and the moon.</p>
+          <h3>5.5 Hy Image 3.5 Preview (Tencent)</h3>
+          <p class="model-refs"><a href="https://arxiv.org/abs/2509.23951" target="_blank" rel="noopener">HunyuanImage 3.0 Paper</a> · <a href="https://cloud.tencent.com/document/product/1823/135745" target="_blank" rel="noopener">TokenHub API Guide</a> · Builds on Tencent's 80B MoE native multimodal HunyuanImage architecture.</p>
+          <p>The cheapest and fastest route, and tied for first on the edit (18 of 18). It lost most of its points on the photo (11 of 18) and landscape (13 of 18), missing glass color, droplets, the stone arch, the cottage, and the moon, along with two blue moka pots on the poster.</p>
           <div id="profile-hy"></div>
         </section>
 
         <section id="model-seedream">
-          <h3>7.6 Seedream 5.0 Pro (ByteDance)</h3>
-          <p>Drew a perfect landscape and matched both Nano Bananas on text-to-image, but it was the slowest route and, at its 2K minimum size, the second most expensive. Its edit route returned HTTP 400, so it is not ranked.</p>
+          <h3>5.6 Seedream 5.0 Pro (ByteDance)</h3>
+          <p class="model-refs"><a href="https://seed.bytedance.com/en/seedream5_0_pro" target="_blank" rel="noopener">Model page</a> · <a href="https://arxiv.org/abs/2509.20427" target="_blank" rel="noopener">Seedream 4.0 Paper</a> · Unified text-to-image and editing architecture (2K minimum output).</p>
+          <p>Drew a perfect landscape and matched Nano Banana Pro on text-to-image (51 of 54), losing two blue moka pots and one unresolved photo angle. It was the slowest route and, at its 2K minimum size, the second most expensive; its edit route returned HTTP 400, so it is not ranked.</p>
           <div id="profile-seedream"></div>
         </section>
 
         <section id="model-blocked">
-          <h3>7.7 Routes that returned no images</h3>
-          <p>FLUX.2 Dev and FLUX.2 Klein stayed queued on GMI past 350 seconds on both pilot requests. Wan 2.7 Image Pro returned HTTP 403 in about 2.4 seconds on both.</p>
-          <p>None of the three produced an image, so they have no scores. These are route failures on GMI during this run, not quality results.</p>
+          <h3>5.7 Routes that returned no images</h3>
+          <p class="model-refs"><a href="https://bfl.ai/blog/flux-2" target="_blank" rel="noopener">FLUX.2</a> · <a href="https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence" target="_blank" rel="noopener">FLUX.2 klein</a> · <a href="https://www.alibabacloud.com/help/en/model-studio/wan-image-generation-and-editing-api-reference" target="_blank" rel="noopener">Wan 2.7 Image API</a></p>
+          <p>FLUX.2 Dev and FLUX.2 Klein stayed queued on GMI Cloud past 350 seconds on both pilot requests. Wan 2.7 Image Pro returned HTTP 403 in about 2.4 seconds on both.</p>
+          <p>These routes remain in the report rather than being silently dropped so endpoint availability is recorded transparently alongside quality. None of the three produced an image, so they receive no quality scores. Future minor releases (<code>v1.1+</code>) can re-test these routes or add new working GMI Cloud routes against the exact same locked prompts.</p>
         </section>
       </section>
 
-      <section id="cost">
-        <h2>8. Cost</h2>
-        <p>The 69 scored images cost $4.21 at list price. All 84 requests, including 7 blocked pilots and 8 archived requests, cost $4.96. Judge costs are excluded.</p>
-        <p>Cost per passed check divides a model's list spend by the checks it passed ([[ref-tab:cost]]). Hy was the cheapest per passed check and Nano Banana Pro the most expensive.</p>
+      <section id="method">
+        <h2>6. Harness, models, and method</h2>
+        <p>The benchmark ran in three stages: image generation via <a href="https://docs.gmicloud.ai/model-quickstarts/image/about" target="_blank" rel="noopener">GMI Cloud</a>, blind five-model judging via isolated headless <a href="https://docs.factory.ai/" target="_blank" rel="noopener">Factory</a> droids, and a separate exact-text audit on the poster. All scripts, locked prompts, and judge definitions for v1.0 are archived in <a href="https://github.com/puri-adityakumar/image-benchmark/tree/main/pipeline/run-01" target="_blank" rel="noopener"><code>pipeline/run-01/</code></a>.</p>
 
-        <figure class="report-figure">
-          <div id="fig-cost"></div>
-          <figcaption>[[fig:cost]] Text-to-image pass rate against list price per image.</figcaption>
-        </figure>
+        <section id="models">
+          <h3>6.1 Models and routes</h3>
+          <p>All nine models ran through GMI Cloud routes ([[ref-tab:roster]]). Six returned images. Three routes failed during the pilot, and Seedream's edit route returned HTTP 400 ([[ref-tab:blocked]]). Model names link to each lab's primary launch page or technical report.</p>
+          <p>Blocked routes are not scored as quality failures. They show what GMI Cloud served during this release, not what the underlying models can do.</p>
 
-        <figure class="report-figure">
-          <div id="fig-spend"></div>
-          <figcaption>[[fig:spend]] List spend per model and cost per passed check.</figcaption>
-        </figure>
-
-        <figure class="report-table">
-{{table:cost}}
-          <figcaption>[[tab:cost]] List spend for scored images. Seedream's checks cover text-to-image only, because its edit route returned no images.</figcaption>
-        </figure>
-      </section>
-
-      <section id="latency">
-        <h2>9. Latency</h2>
-        <p>Times run from submission to result through GMI, with polling every 6 seconds, so they are not raw model speed. Eight calls returned in under 3 seconds, likely served from an earlier identical request. Fresh medians exclude calls under 3 seconds.</p>
-        <p>Hy and Nano Banana 2.1 had the shortest medians. Seedream was the slowest ([[ref-tab:latency]]).</p>
-
-        <figure class="report-figure">
-          <div id="fig-speed"></div>
-          <figcaption>[[fig:speed]] Time per call by model, from submission to result through GMI.</figcaption>
-        </figure>
-
-        <figure class="report-table">
-{{table:latency}}
-          <figcaption>[[tab:latency]] Latency per model in seconds. Fresh median excludes calls under 3 seconds.</figcaption>
-        </figure>
-      </section>
-
-      <section id="judges">
-        <h2>10. Judge panel</h2>
-        <p>Three AI judges scored every check. This section shows how each judge voted, how often they agreed, and what judging cost in tokens and time.</p>
-
-        <section id="judges-votes">
-          <h3>10.1 Votes by judge</h3>
-          <p>Each judge cast 414 votes, one per check. Neon passed the most checks and was almost never unsure. Opus marked checks unsure most often ([[ref-tab:judges]]).</p>
-
-          <figure class="report-figure">
-            <div id="fig-judges"></div>
-            <figcaption>[[fig:judges]] Pass, fail, and unsure votes by judge.</figcaption>
+          <figure class="report-table">
+{{table:roster}}
+            <figcaption>[[tab:roster]] Models and GMI Cloud routes. Where two values appear, text-to-image is first and edit is second.</figcaption>
           </figure>
 
           <figure class="report-table">
-{{table:judges}}
-            <figcaption>[[tab:judges]] Votes by judge across all 414 checks.</figcaption>
+{{table:blocked}}
+            <figcaption>[[tab:blocked]] Routes that returned no images. Each attempt was a pilot request.</figcaption>
+          </figure>
+        </section>
+
+        <section id="tests">
+          <h3>6.2 Test design</h3>
+          <p>Three tests are text-to-image prompts covering composition and placement (<a href="https://arxiv.org/abs/2310.11513" target="_blank" rel="noopener">GenEval</a>-style constraints), exact text and layout (<a href="https://arxiv.org/abs/2505.18985" target="_blank" rel="noopener">STRICT</a>), and physical materials and proportions. The fourth tests local recoloring with preservation (<a href="https://arxiv.org/abs/2505.11493" target="_blank" rel="noopener">GIE-Bench</a>) on a supplied illustration ([[ref-tab:tests]]).</p>
+          <p>Each image gets six binary yes/no checks, 24 checks in total across the four tests. Section 3 lists every prompt and checklist verbatim.</p>
+
+          <figure class="report-table">
+{{table:tests}}
+            <figcaption>[[tab:tests]] The four locked tests in v1.0.</figcaption>
+          </figure>
+        </section>
+
+        <section id="method-generation">
+          <h3>6.3 Generation</h3>
+          <p>The four prompts and 24 checks were locked before generation began. A pilot of one poster and one edit per model identified the routes that would not run.</p>
+          <p>Each working model then received three attempts per prompt, with one active request per endpoint at a time. Failed requests were kept in the record alongside successes.</p>
+          <p>Text-to-image ran at 1024 × 1024, except Seedream at 2048 × 2048, its minimum. Edits ran at 4:3 or the closest size a route offered. GPT Image used medium quality, Nano Banana 2.1 used medium thinking, and FLUX and Hy used fixed seeds. <a href="#appendix-settings">Appendix A</a> lists the full settings and operational counts.</p>
+        </section>
+
+        <section id="method-judging">
+          <h3>6.4 Blind judging harness</h3>
+          <p>Each generated image received a random blind ID, and each test was split into shuffled batches (12 batches total). Seedream PNGs over 4 MB were converted to full-size quality-96 JPEGs for vision judge inspection, while OCR read the original lossless PNGs.</p>
+          <p>A Python runner (<code>scripts/run_five_judges.py</code>) launched five isolated, read-only headless Factory droids in parallel per batch (60 isolated judge runs in total): <code>judge-astra</code> (<a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener">GPT-6.2 Astra</a>, <code>high</code>), <code>judge-fable</code> (<a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Claude Fable 5.2</a>, <code>high</code>), <code>judge-neon</code> (<a href="https://deepmind.google/models/model-cards/gemini-4-neon/" target="_blank" rel="noopener">Gemini 4 Neon</a>, <code>xhigh</code>), <code>judge-grok</code> (<a href="https://spacexsi.com/news/grok-4-7" target="_blank" rel="noopener">Grok 4.7</a>, <code>max</code>), and <code>judge-kimi</code> (<a href="https://www.kimi.com/en" target="_blank" rel="noopener">Kimi K3.1 Pro</a>, <code>max</code>). Each droid had only the <code>Read</code> tool, treated image text as untrusted data, and never saw model names, prices, or other judges' votes. Every run was audited against its structured event log to verify it opened every assigned image (and the edit source image) via <code>Read</code>.</p>
+          <p>Each judge marked every check pass, fail, or unsure with a short evidence phrase. Three matching votes decide a check; anything else remains unresolved. <a href="#appendix-judges">Appendix F</a> prints the verbatim judge instruction and runner command.</p>
+        </section>
+
+        <section id="method-ocr">
+          <h3>6.5 Exact-text audit</h3>
+          <p>The poster prompt asks for six exact lines of text. In the strict audit, a line passes only when <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">Tesseract OCR</a> and at least three of the five vision judges read it verbatim.</p>
+          <p>The audit is reported separately in Section 3.2 and does not count toward the overall ranking.</p>
+        </section>
+      </section>
+
+      <section id="judges">
+        <h2>7. Judge panel</h2>
+        <p>Five frontier vision models across five labs (<a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener">GPT-6.2 Astra</a>, <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Claude Fable 5.2</a>, <a href="https://deepmind.google/models/model-cards/gemini-4-neon/" target="_blank" rel="noopener">Gemini 4 Neon</a>, <a href="https://spacexsi.com/news/grok-4-7" target="_blank" rel="noopener">Grok 4.7</a>, and <a href="https://www.kimi.com/en" target="_blank" rel="noopener">Kimi K3.1 Pro</a>) scored every check independently. This section reports how each judge voted, how often they agreed, and what judging cost in tokens and wall time.</p>
+
+        <section id="judges-votes">
+          <h3>7.1 Votes by judge</h3>
+          <p>Each judge cast 414 votes, one per check (2,070 total votes across 345 valid reviews). Kimi K3.1 Pro passed the most checks (95.9%) and never voted unsure. Grok 4.7 was by far the strictest judge (80.9% pass, 17.6% fail), while Claude Fable 5.2 marked checks unsure most often at 5.8% ([[ref-fig:judges]]). Raw vote counts and reasoning settings are in <a href="#appendix-judge-votes">Appendix C</a> ([[ref-tab:judges]]).</p>
+
+          <figure class="report-figure">
+            <div id="fig-judges"></div>
+            <figcaption>[[fig:judges]] Pass, fail, and unsure votes by judge (with reasoning effort).</figcaption>
           </figure>
         </section>
 
         <section id="judges-agreement">
-          <h3>10.2 Agreement</h3>
-          <p>All three judges agreed on 345 of 414 checks (83.3%). Pairwise agreement ranged from 87.7% to 89.9%. Neon was the most lenient at 94.7% pass, and Opus was most often unsure at 7.5%.</p>
+          <h3>7.2 Agreement</h3>
+          <p>All five judges agreed unanimously on 324 of 414 checks (78.3%). Across all ten pairs, pairwise agreement ranged from 80.4% (Fable and Grok) to 97.3% (Neon and Kimi) ([[ref-fig:agreement]], [[ref-fig:unanimity]]). Grok's higher failure rate drove the four lowest pairs (80.4% to 82.6%), whereas Astra, Fable, Neon, and Kimi agreed with each other on 92.5% to 97.3% of checks.</p>
 
           <figure class="report-figure">
             <div id="fig-agreement"></div>
-            <figcaption>[[fig:agreement]] Pairwise agreement between judges.</figcaption>
+            <figcaption>[[fig:agreement]] Pairwise agreement across all ten judge pairs.</figcaption>
           </figure>
 
           <figure class="report-figure">
             <div id="fig-unanimity"></div>
-            <figcaption>[[fig:unanimity]] Checks where all three judges gave the same vote, by test.</figcaption>
+            <figcaption>[[fig:unanimity]] Checks where all five judges gave the same vote, by test.</figcaption>
           </figure>
         </section>
 
         <section id="judges-tokens">
-          <h3>10.3 Token use and time</h3>
-          <p>Judging used 2,078,359 input and output tokens across 12 batches and took 1,717.2 seconds of wall time. Appendix B and Appendix C list the counts by agent and by batch.</p>
+          <h3>7.3 Token use and time</h3>
+          <p>Judging used 1,907,701 input and output tokens across 12 batches (plus 104,639 thinking tokens reported separately) and totaled 3,126.1 seconds of summed per-batch parallel wall time ([[ref-fig:tokens]], [[ref-fig:batches]]). Running the five judges directly without an LLM dispatcher cut total I/O overhead despite adding two judges and higher reasoning settings. <a href="#appendix-tokens-agent">Appendix D</a> and <a href="#appendix-tokens-batch">Appendix E</a> list the counts by agent and by batch.</p>
 
           <figure class="report-figure">
             <div id="fig-tokens"></div>
-            <figcaption>[[fig:tokens]] Token use by agent.</figcaption>
+            <figcaption>[[fig:tokens]] Token use by judge.</figcaption>
           </figure>
 
           <figure class="report-figure">
             <div id="fig-batches"></div>
-            <figcaption>[[fig:batches]] Judging wall time per batch. Batch times are rounded to 0.1 s, so they sum to 1,717.0 s against the logged 1,717.2 s total.</figcaption>
+            <figcaption>[[fig:batches]] Judging wall time per batch (slowest of the five parallel judges per batch; sums to 3,126.1 s across all 12 batches).</figcaption>
           </figure>
         </section>
       </section>
 
       <section id="limitations">
-        <h2>11. Limitations</h2>
+        <h2>8. Limitations</h2>
         <ul>
-          <li>Fourteen of 18 bottles missed the low liquid line. Most looked 40% to 55% full, so the check may test the prompt as much as the models.</li>
-          <li>Five posters drew a blue moka pot. The prompt said cobalt-blue type, and I meant the type only.</li>
-          <li>The strict exact-text check did not work. Tesseract misread punctuation and split stacked headlines, so I report it but do not rank by it.</li>
-          <li>A round bottle looks the same head-on or from the side, so the angle check stayed unresolved on six images, including all three from Hy.</li>
-          <li>Both FLUX.2 routes stayed queued past 350 seconds, Wan returned HTTP 403, and Seedream's edit returned HTTP 400. These are not counted as quality failures.</li>
-          <li>This is a single run with three attempts per prompt. Results are specific to these four prompts.</li>
-          <li>The judges are AI models, not people. Their votes may differ from human ratings.</li>
+          <li>A round bottle looks almost the same head-on or at a slight three-quarter angle, so the camera-angle check stayed unresolved on 7 of 18 product photos, including all three from Hy.</li>
+          <li>The low liquid-line check showed the sharpest strictness split across judges: Grok 4.7 failed 9 of 18 bottles and Claude Fable 5.2 marked 7 unsure, while Astra, Neon, and Kimi passed nearly all of them, letting 17 of 18 pass on 3-of-5 majority even though many bottles looked close to half full.</li>
+          <li>Four posters drew a blue moka pot and a fifth split the panel. The prompt specified cobalt-blue type, intending cobalt for the typography only.</li>
+          <li>The strict exact-text check did not work reliably. Tesseract misread punctuation and split stacked headlines, so it is reported separately and excluded from the ranking.</li>
+          <li>Both FLUX.2 routes stayed queued past 350 seconds, Wan returned HTTP 403, and Seedream's edit returned HTTP 400. These reflect GMI Cloud route availability at test time, not model quality.</li>
+          <li>This release covers four prompts with three attempts per prompt. Results are specific to these prompts and do not represent a general aesthetic ranking.</li>
+          <li>The judges are AI models, not people. Their votes may differ from human ratings, as the strictness gap between Grok 4.7 (80.9% pass) and Kimi K3.1 Pro (95.9% pass) illustrates.</li>
         </ul>
       </section>
 
@@ -365,45 +472,69 @@
         <h2>Appendix</h2>
 
         <details class="appendix-entry" id="appendix-settings">
-          <summary>A. Run settings</summary>
+          <summary>A. Run settings and key figures</summary>
           <ul>
             <li>Square 1024 × 1024 for text-to-image, 2048 × 2048 for Seedream (its minimum). Edits at 4:3, or the closest size a route offered.</li>
             <li>Medium quality for GPT Image, medium thinking for Nano Banana 2.1, and fixed seeds 12731, 27011, and 59107 for FLUX and Hy.</li>
-            <li>Eight requests got stuck in GMI's duplicate-request window. I archived them and reran each once as a labeled corrective attempt.</li>
-            <li>I recovered three missing receipts by matching creation timestamps, without resubmitting.</li>
+            <li>Eight requests stuck in GMI Cloud's duplicate-request window were archived and rerun once each as labeled corrective attempts.</li>
+            <li>Three missing receipts were recovered by matching creation timestamps, without resubmitting.</li>
             <li>Seedream PNGs over 4 MB went to the judges as full-size quality-96 JPEGs. OCR used the originals.</li>
-            <li>Pairwise judge agreement ranged from 87.7% to 89.9%. Total judging time was 1,717.2 seconds.</li>
+            <li>Five blind judges ran in isolation per batch (60 runs, 345 valid image reviews); pairwise agreement ranged from 80.4% to 97.3%, and summed per-batch parallel wall time was 3,126.1 seconds.</li>
           </ul>
+          <figure class="report-table">
+{{table:key}}
+            <figcaption>[[tab:key]] Operational key figures for v1.0.</figcaption>
+          </figure>
+        </details>
+
+        <details class="appendix-entry" id="appendix-cost-latency">
+          <summary>B. Raw cost and latency tables</summary>
+          <figure class="report-table">
+{{table:cost}}
+            <figcaption>[[tab:cost]] List spend for scored images. Seedream's checks cover text-to-image only, because its edit route returned no images.</figcaption>
+          </figure>
+          <figure class="report-table">
+{{table:latency}}
+            <figcaption>[[tab:latency]] Latency per model in seconds. Fresh median excludes calls under 3 seconds.</figcaption>
+          </figure>
+        </details>
+
+        <details class="appendix-entry" id="appendix-judge-votes">
+          <summary>C. Judge vote table</summary>
+          <figure class="report-table">
+{{table:judges}}
+            <figcaption>[[tab:judges]] Votes by judge across all 414 checks.</figcaption>
+          </figure>
         </details>
 
         <details class="appendix-entry" id="appendix-tokens-agent">
-          <summary>B. Token use by agent</summary>
+          <summary>D. Token use by agent</summary>
           <figure class="report-table">
 {{table:tokens-agent}}
-            <figcaption>[[tab:tokens-agent]] Token use by agent across 12 batches.</figcaption>
+            <figcaption>[[tab:tokens-agent]] Token use by judge across 12 batches. Thinking tokens are reported separately from the I/O total.</figcaption>
           </figure>
         </details>
 
         <details class="appendix-entry" id="appendix-tokens-batch">
-          <summary>C. Token use by batch</summary>
+          <summary>E. Token use by batch</summary>
           <figure class="report-table">
 {{table:tokens-batch}}
-            <figcaption>[[tab:tokens-batch]] Token use by batch. Counts include the dispatcher and the three judges. Thinking tokens are reported separately from the I/O total.</figcaption>
+            <figcaption>[[tab:tokens-batch]] Token use by batch. Counts sum all five blind judges per batch. Thinking tokens are reported separately from the I/O total.</figcaption>
           </figure>
         </details>
 
         <details class="appendix-entry" id="appendix-judges">
-          <summary>D. Judge instructions and dispatcher command</summary>
+          <summary>F. Judge instructions and runner command</summary>
           <div class="appendix-body">
-            <p>All three judges used the same rules. The Neon and Opus instructions differ from Sol only in name, description, and model ID. The Sol instruction, verbatim:</p>
-            <pre><code>{{instr:judge-sol}}</code></pre>
-            <p>Dispatcher command:</p>
+            <p>All five judges used the same rules. The Fable, Neon, Grok, and Kimi instructions differ from Astra only in name, description, model ID, and reasoning effort. The Astra instruction, verbatim:</p>
+            <pre><code>{{instr:judge-primary}}</code></pre>
+            <p>Runner command:</p>
             <pre><code>{{dispatcher}}</code></pre>
           </div>
         </details>
 
         <details class="appendix-entry" id="appendix-data">
-          <summary>E. Data downloads</summary>
+          <summary>G. Data downloads</summary>
           <ul>
             <li><a href="./data/benchmark-summary.json" download>Benchmark summary (JSON)</a></li>
             <li><a href="./data/per-image-scores.json" download>Per-image scores (JSON)</a></li>
@@ -413,20 +544,48 @@
         </details>
 
         <details class="appendix-entry" id="appendix-refs">
-          <summary>F. Method references</summary>
-          <ul>
-            <li><a href="https://arxiv.org/abs/2310.11513">GenEval</a></li>
-            <li><a href="https://arxiv.org/abs/2505.18985">STRICT</a></li>
-            <li><a href="https://arxiv.org/abs/2505.11493">GIE-Bench</a></li>
-          </ul>
+          <summary>H. References</summary>
+          <div class="appendix-body">
+            <p class="ref-group">Evaluation methods</p>
+            <ul>
+              <li><a href="https://arxiv.org/abs/2310.11513" target="_blank" rel="noopener">GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment</a> (Ghosh et al., 2023)</li>
+              <li><a href="https://arxiv.org/abs/2505.18985" target="_blank" rel="noopener">STRICT: Stress Test of Rendering Images Containing Text</a> (Zhang et al., 2025)</li>
+              <li><a href="https://arxiv.org/abs/2505.11493" target="_blank" rel="noopener">GIE-Bench: Towards Grounded Evaluation for Text-Guided Image Editing</a> (Qian et al., 2025)</li>
+              <li><a href="https://artificialanalysis.ai/methodology/image" target="_blank" rel="noopener">Artificial Analysis: Image Generation Benchmarking Methodology</a></li>
+            </ul>
+            <p class="ref-group">Tested image models</p>
+            <ul>
+              <li><a href="https://openai.com/index/introducing-images-2-6/" target="_blank" rel="noopener">OpenAI: Introducing Images 2.6</a> and <a href="https://deploymentsafety.openai.com/chatgpt-images-2-6" target="_blank" rel="noopener">ChatGPT Images 2.6 System Card</a></li>
+              <li><a href="https://deepmind.google/models/model-cards/nano-banana-2-1/" target="_blank" rel="noopener">Google DeepMind: Nano Banana 2.1 Model Card</a> and <a href="https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1" target="_blank" rel="noopener">Gemini API docs</a></li>
+              <li><a href="https://blog.google/innovation-and-ai/products/nano-banana-pro/" target="_blank" rel="noopener">Google DeepMind: Nano Banana Pro (Gemini 3 Pro Image)</a> and <a href="https://deepmind.google/models/gemini-image/pro/" target="_blank" rel="noopener">Model page</a></li>
+              <li><a href="https://arxiv.org/abs/2509.23951" target="_blank" rel="noopener">Tencent: HunyuanImage 3.0 Technical Report</a> and <a href="https://cloud.tencent.com/document/product/1823/135745" target="_blank" rel="noopener">TokenHub Hy Image 3.5 API Guide</a></li>
+              <li><a href="https://seed.bytedance.com/en/seedream5_0_pro" target="_blank" rel="noopener">ByteDance: Seedream 5.0 Pro</a> and <a href="https://arxiv.org/abs/2509.20427" target="_blank" rel="noopener">Seedream 4.0 Technical Report</a></li>
+              <li><a href="https://bfl.ai/blog/flux-2" target="_blank" rel="noopener">Black Forest Labs: FLUX.2</a> and <a href="https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence" target="_blank" rel="noopener">FLUX.2 klein</a></li>
+              <li><a href="https://www.alibabacloud.com/help/en/model-studio/wan-image-generation-and-editing-api-reference" target="_blank" rel="noopener">Alibaba Cloud: Wan 2.7 Image Generation and Editing API Reference</a></li>
+            </ul>
+            <p class="ref-group">Judge models, provider, and tools</p>
+            <ul>
+              <li><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener">OpenAI: Introducing GPT-6.2 Astra and Sol</a></li>
+              <li><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" target="_blank" rel="noopener">Anthropic: Claude Fable 5.2</a></li>
+              <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener">Google DeepMind: Introducing Gemini 4 Neon</a> and <a href="https://deepmind.google/models/model-cards/gemini-4-neon/" target="_blank" rel="noopener">Model Card</a></li>
+              <li><a href="https://spacexsi.com/news/grok-4-7" target="_blank" rel="noopener">xAI: Grok 4.7</a></li>
+              <li><a href="https://www.kimi.com/en" target="_blank" rel="noopener">Moonshot AI: Kimi K3.1 Pro</a> and <a href="https://www.kimi.com/code/docs/en/kimi-code/models.html" target="_blank" rel="noopener">Kimi Code Models Documentation</a></li>
+              <li><a href="https://docs.gmicloud.ai/model-quickstarts/image/about" target="_blank" rel="noopener">GMI Cloud Image Models Documentation</a> and <a href="https://console.gmicloud.ai/" target="_blank" rel="noopener">GMI Cloud Console</a></li>
+              <li><a href="https://docs.factory.ai/" target="_blank" rel="noopener">Factory Documentation (Headless Droids)</a></li>
+              <li><a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">Tesseract OCR</a></li>
+            </ul>
+          </div>
         </details>
       </section>
     </main>
 
-    <footer class="report-footer">
-      <p>Version 1.0 (Run 01), 26 November 2026. Image models run through GMI Cloud; scores and list prices reflect this run.</p>
-    </footer>
   </div>
+
+  <footer class="report-footer">
+    <div class="footer-banner" aria-hidden="true">
+      <img src="./assets/images/footer-banner.jpg" width="2000" height="613" alt="" loading="lazy" decoding="async">
+    </div>
+  </footer>
 
   <script src="./data/report-data.js"></script>
   <script src="./assets/app.js"></script>

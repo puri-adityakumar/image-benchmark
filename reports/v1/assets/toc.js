@@ -9,6 +9,9 @@
     .filter(entry => entry.target);
   if (!entries.length) return;
 
+  const topItems = Array.from(toc.querySelectorAll(":scope > ol > li"));
+  toc.classList.add("toc-ready");
+
   const railQuery = window.matchMedia("(min-width: 68.75rem)");
   let current = null;
 
@@ -31,6 +34,8 @@
   const setCurrent = link => {
     if (link === current) return;
     if (current) current.removeAttribute("aria-current");
+    const activeTop = link ? link.closest(".toc > ol > li") : null;
+    topItems.forEach(item => item.classList.toggle("toc-open", item === activeTop));
     if (link) {
       link.setAttribute("aria-current", "true");
       revealInRail(link);
@@ -74,7 +79,7 @@
   const footer = document.querySelector(".report-footer");
   if (footer) new IntersectionObserver(schedule, { threshold: [0, 1] }).observe(footer);
 
-  toc.addEventListener("click", event => {
+  document.addEventListener("click", event => {
     const link = event.target.closest('a[href^="#"]');
     if (link) openTarget(link.hash);
   });

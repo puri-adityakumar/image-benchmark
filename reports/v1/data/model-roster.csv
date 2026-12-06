@@ -1,10 +1,10 @@
 model_name,owner,hosting,generate_slug,edit_slug,route_status,all_4_pass,all_4_total,all_4_pct,t2i_pass,t2i_total,t2i_pct,edit_pass,edit_total,edit_pct,perfect_6of6,scored_images,median_gmi_seconds,median_fresh_gmi_seconds,list_price_t2i_usd,list_price_edit_usd
-GPT Image 2.6 Sunburst,OpenAI,GMI Cloud,gpt-image-2.6-sunburst-generate,gpt-image-2.6-sunburst-edit,healthy,66,72,91.7,50,54,92.6,16,18,88.9,7,12,36.1,44.9,0.0443,0.0428
-GPT Image 2.6 Flare,OpenAI,GMI Cloud,gpt-image-2.6-flare-generate,gpt-image-2.6-flare-edit,healthy,68,72,94.4,51,54,94.4,17,18,94.4,8,12,33.0,48.1,0.0443,0.0428
-Nano Banana 2.1,Google,GMI Cloud,gemini-nano-banana-2.1,gemini-nano-banana-2.1,healthy,67,72,93.1,49,54,90.7,18,18,100.0,8,12,17.7,18.2,0.041,0.041
-Nano Banana Pro,Google,GMI Cloud,gemini-3-pro-image,gemini-3-pro-image,healthy,66,72,91.7,49,54,90.7,17,18,94.4,7,12,20.4,20.8,0.134,0.1351
+GPT Image 2.6 Sunburst,OpenAI,GMI Cloud,gpt-image-2.6-sunburst-generate,gpt-image-2.6-sunburst-edit,healthy,69,72,95.8,53,54,98.1,16,18,88.9,10,12,36.1,44.9,0.0443,0.0428
+GPT Image 2.6 Flare,OpenAI,GMI Cloud,gpt-image-2.6-flare-generate,gpt-image-2.6-flare-edit,healthy,70,72,97.2,53,54,98.1,17,18,94.4,10,12,33.0,48.1,0.0443,0.0428
+Nano Banana 2.1,Google,GMI Cloud,gemini-nano-banana-2.1,gemini-nano-banana-2.1,healthy,70,72,97.2,52,54,96.3,18,18,100.0,10,12,17.7,18.2,0.041,0.041
+Nano Banana Pro,Google,GMI Cloud,gemini-3-pro-image,gemini-3-pro-image,healthy,69,72,95.8,51,54,94.4,18,18,100.0,10,12,20.4,20.8,0.134,0.1351
 FLUX.2 Dev,Black Forest Labs,GMI Cloud,Flux2-Dev,Flux2-Dev,blocked,,,,,,,,,,,0,,,0.01,0.01
-Seedream 5.0 Pro,ByteDance,GMI Cloud,seedream-5.0-pro,seedream-5.0-pro,partial,,,,49,54,90.7,,,,4,9,54.2,60.5,0.085,0.085
-Hy Image 3.5 Preview,Tencent,GMI Cloud,hy-image-v3.5-preview,hy-image-v3.5-preview,healthy,57,72,79.2,39,54,72.2,18,18,100.0,5,12,17.4,18,0.024,0.024
+Seedream 5.0 Pro,ByteDance,GMI Cloud,seedream-5.0-pro,seedream-5.0-pro,partial,,,,51,54,94.4,,,,6,9,54.2,60.5,0.085,0.085
+Hy Image 3.5 Preview,Tencent,GMI Cloud,hy-image-v3.5-preview,hy-image-v3.5-preview,healthy,58,72,80.6,40,54,74.1,18,18,100.0,5,12,17.4,18,0.024,0.024
 Wan 2.7 Image Pro,Alibaba,GMI Cloud,wan2.7-image-pro,wan2.7-image-pro,blocked,,,,,,,,,,,0,,,0.08,0.08
 FLUX.2 Klein,Black Forest Labs,GMI Cloud,Flux2-Klein,Flux2-Klein,blocked,,,,,,,,,,,0,,,0.01,0.01

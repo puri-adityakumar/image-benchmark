@@ -4,10 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Image benchmark</title>
-  <meta name="description" content="Versioned technical reports measuring checklist accuracy, cost, and latency across image generation models.">
+  <meta name="description" content="Versioned technical benchmark reports testing how well image models follow hard prompts, preserve edits, and balance speed and price.">
+  <meta name="author" content="Aditya (@adityawaslost)">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#3b636a">
+  <link rel="canonical" href="https://puri-adityakumar.github.io/image-benchmark/">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Image benchmark">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Image benchmark">
+  <meta property="og:description" content="Versioned technical benchmark reports testing how well image models follow hard prompts, preserve edits, and balance speed and price.">
+  <meta property="og:url" content="https://puri-adityakumar.github.io/image-benchmark/">
+  <meta property="og:image" content="https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Image benchmark cover illustration of coastal headlands and bay beneath the title, author handles, and summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@adityawaslost">
+  <meta name="twitter:title" content="Image benchmark">
+  <meta name="twitter:description" content="Versioned technical benchmark reports testing how well image models follow hard prompts, preserve edits, and balance speed and price.">
+  <meta name="twitter:image" content="https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Image benchmark cover illustration of coastal headlands and bay beneath the title, author handles, and summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Image benchmark",
+    "description": "Versioned technical benchmark reports testing how well image models follow hard prompts, preserve edits, and balance speed and price.",
+    "url": "https://puri-adityakumar.github.io/image-benchmark/",
+    "image": "https://puri-adityakumar.github.io/image-benchmark/v1/assets/images/og-image.jpg",
+    "inLanguage": "en",
+    "author": {
+      "@type": "Person",
+      "name": "Aditya",
+      "alternateName": "@adityawaslost",
+      "url": "https://x.com/adityawaslost",
+      "sameAs": [
+        "https://x.com/adityawaslost",
+        "https://github.com/puri-adityakumar"
+      ]
+    },
+    "hasPart": [
+      {
+        "@type": "TechArticle",
+        "name": "Image benchmark: v1.0",
+        "url": "https://puri-adityakumar.github.io/image-benchmark/v1/",
+        "datePublished": "2026-11-26",
+        "dateModified": "2026-12-06"
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #faf9f5;
@@ -134,15 +186,15 @@
   <div class="page">
     <header>
       <h1>Image benchmark</h1>
-      <p class="dek">Versioned technical reports measuring prompt adherence, cost, and latency across image generation models. Image models are served through GMI Cloud.</p>
-      <p class="meta">Latest: v1.0 · Updated 26 November 2026</p>
+      <p class="dek">A blind, checklist-driven test of how well image models follow hard prompts, preserve edits, and balance speed and price.</p>
+      <p class="meta">Latest: v1.0 · Last updated <time datetime="2026-12-06">6 December 2026</time></p>
     </header>
 
     <main>
       <a class="latest" href="./v1/">
         <span class="latest-tag">Latest report · v1.0</span>
-        <span class="latest-title">Image benchmark v1.0 (Run 01) &rarr;</span>
-        <p class="latest-desc">9 models tested, 6 returned images, 4 locked prompts, 24 yes/no checks, 69 scored images. GPT Image 2.6 Flare led with 68 of 72 checks (94.4%), one check ahead of Nano Banana 2.1.</p>
+        <span class="latest-title">Image benchmark v1.0 &rarr;</span>
+        <p class="latest-desc">9 models tested, 6 returned images, 4 locked prompts, 24 yes/no checks, 69 scored images, 5 blind judges. GPT Image 2.6 Flare and Nano Banana 2.1 tied for first with 70 of 72 checks (97.2%).</p>
       </a>
 
       <h2>Versions</h2>
@@ -160,9 +212,9 @@
           <tbody>
             <tr>
               <td>v1.0</td>
-              <td>2026-11-26</td>
-              <td>9 models, 4 prompts, 69 images</td>
-              <td>GPT Image 2.6 Flare (68/72)</td>
+              <td>2026-12-06</td>
+              <td>9 models, 4 prompts, 69 images, 5 blind judges</td>
+              <td>GPT Image 2.6 Flare &amp; Nano Banana 2.1 (70/72)</td>
               <td><a href="./v1/">Open v1</a></td>
             </tr>
           </tbody>
@@ -177,7 +229,7 @@
     </main>
 
     <footer>
-      <span>Image generation provider: GMI Cloud</span>
+      <span>By <a href="https://x.com/adityawaslost" rel="noopener author">@adityawaslost</a> · Image provider: GMI Cloud</span>
       <a href="https://github.com/puri-adityakumar/image-benchmark">Source repository on GitHub</a>
     </footer>
   </div>

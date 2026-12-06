@@ -13,9 +13,11 @@
     {"id":"fluxklein","name":"FLUX.2 Klein","generate":"Flux2-Klein","reference":"image_path","text_args":{"width":1024,"height":1024},"edit_args":{"height":768},"explicit_seed":true}
   ],
   "judges": [
-    {"id":"sol","model":"gpt-6.2-sol","agent":"judge-sol","effort":"medium"},
-    {"id":"neon","model":"gemini-4-neon","agent":"judge-neon","effort":"medium"},
-    {"id":"opus","model":"claude-opus-5-5","agent":"judge-opus","effort":"medium"}
+    {"id":"astra","model":"gpt-6.2-astra","agent":"judge-astra","effort":"high"},
+    {"id":"fable","model":"claude-fable-5.2","agent":"judge-fable","effort":"high"},
+    {"id":"neon","model":"gemini-4-neon","agent":"judge-neon","effort":"xhigh"},
+    {"id":"grok","model":"grok-4.7","agent":"judge-grok","effort":"max"},
+    {"id":"kimi","model":"kimi-k3.1-pro","agent":"judge-kimi","effort":"max"}
   ],
   "tests": [
     {"id":"landscape","name":"Moonlit Valley","prompt":"Paint a square fantasy landscape in gouache and soft pastel on textured paper. A silver river makes a clear S-curve through a misty lavender valley toward a natural stone arch on the horizon. Place one tiny amber-lit cottage on the near left bank. A pale moon peeks from behind a cloud in the upper right. Use visible brushwork in the foreground and soft layers of haze in the distance. No people or text.","checks":["Silver river makes a clear S-curve","Natural stone arch is visible on the distant horizon","Exactly one tiny amber-lit cottage sits left of the near river","Pale moon is in the upper right and partially obscured by cloud","Near paper or brush texture and layered distant haze are both visible","No visible people or text"]},

@@ -45,16 +45,28 @@ def dims(d): return d.replace("x", " × ")
 
 NUM = ' class="num"'
 
-def table(cls, label, head, rows, foot=None, numcols=()):
+def table(cls, label, head, rows, foot=None, numcols=(), sort_cols=None, sort_keys=None):
     out = [f'          <div class="table-wrap" role="region" aria-label="{esc(label)}" tabindex="0">',
            f'            <table class="{cls}">']
     if head:
-        cells = "".join(f'<th scope="col"{NUM if i in numcols else ""}>{h}</th>' for i, h in enumerate(head))
-        out.append(f"              <thead><tr>{cells}</tr></thead>")
+        head_cells = []
+        for i, h in enumerate(head):
+            attrs = NUM if i in numcols else ""
+            if sort_cols and i in sort_cols:
+                stype, sdir = sort_cols[i]
+                attrs += f' data-sort-type="{stype}" data-sort-default="{sdir}"'
+            head_cells.append(f'<th scope="col"{attrs}>{h}</th>')
+        out.append(f'              <thead><tr>{"".join(head_cells)}</tr></thead>')
     out.append("              <tbody>")
-    for r in rows:
-        cells = f'<th scope="row">{r[0]}</th>' + "".join(
-            f'<td{NUM if i in numcols else ""}>{c}</td>' for i, c in enumerate(r[1:], start=1))
+    for r_idx, r in enumerate(rows):
+        keys = sort_keys[r_idx] if sort_keys else None
+        k0 = f' data-sort="{esc(keys[0])}"' if keys and keys[0] is not None else ""
+        cells = f'<th scope="row"{k0}>{r[0]}</th>'
+        for i, c in enumerate(r[1:], start=1):
+            attrs = NUM if i in numcols else ""
+            if keys and keys[i] is not None:
+                attrs += f' data-sort="{esc(keys[i])}"'
+            cells += f'<td{attrs}>{c}</td>'
         out.append(f"                <tr>{cells}</tr>")
     out.append("              </tbody>")
     if foot:
@@ -86,15 +98,27 @@ tables["key"] = table("kv", "Key figures table", None, [
 def status(m):
     note = m["route_note"]
     if m["route_status"] == "healthy":
-        return "Complete"
+        return '<span class="status status-ok"><span class="status-dot" aria-hidden="true"></span><span>Complete</span></span>'
     if m["route_status"] == "partial":
         code = re.search(r"\((\d{3})\)", note).group(1)
-        return f"Text-to-image only; edit HTTP {code}"
+        return f'<span class="status status-warn"><span class="status-dot" aria-hidden="true"></span><span>Partial: T2I only (edit HTTP&nbsp;{code})</span></span>'
     if "queued" in note:
         secs_ = re.search(r">(\d+)s", note).group(1)
-        return f"Queued past {secs_} s"
+        return f'<span class="status status-bad"><span class="status-dot" aria-hidden="true"></span><span>Blocked: queued past {secs_}&nbsp;s</span></span>'
     code = re.search(r"\((\d{3})\)", note).group(1)
-    return f"HTTP {code}"
+    return f'<span class="status status-bad"><span class="status-dot" aria-hidden="true"></span><span>Blocked: HTTP&nbsp;{code}</span></span>'
+
+MODEL_URLS = {
+    "flare": "https://openai.com/index/introducing-images-2-6/",
+    "sunburst": "https://openai.com/index/introducing-images-2-6/",
+    "banana21": "https://deepmind.google/models/model-cards/nano-banana-2-1/",
+    "bananapro": "https://blog.google/innovation-and-ai/products/nano-banana-pro/",
+    "hy": "https://arxiv.org/abs/2509.23951",
+    "seedream": "https://seed.bytedance.com/en/seedream5_0_pro",
+    "fluxdev": "https://bfl.ai/blog/flux-2",
+    "fluxklein": "https://bfl.ai/blog/flux2-klein-towards-interactive-visual-intelligence",
+    "wan": "https://www.alibabacloud.com/help/en/model-studio/wan-image-generation-and-editing-api-reference",
+}
 
 rows = []
 for m in roster:
@@ -106,7 +130,9 @@ for m in roster:
         size = "<br>".join([dims(d) for d in m["t2i_dims"]] + ([dims(d) for d in m["edit_dims"]] or ["No edit output"]))
     p = price(m["list_price_t2i_usd"]) if m["list_price_t2i_usd"] == m["list_price_edit_usd"] else \
         f'{price(m["list_price_t2i_usd"])}<br>{price(m["list_price_edit_usd"])}'
-    rows.append([esc(m["name"]), esc(m["owner"]), slugs, size, p, status(m)])
+    url = MODEL_URLS.get(m["id"])
+    name_cell = f'<a href="{url}" target="_blank" rel="noopener">{esc(m["name"])}</a>' if url else esc(m["name"])
+    rows.append([name_cell, esc(m["owner"]), slugs, size, p, status(m)])
 tables["roster"] = table("roster", "Model roster table",
     ["Model", "Owner", "GMI slug", "Output size", "List $/image", "Status"], rows, numcols=(4,))
 
@@ -137,8 +163,8 @@ rows = [[esc(t["name"]), "Edit" if t["id"] == "edit" else "Text-to-image", STRES
 tables["tests"] = table("tests-table", "Test design table",
     ["Test", "Type", "What it stresses", "Attempts per model", "Checks", "Images published"], rows, numcols=(3, 4))
 
-# Table: scorecard
-rows = []
+# Table: scorecard (sortable via data-sort attributes)
+rows, sort_keys = [], []
 for m in scored:
     if m["all_pass"] is not None:
         allc = f'{m["all_pass"]} ({pct(m["all_pct"])})'
@@ -150,9 +176,30 @@ for m in scored:
         p = f'{m["list_price_display"]} (2K min)'
     rows.append([esc(m["name"]), esc(m["owner"]), allc, f'{m["t2i_pass"]} ({pct(m["t2i_pct"])})', edit,
                  f'{m["perfect_images"]}/{m["perfect_total"]}', secs(m["median_seconds"]), p])
+    perfect_ratio = round(m["perfect_images"] / m["perfect_total"], 6) if m["perfect_total"] else None
+    sort_keys.append([
+        m["name"],
+        m["owner"],
+        m["all_pass"],
+        m["t2i_pass"],
+        m["edit_pass"],
+        perfect_ratio,
+        m["median_seconds"],
+        m["list_price_t2i_usd"],
+    ])
+scorecard_sort = {
+    0: ("text", "asc"),
+    1: ("text", "asc"),
+    2: ("num", "desc"),
+    3: ("num", "desc"),
+    4: ("num", "desc"),
+    5: ("num", "desc"),
+    6: ("num", "asc"),
+    7: ("num", "asc"),
+}
 tables["scorecard"] = table("scorecard", "Scorecard table",
     ["Model", "Owner", "All tests /72", "Text-to-image /54", "Edit /18", "Perfect images", "Median time", "List $/image"],
-    rows, numcols=(2, 3, 4, 5, 6, 7))
+    rows, numcols=(2, 3, 4, 5, 6, 7), sort_cols=scorecard_sort, sort_keys=sort_keys)
 
 # Table: edit split
 ed = sorted([m for m in ranked], key=lambda m: (-m["by_test"]["edit"]["pass"], ranked.index(m)))
@@ -192,10 +239,10 @@ tables["latency"] = table("latency-table", "Latency table",
     ["Model", "Timed calls", "Under 3 s", "Min", "Median", "Fresh median", "Max"], rows, numcols=(1, 2, 3, 4, 5, 6))
 
 # Table: judges
-rows = [[j["id"].capitalize(), f'<code>{esc(j["model"])}</code>', n(j["total"]), pct(j["pass_pct"]), pct(j["fail_pct"]),
-         pct(j["unsure_pct"])] for j in jp["judges"]]
+rows = [[j["id"].capitalize(), f'<code>{esc(j["model"])}</code>', esc(j.get("effort", "medium")), n(j["total"]),
+         pct(j["pass_pct"]), pct(j["fail_pct"]), pct(j["unsure_pct"])] for j in jp["judges"]]
 tables["judges"] = table("judge-table", "Votes by judge table",
-    ["Judge", "Model", "Votes", "Pass", "Fail", "Unsure"], rows, numcols=(2, 3, 4, 5))
+    ["Judge", "Model", "Reasoning", "Votes", "Pass", "Fail", "Unsure"], rows, numcols=(3, 4, 5, 6))
 
 # Tables: tokens
 K = ["input_tokens", "cache_write_tokens", "cache_read_tokens", "output_tokens", "thinking_tokens"]
@@ -214,14 +261,15 @@ tables["tokens-batch"] = table("token-table", "Token use by batch table",
     ["Batch", "Log", "Images", "Time (s)", "Uncached input", "Cache write", "Cache read", "Output", "Thinking", "I/O total"],
     rows, foot=foot, numcols=tuple(range(2, 10)))
 
-# Verify the judge instructions differ only by name, description, and model ID.
+# Verify the judge instructions differ only by name, description, model ID, and reasoning effort.
 ins = jp["agent_instructions"]
 def normalize(text, agent, model):
     text = text.replace(agent, "<AGENT>").replace(model, "<MODEL>")
-    return re.sub(r"^description: .*$", "description: <DESC>", text, flags=re.M)
+    text = re.sub(r"^description: .*$", "description: <DESC>", text, flags=re.M)
+    return re.sub(r"^reasoningEffort: .*$", "reasoningEffort: <EFFORT>", text, flags=re.M)
 judge_models = {j["agent"]: j["model"] for j in jp["judges"]}
 norm = {a: normalize(ins[a], a, judge_models[a]) for a in ins}
-assert len(set(norm.values())) == 1, "judge instructions differ beyond name, description, and model ID"
+assert len(set(norm.values())) == 1, "judge instructions differ beyond name, description, model ID, and reasoningEffort"
 
 page = TPL.read_text()
 page = re.sub(r"\{\{table:([a-z0-9-]+)\}\}", lambda mo: tables[mo.group(1)], page)
@@ -230,7 +278,9 @@ def checks(tid):
     items = "\n".join(f"            <li>{esc(c['label'])}</li>" for c in TESTS[tid]["checks"])
     return f'          <ol class="checks" aria-label="Checks">\n{items}\n          </ol>'
 page = re.sub(r"\{\{checks:([a-z]+)\}\}", lambda mo: checks(mo.group(1)), page)
-page = page.replace("{{instr:judge-sol}}", esc(ins["judge-sol"].strip()))
+first_agent = jp["judges"][0]["agent"]
+page = page.replace("{{instr:judge-primary}}", esc(ins[first_agent].strip()))
+page = page.replace("{{instr:judge-sol}}", esc(ins.get("judge-sol", ins[first_agent]).strip()))
 page = page.replace("{{dispatcher}}", esc(jp["dispatcher_command"]))
 
 # Number figures and tables in order of appearance, then resolve references.
@@ -254,7 +304,7 @@ for mo in re.finditer(r'<(section|details)[^>]*\bid="([^"]+)"[^>]*>\s*<(h2|h3|su
     num, label = (num_m.group(1), num_m.group(2)) if num_m else ("", text)
     if id_.startswith("model-"):
         label = re.sub(r"\s+\([^)]*\)$", "", label)
-    label = label.replace("Judge instructions and dispatcher command", "Judge instructions")
+    label = label.replace("Judge instructions and runner command", "Judge instructions").replace("Judge instructions and dispatcher command", "Judge instructions")
     entries.append((level, id_, num, label))
 lines = ['    <nav class="toc" aria-labelledby="toc-title">', '      <h2 class="toc-title" id="toc-title">Contents</h2>', "      <ol>"]
 open_sub = False

@@ -14,14 +14,24 @@ class BenchmarkTests(unittest.TestCase):
         self.assertEqual(len({x["id"] for x in CONFIG["models"]}), 9)
         self.assertTrue(all(x["reference"] for x in CONFIG["models"]))
         self.assertEqual(len(CONFIG["tests"]) * len(CONFIG["models"]) * CONFIG["attempts"], 108)
-        self.assertEqual({x["effort"] for x in CONFIG["judges"]}, {"medium"})
-        self.assertEqual({x["model"] for x in CONFIG["judges"]},
-                         {"gpt-6.2-sol", "gemini-4-neon", "claude-opus-5-5"})
+        self.assertEqual(
+            {x["model"]: x["effort"] for x in CONFIG["judges"]},
+            {
+                "gpt-6.2-astra": "high",
+                "claude-fable-5.2": "high",
+                "gemini-4-neon": "xhigh",
+                "grok-4.7": "max",
+                "kimi-k3.1-pro": "max",
+            },
+        )
 
     def test_consensus_does_not_turn_uncertainty_into_failure(self):
         self.assertEqual(consensus(["pass", "unsure", "pass"]), "pass")
         self.assertEqual(consensus(["fail", "pass", "fail"]), "fail")
         self.assertEqual(consensus(["fail", "pass", "unsure"]), "unsure")
+        self.assertEqual(consensus(["pass", "pass", "pass", "fail", "unsure"]), "pass")
+        self.assertEqual(consensus(["pass", "pass", "fail", "fail", "unsure"]), "unsure")
+        self.assertEqual(consensus(["fail", "fail", "fail", "pass", "pass"]), "fail")
 
     def test_ocr_requires_corroboration_and_exact_punctuation(self):
         expected = ["9 PM–2 AM"]
@@ -67,8 +77,9 @@ class BenchmarkTests(unittest.TestCase):
             with patch("judge.ROOT", root):
                 validate("sample", retry)
 
+            expected_n = 2 * len(JUDGES)
             self.assertEqual(json.loads((run / "judgment-validation.json").read_text()),
-                             {"valid": 6, "expected": 6, "missing": []})
+                             {"valid": expected_n, "expected": expected_n, "missing": []})
             results = json.loads((run / "judgments.json").read_text())
             self.assertTrue(all(v["checks"] == ["pass"] * 6 for batch in results.values() for v in batch.values()))
             self.assertIn('"fail"', (original / "photo-1.jsonl").read_text())

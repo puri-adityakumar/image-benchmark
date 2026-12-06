@@ -29,6 +29,11 @@
   fill: var(--muted, #75726b);
 }
 
+.op-cue {
+  font-size: 10.5px;
+  fill: var(--muted, #75726b);
+}
+
 /* A background-colored outline keeps value labels readable where gridlines pass behind them. */
 .op-halo {
   paint-order: stroke;
@@ -140,88 +145,117 @@
 .op-mark-s3 { background: var(--s3, #9a958a); }
 .op-mark-s4 { background: var(--s4, #cfcabd); }
 
-.op-flow-wrap {
-  container-type: inline-size;
+.op-mark-flow,
+.op-mark-side,
+.op-mark-gate {
+  width: 18px;
+  height: 0;
+  border-top: 1.5px solid var(--ink-2, #4a4843);
 }
 
-.op-flow {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  color: var(--ink, #1c1b18);
-  font: 12px/1.45 var(--mono, "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace);
+.op-mark-side { border-top: 1.5px dashed var(--muted, #75726b); }
+.op-mark-gate { border-top: 1.5px dashed var(--accent, #266570); }
+
+/* Pipeline architecture diagram (Figure 1). */
+.op-diag-node {
+  fill: var(--paper, #fff);
+  stroke: var(--rule-strong, #cfcbc0);
+  stroke-width: 1;
 }
 
-.op-flow > .op-step {
-  position: relative;
-  display: flex;
-  gap: 10px;
-  min-width: 0;
-  margin: 0;
-  padding: 9px 11px 10px;
-  border: 1px solid var(--rule-strong, #cfcbc0);
-  background: var(--paper, #fff);
+.op-diag-node-gate {
+  stroke: var(--accent, #266570);
+  stroke-width: 1.25;
 }
 
-.op-step-num {
-  flex: none;
-  color: var(--muted, #75726b);
+.op-diag-node-side {
+  stroke: var(--s3, #9a958a);
+  stroke-dasharray: 4 3;
 }
 
-.op-step-text {
-  min-width: 0;
-  overflow-wrap: anywhere;
+.op-diag-bar { fill: var(--accent, #266570); }
+
+.op-diag-group {
+  fill: var(--well, #f1efe8);
+  stroke: var(--rule-strong, #cfcbc0);
+  stroke-width: 1;
+  stroke-dasharray: 5 4;
 }
 
-.op-step + .op-step::before,
-.op-step + .op-step::after {
-  content: "";
-  position: absolute;
+.op-diag-lane {
+  fill: var(--paper, #fff);
+  stroke: var(--rule-strong, #cfcbc0);
+  stroke-width: 1;
 }
 
-.op-step + .op-step::before {
-  top: -23px;
-  left: 19px;
-  width: 1px;
-  height: 20px;
-  background: var(--ink-2, #4a4843);
+.op-diag-link,
+.op-diag-link-soft,
+.op-diag-link-side {
+  fill: none;
+  stroke-linejoin: miter;
 }
 
-.op-step + .op-step::after {
-  top: -10px;
-  left: 16.5px;
-  width: 6px;
-  height: 6px;
-  border-right: 1px solid var(--ink-2, #4a4843);
-  border-bottom: 1px solid var(--ink-2, #4a4843);
-  transform: rotate(45deg);
+.op-diag-link {
+  stroke: var(--ink-2, #4a4843);
+  stroke-width: 1.25;
 }
 
-@container (min-width: 760px) {
-  .op-flow {
-    flex-direction: row;
-    gap: 26px;
-  }
+.op-diag-link-soft {
+  stroke: var(--s3, #9a958a);
+  stroke-width: 1;
+}
 
-  .op-flow > .op-step {
-    flex: 1 1 0;
-    flex-direction: column;
-    gap: 4px;
-  }
+.op-diag-link-side {
+  stroke: var(--muted, #75726b);
+  stroke-width: 1;
+  stroke-dasharray: 4 3;
+}
 
-  .op-step + .op-step::before {
-    top: 50%;
-    left: -27px;
-    width: 23px;
-    height: 1px;
-  }
+.op-diag-gate {
+  stroke: var(--accent, #266570);
+  stroke-width: 1.5;
+  stroke-dasharray: 6 4;
+}
 
-  .op-step + .op-step::after {
-    top: calc(50% - 3px);
-    left: -12px;
-    transform: rotate(-45deg);
-  }
+.op-diag-head,
+.op-diag-dot { fill: var(--ink-2, #4a4843); }
+.op-diag-head-side,
+.op-diag-dot-side { fill: var(--muted, #75726b); }
+.op-diag-head-soft { fill: var(--s3, #9a958a); }
+
+.op-diag-bullet { fill: var(--s3, #9a958a); }
+
+.op-diag-icon { color: var(--ink, #1c1b18); }
+
+.op-diag-title {
+  font-size: 12px;
+  font-weight: 600;
+  fill: var(--ink, #1c1b18);
+}
+
+.op-diag-name {
+  font-weight: 600;
+  fill: var(--ink, #1c1b18);
+}
+
+.op-diag-text { fill: var(--ink-2, #4a4843); }
+
+.op-diag-value {
+  font-weight: 600;
+  fill: var(--ink, #1c1b18);
+}
+
+.op-diag-note,
+.op-diag-label,
+.op-diag-chip {
+  font-size: 10px;
+  fill: var(--muted, #75726b);
+}
+
+.op-diag-chip { fill: var(--ink-2, #4a4843); }
+
+.op-diag-gate-label {
+  font-size: 10px;
+  font-weight: 600;
+  fill: var(--accent, #266570);
 }

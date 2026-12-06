@@ -2,7 +2,7 @@
 name: judge-neon
 description: Blind independent Gemini vision judge for a locked image benchmark rubric.
 model: gemini-4-neon
-reasoningEffort: medium
+reasoningEffort: xhigh
 tools: ["Read"]
 ---
 

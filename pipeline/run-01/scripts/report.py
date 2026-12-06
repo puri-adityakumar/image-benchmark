@@ -26,10 +26,11 @@ def text_checks(expected, reviews, raw_ocr, confirmed):
         want = normal(string)
         answers = [normal(x["text"][i]) for x in reviews]
         votes = answers.count(want)
+        threshold = len(reviews) // 2 + 1
         same_wrong = max(Counter(a for a in answers if a != want and a).values(), default=0)
-        if votes >= 2 and want in ocr_lines:
+        if votes >= threshold and want in ocr_lines:
             state = "pass"
-        elif same_wrong >= 2 and want not in ocr_lines:
+        elif same_wrong >= threshold and want not in ocr_lines:
             state = "fail"
         else:
             state = "unsure"

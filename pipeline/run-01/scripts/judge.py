@@ -208,8 +208,9 @@ def ocr(run):
 
 def consensus(votes):
     tally = Counter(votes)
+    threshold = len(votes) // 2 + 1
     for x in ("pass", "fail"):
-        if tally[x] >= 2:
+        if tally[x] >= threshold:
             return x
     return "unsure"
 

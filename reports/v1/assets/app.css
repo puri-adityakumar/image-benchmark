@@ -20,7 +20,9 @@ svg text {
 }
 
 .rb-tile,
-.rb-lightbox-controls button {
+.rb-lightbox-controls button,
+.rb-sort-btn,
+.rb-filter-btn {
   appearance: none;
   font: inherit;
   color: inherit;
@@ -30,9 +32,46 @@ svg text {
   cursor: pointer;
 }
 
-:is(.rb-tile, .rb-lightbox-controls button, .rb-check summary, .rb-scroll):focus-visible {
+:is(.rb-tile, .rb-lightbox-controls button, .rb-check summary, .rb-scroll, .rb-sort-btn, .rb-filter-btn):focus-visible {
   outline: 2px solid var(--ink, #1c1b18);
   outline-offset: 3px;
+}
+
+/* Sortable scorecard headers */
+
+.rb-sort-btn {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 0.35em;
+  width: 100%;
+  padding: 0;
+  text-align: left;
+  line-height: inherit;
+  color: inherit;
+}
+
+th.num .rb-sort-btn {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.rb-sort-btn:hover {
+  color: var(--ink, #1c1b18);
+}
+
+.rb-sort-ind {
+  flex: none;
+  font-size: 0.9em;
+  color: var(--muted, #75726b);
+}
+
+th[aria-sort] .rb-sort-btn {
+  color: var(--ink, #1c1b18);
+  font-weight: 600;
+}
+
+th[aria-sort] .rb-sort-ind {
+  color: var(--ink, #1c1b18);
 }
 
 /* Legends and notes */
@@ -114,6 +153,13 @@ svg text {
   fill: var(--muted, #75726b);
 }
 
+.rb-halo {
+  paint-order: stroke;
+  stroke: var(--bg, #faf9f5);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
 .rb-chart-name,
 .rb-chart-count {
   font-weight: 600;
@@ -123,13 +169,18 @@ svg text {
 .rb-ocr-line { fill: var(--ink-2, #4a4843); }
 
 .rb-rule,
-.rb-axis {
+.rb-axis,
+.rb-divider {
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
 
 .rb-rule { stroke: var(--rule, #e4e1d8); }
 .rb-axis { stroke: var(--rule-strong, #cfcbc0); }
+.rb-divider {
+  stroke: var(--rule-strong, #cfcbc0);
+  stroke-dasharray: 3 3;
+}
 
 .rb-seg {
   stroke: var(--bg, #faf9f5);
@@ -240,7 +291,11 @@ svg text {
 }
 
 @container (max-width: 479px) {
-  .rb-table { font-size: 11px; }
+  .rb-table {
+    font-size: 11px;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
   .rb-table :is(th, td) { padding: 5px 4px; }
   .rb-table :is(th, td):last-child { padding-right: 4px; }
   .rb-checks { min-width: 470px; }
@@ -253,6 +308,7 @@ svg text {
     z-index: 1;
     min-width: 7.5em;
     padding-right: 6px;
+    border-right: 1px solid var(--rule, #e4e1d8);
     background: var(--bg, #faf9f5);
   }
 }
@@ -263,10 +319,56 @@ svg text {
   container-type: inline-size;
 }
 
+.rb-grid-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.rb-filter-btn {
+  padding: 4px 10px;
+  border: 1px solid var(--rule-strong, #cfcbc0);
+  border-radius: 2px;
+  background: var(--paper, #fff);
+  color: var(--ink-2, #4a4843);
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.rb-filter-btn:hover {
+  border-color: var(--ink, #1c1b18);
+  color: var(--ink, #1c1b18);
+}
+
+.rb-filter-btn[aria-pressed="true"] {
+  border-color: var(--ink, #1c1b18);
+  background: var(--ink, #1c1b18);
+  color: var(--paper, #fff);
+  font-weight: 600;
+}
+
+.rb-filter-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.rb-grid[hidden],
+.rb-grid-filtered[hidden] {
+  display: none;
+}
+
 .rb-grid {
   display: grid;
   grid-template-columns: max-content repeat(var(--rb-cols, 6), minmax(0, 1fr));
   gap: 14px 10px;
+}
+
+.rb-grid-filtered {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+  gap: 16px 12px;
 }
 
 .rb-grid-row {
@@ -322,16 +424,32 @@ svg text {
   font-size: 11px;
 }
 
+.rb-tile-model {
+  display: block;
+  margin-top: 6px;
+  color: var(--ink-2, #4a4843);
+  font-size: 11px;
+  font-weight: 600;
+}
+
 .rb-tile-score {
   display: block;
   margin-top: 5px;
   font-weight: 600;
 }
 
+.rb-tile-model + .rb-tile-score {
+  margin-top: 2px;
+}
+
 .rb-tile-attempt {
   display: none;
   color: var(--muted, #75726b);
   font-weight: 400;
+}
+
+.rb-grid-filtered .rb-tile-attempt {
+  display: inline;
 }
 
 .rb-tile-note {
@@ -360,6 +478,7 @@ svg text {
 @container (max-width: 359px) {
   .rb-grid-model { column-gap: 6px; }
   .rb-tile-attempt { display: none; }
+  .rb-grid-filtered .rb-tile-attempt { display: inline; }
 }
 
 /* Model profiles */
@@ -499,9 +618,14 @@ svg text {
   text-underline-offset: 3px;
 }
 
-.rb-lightbox-count {
+.rb-lightbox-count,
+.rb-lightbox-hint {
   color: var(--rule-strong, #cfcbc0);
   font-size: 11px;
+}
+
+.rb-lightbox-hint {
+  opacity: 0.7;
 }
 
 .rb-lightbox-close { margin-left: auto; }
@@ -617,4 +741,5 @@ svg text {
     width: calc(100% - 20px);
   }
   .rb-lightbox-controls { gap: 14px; }
+  .rb-lightbox-hint { display: none; }
 }
