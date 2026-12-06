@@ -218,6 +218,15 @@
       font: 0.8125rem/1.6 var(--mono);
     }
 
+    .report-header .meta a:not(.version-pill) {
+      color: var(--bg);
+      text-decoration-color: rgba(250, 249, 245, 0.45);
+    }
+
+    .report-header .meta a:not(.version-pill):hover {
+      text-decoration-color: var(--bg);
+    }
+
     .meta-sep { opacity: 0.65; }
 
     .report-header :focus-visible { outline-color: var(--bg); }
@@ -453,7 +462,7 @@
         <a href="https://adityalogs.xyz" target="_blank" rel="noopener author"><svg class="byline-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 2.75a9.25 9.25 0 1 0 0 18.5 9.25 9.25 0 0 0 0-18.5zM2.75 12h18.5M12 2.75c2.4 2.5 3.6 5.6 3.6 9.25S14.4 18.75 12 21.25M12 2.75C9.6 5.25 8.4 8.35 8.4 12s1.2 6.75 3.6 9.25"></path></svg>adityalogs.xyz</a>
       </p>
       <p class="dek">A blind, checklist-driven test of how well image models follow hard prompts, preserve edits, and balance speed and price.</p>
-      <p class="meta"><a class="version-pill" href="./v1/" title="Open the v1.0 report" aria-label="Version 1.0, open the latest report">v1.0</a> <span class="meta-sep" aria-hidden="true">·</span> <span>Last updated <time datetime="2026-12-06">6 December 2026</time></span></p>
+      <p class="meta"><a class="version-pill" href="./v1/" title="Open the v1.0 report" aria-label="Version 1.0, open the latest report">v1.0</a> <span class="meta-sep" aria-hidden="true">·</span> <span>Last updated <time datetime="2026-12-06">6 December 2026</time></span> <span class="meta-sep" aria-hidden="true">·</span> <a href="https://github.com/puri-adityakumar/image-benchmark" target="_blank" rel="noopener">GitHub repo</a></p>
     </div>
   </header>
 

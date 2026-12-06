@@ -4,7 +4,7 @@
 
 A blind, checklist-driven benchmark testing how well image models follow hard prompts, preserve edits, and balance speed and price.
 
-**[Read the v1.0 report](https://puri-adityakumar.github.io/image-benchmark/v1/)** · **[All versions](https://puri-adityakumar.github.io/image-benchmark/)** · **[Launch video](reports/v1/launch-video/)**
+**[Read the v1.0 report](https://puri-adityakumar.github.io/image-benchmark/v1/)** · **[All versions](https://puri-adityakumar.github.io/image-benchmark/)**
 
 ## Overview
 
@@ -22,7 +22,6 @@ Every image is assigned a random blind ID, shuffled into 12 batches, and scored 
 
 ```text
 reports/         # Static site for GitHub Pages (index + self-contained reports/v1/)
-reports/v1/launch-video/ # Launch video, its storyboard, and the scripts that build it
 pipeline/run-01/ # Locked prompts, 5-judge blind runner, exporter, and unit tests
 docs/            # Versioning rules, scope decisions, and narrative blog drafts
 ```

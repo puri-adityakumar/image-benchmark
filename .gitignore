@@ -8,4 +8,4 @@ __pycache__/
 **/private/
 pipeline/runs/
 pipeline/*/runs/
-reports/v1/launch-video/build/
+launch-video/build/
