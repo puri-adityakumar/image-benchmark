@@ -33,6 +33,8 @@ jobs:
         run: python3 reports/v1/tools/validate.py reports/v1
       - name: Run run-01 pipeline unit tests
         run: python3 -m unittest discover -s pipeline/run-01/scripts -p "test_*.py" -v
+      - name: Validate paired benchmark offline
+        run: python3 -m unittest discover -s pipeline/tests -p "test_*.py" -v
 
   deploy:
     needs: validate
