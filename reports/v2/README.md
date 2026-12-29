@@ -27,3 +27,33 @@ python3 -m pipeline.bench --suite pipeline/benchmarks/v2.json \
   --study pipeline/benchmarks/v2-hf.json score reports/v2/data/p1/evidence.json \
   | cmp - reports/v2/data/p1/summary.json
 ```
+
+## P2 · post-pilot recheck, 29 December 2026 UTC
+
+We saw P1 before freezing the [replacement protocol](../../pipeline/benchmarks/panel-2.md) in `7a72b1691727cf586b5376b9ed791cd5fb66b1b8`. This is not the original preregistration. Hy4.1 Flash on Featherless passed all three [synthetic transport and vocabulary probes](probes/) in order. These check compliance, not vision accuracy. No fallback was used. Hy received every original judge JPEG exactly once and returned 131 valid reviews with no retries. No image was regenerated. P2 removes **every** Reka response and preserves all 521 other reviews and all three gaps. The [supplement](data/p2/supplement.json) holds only the new observations.
+
+P2 has 652/655 valid reviews, **128 fully reviewed images**, and 497/768 unanimous check verdicts. Only two verdicts changed across the 114 checks with complete panels in both runs: the gull's perch on `flux.piers.2.a` and `flux.piers.3.a`. The main difference is the new coverage.
+
+| Generator | P2 reviewed images | Switches, all five | Perfect, all five | Switches, delivery subset | Perfect, delivery subset |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| FLUX.1 Dev | 30 | 1/3 | 1/3 | 3/13 | 3/13 |
+| Ideogram 4 FP8 | 10 | 2/3 | 1/3 | Not eligible | Not eligible |
+| Krea 2 Turbo | 29 | 1/3 | 1/3 | 4/13 | 4/13 |
+| Qwen-Image | 30 | 3/3 | 3/3 | 7/13 | 6/13 |
+| Stable Diffusion 3 Medium | 29 | 1/3 | 1/3 | 2/13 | 2/13 |
+
+- **All five routes:** only `couriers.2`, `tower.2` and `tower.3` match. All five passed the scarf switch. Only three of the ten tower switches passed. Two of three shared pairs test the same scene. On `tower.3`, Ideogram moved the dark window correctly but drew four windows instead of three in [A](assets/full/ideogram.tower.3.a.jpg) and [B](assets/full/ideogram.tower.3.b.jpg). That’s a switch, not a perfect pair.
+- **Secondary, complete delivery:** all four models with 30 delivered images share 13 pairs. The two missing ferry blocks are `piers.1` and `piers.2`. There is no weighting for unequal scene coverage. Krea and Qwen each passed 137/156 individual checks, but Krea passed 4 switches and 102/104 controls versus Qwen’s 7 switches and 96/104 controls. In [Qwen A](assets/full/qwen.piers.3.a.jpg) and [B](assets/full/qwen.piers.3.b.jpg), both codes change correctly but the gull stands on the sign, not the clock.
+- **Judge caveat:** 29/52 switches in that secondary subset contain at least one changed fact with a 3–2 split. [Krea B, first boat pair](assets/full/krea.boats.1.b.jpg) appears to show the requested four left lanterns. The five counts were 5, 3, 4, 3 and 4. The recorded verdict is a failure because only two matched the key. Do not interpret the panel's 0/12 lantern switches as proof that no generator drew the correct counts. We do not overwrite the votes.
+
+The [two P2 slices](data/p2/summary.json) overlap. Do **not** sum them, compare their rates directly, or treat P2 as independent replication. Five authored scenes are not a general ranking. Route refusals and missing panels are not zeroes.
+
+```bash
+python3 -m pipeline.panel2 reports/v2/data/p1/evidence.json \
+  --supplement reports/v2/data/p2/supplement.json | cmp - reports/v2/data/p2/summary.json
+python3 -m reports.v2.tools.build --check
+python3 -m unittest discover -s pipeline/tests -p 'test_*.py' -v
+python3 -m http.server 8765 --directory reports
+```
+
+Open `http://localhost:8765/v2/` to switch between panels, scenes and seeds, inspect every check and save labeled PNGs for a single pair or all five generators. A five-model sheet shows refusals explicitly. Rebuild the page after template edits with `python3 -m reports.v2.tools.build`. The report reads only its own local data and images at runtime.

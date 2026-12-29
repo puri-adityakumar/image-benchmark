@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The switch test | Image Benchmark v2.0 pilot</title>
+  <meta name="description" content="Five image generators, five pairs of prompts. Inspect the outputs and votes from a Hugging Face pilot, separate from the published GMI Cloud benchmark.">
+  <meta name="author" content="Aditya Kumar Puri">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/gallery.js" defer></script>
+</head>
+<body>
+  <header>
+    <strong>Image Benchmark</strong>
+    <nav aria-label="Report">
+      <a href="#results">Results</a>
+      <a href="#inspect">Inspect pairs</a>
+      <a href="#method">Method</a>
+      <a href="#data">Data</a>
+    </nav>
+  </header>
+  <main>
+    <div class="cover">
+      <div>
+        <p class="kicker">v2.0 pilot on Hugging Face</p>
+        <h1>The switch test</h1>
+        <p class="lede">Swap the scarves. Keep the key with the fox and the letter with the rabbit. On recheck, all five generators passed the shared scarf swap, but only three of ten attempts to move a dark window passed.</p>
+        <p class="byline">By Aditya Kumar Puri, 29 December 2026 UTC</p>
+      </div>
+      <figure>
+        <div class="diptych">
+          <img src="assets/thumb/krea.couriers.2.a.jpg" width="480" height="480" alt="A felt fox in a turquoise scarf holding a key beside a rabbit wearing yellow.">
+          <img src="assets/thumb/krea.couriers.2.b.jpg" width="480" height="480" alt="A second generation with a yellow scarf on the fox and turquoise on the rabbit.">
+        </div>
+        <figcaption>Krea 2 Turbo, Special delivery, seed 59041. <a href="?scene=couriers&amp;attempt=2&amp;panel=p2#inspect">Compare all five</a>.</figcaption>
+      </figure>
+    </div>
+    <div class="stats" aria-label="Pilot coverage">
+      <div><b>5</b><span>Image generators</span></div>
+      <div><b>10</b><span>Prompts in five pairs</span></div>
+      <div><b>131 / 150</b><span>Images delivered</span></div>
+      <div><b>128 / 131</b><span>Fully reviewed on recheck</span></div>
+    </div>
+
+    <section id="results">
+      <p class="kicker">What changed</p>
+      <h2>Two panels, the same pictures</h2>
+      <p class="intro">We changed one to four words in each scene and asked for two images from scratch, using the same seed. A switch passes only when judges confirm both changed facts in both images. Four other checks per image track what should stay put. This pilot is not a ranking.</p>
+      <div class="columns">
+        <div>
+          <h3>P1. The original panel</h3>
+          <p>Only <strong>19 of 131 images</strong> had five valid reviews. The sole shared pair was <a href="?scene=couriers&amp;attempt=1&amp;panel=p1#inspect">the first scarf swap</a>. FLUX, Krea and Qwen passed all 12 checks on it. The other two models had no fully reviewed pair. One example cannot establish a ranking.</p>
+        </div>
+        <div>
+          <h3>P2. The post-pilot recheck</h3>
+          <p>One judge returned only 19 usable reviews. We replaced that judge for <strong>all 131 views</strong>, not just the missing ones. The other four judges’ observations stayed fixed. We designed this recheck after seeing P1. It is not an independent replication.</p>
+        </div>
+      </div>
+      <h3 class="section-title">All five routes share 3 of 15 pairs</h3>
+      <p class="intro">A pair here means one scene at one seed. Only three had all ten images and every review: <a href="?scene=couriers&amp;attempt=2&amp;panel=p2#inspect">Special delivery, attempt 2</a>, and Night shift on <a href="?scene=tower&amp;attempt=2&amp;panel=p2#inspect">attempt 2</a> and <a href="?scene=tower&amp;attempt=3&amp;panel=p2#inspect">attempt 3</a>. Ideogram returned 19 safety refusals. Those requests contribute no quality score.</p>
+      <p class="note">Each cell shows <strong>pass</strong> / fail / unsure counts. Read across a row, not as a leaderboard.</p>
+      <div class="table" tabindex="0" role="region" aria-label="P2 across all generators"><table class="num"><thead><tr><th scope="col">Generator</th><th scope="col">Switches</th><th scope="col">Controls</th><th scope="col">All checks</th><th scope="col">Perfect pairs</th></tr></thead><tbody><tr><th scope="row">FLUX.1 Dev</th><td data-label="Switches"><b>1</b> <span>/ 2 / 0</span></td><td data-label="Controls"><b>22</b> <span>/ 2 / 0</span></td><td data-label="All checks"><b>30</b> <span>/ 6 / 0</span></td><td data-label="Perfect pairs"><b>1</b> <span>/ 2 / 0</span></td></tr><tr><th scope="row">Ideogram 4 FP8</th><td data-label="Switches"><b>2</b> <span>/ 1 / 0</span></td><td data-label="Controls"><b>20</b> <span>/ 4 / 0</span></td><td data-label="All checks"><b>31</b> <span>/ 5 / 0</span></td><td data-label="Perfect pairs"><b>1</b> <span>/ 2 / 0</span></td></tr><tr><th scope="row">Krea 2 Turbo</th><td data-label="Switches"><b>1</b> <span>/ 2 / 0</span></td><td data-label="Controls"><b>24</b> <span>/ 0 / 0</span></td><td data-label="All checks"><b>34</b> <span>/ 2 / 0</span></td><td data-label="Perfect pairs"><b>1</b> <span>/ 2 / 0</span></td></tr><tr><th scope="row">Qwen-Image</th><td data-label="Switches"><b>3</b> <span>/ 0 / 0</span></td><td data-label="Controls"><b>24</b> <span>/ 0 / 0</span></td><td data-label="All checks"><b>36</b> <span>/ 0 / 0</span></td><td data-label="Perfect pairs"><b>3</b> <span>/ 0 / 0</span></td></tr><tr><th scope="row">Stable Diffusion 3 Medium</th><td data-label="Switches"><b>1</b> <span>/ 2 / 0</span></td><td data-label="Controls"><b>21</b> <span>/ 3 / 0</span></td><td data-label="All checks"><b>29</b> <span>/ 7 / 0</span></td><td data-label="Perfect pairs"><b>1</b> <span>/ 2 / 0</span></td></tr></tbody></table></div>
+      <p class="note">P2, all five generators. A perfect pair passes all twelve checks, including the eight controls. Qwen passed all three pairs. Two of the three tested the same tower, so a general ranking would be misleading.</p>
+      <p class="intro">A switch can pass without a perfect pair. On <a href="?scene=tower&amp;attempt=3&amp;panel=p2#inspect">Night shift, attempt 3</a>, Ideogram moved the dark window from top to bottom, but drew four windows instead of three in both images.</p>
+
+      <h3 class="section-title">Secondary view: four routes delivered every image</h3>
+      <p class="intro">FLUX, Krea, Qwen and Stable Diffusion each returned 30 of 30 images. They share <strong>13 of 15 pairs</strong> with complete reviews. Missing judge responses exclude the first two ferry attempts. This subset was selected by delivery, not by score. It overlaps the five-route comparison and must not be added to it.</p>
+      <div class="table" tabindex="0" role="region" aria-label="P2 for generators delivering all images"><table class="num"><thead><tr><th scope="col">Generator</th><th scope="col">Switches</th><th scope="col">Controls</th><th scope="col">All checks</th><th scope="col">Perfect pairs</th></tr></thead><tbody><tr><th scope="row">FLUX.1 Dev</th><td data-label="Switches"><b>3</b> <span>/ 10 / 0</span></td><td data-label="Controls"><b>93</b> <span>/ 11 / 0</span></td><td data-label="All checks"><b>119</b> <span>/ 37 / 0</span></td><td data-label="Perfect pairs"><b>3</b> <span>/ 10 / 0</span></td></tr><tr><th scope="row">Krea 2 Turbo</th><td data-label="Switches"><b>4</b> <span>/ 9 / 0</span></td><td data-label="Controls"><b>102</b> <span>/ 2 / 0</span></td><td data-label="All checks"><b>137</b> <span>/ 19 / 0</span></td><td data-label="Perfect pairs"><b>4</b> <span>/ 9 / 0</span></td></tr><tr><th scope="row">Qwen-Image</th><td data-label="Switches"><b>7</b> <span>/ 6 / 0</span></td><td data-label="Controls"><b>96</b> <span>/ 8 / 0</span></td><td data-label="All checks"><b>137</b> <span>/ 19 / 0</span></td><td data-label="Perfect pairs"><b>6</b> <span>/ 7 / 0</span></td></tr><tr><th scope="row">Stable Diffusion 3 Medium</th><td data-label="Switches"><b>2</b> <span>/ 11 / 0</span></td><td data-label="Controls"><b>70</b> <span>/ 34 / 0</span></td><td data-label="All checks"><b>94</b> <span>/ 62 / 0</span></td><td data-label="Perfect pairs"><b>2</b> <span>/ 11 / 0</span></td></tr></tbody></table></div>
+      <p class="note">P2, four complete-delivery routes only. Counts are pass / fail / unsure, using the same checks and quorum.</p>
+      <p class="intro"><strong>Identical checklist totals hid different behavior.</strong> Krea and Qwen both passed 137 of 156 checks. Krea preserved 102 of 104 controls, but passed only four switches. Qwen preserved 96 controls and passed seven switches. On <a href="?scene=piers&amp;attempt=3&amp;panel=p2#inspect">Last ferry</a>, Qwen exchanged both pier codes but placed the gull on the sign, not the clock.</p>
+
+      <h3 class="section-title">Which instructions survived the swap?</h3>
+      <div class="table" tabindex="0" role="region" aria-label="Secondary switches by scene"><table class="num"><thead><tr><th scope="col">Scene</th><th scope="col">FLUX.1 Dev</th><th scope="col">Krea 2 Turbo</th><th scope="col">Qwen-Image</th><th scope="col">Stable Diffusion 3 Medium</th></tr></thead><tbody><tr><th scope="row">Lantern census</th><td data-label="FLUX.1 Dev"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Krea 2 Turbo"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Qwen-Image"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Stable Diffusion 3 Medium"><b>0</b> <span>/ 3 / 0</span></td></tr><tr><th scope="row">Special delivery</th><td data-label="FLUX.1 Dev"><b>3</b> <span>/ 0 / 0</span></td><td data-label="Krea 2 Turbo"><b>3</b> <span>/ 0 / 0</span></td><td data-label="Qwen-Image"><b>3</b> <span>/ 0 / 0</span></td><td data-label="Stable Diffusion 3 Medium"><b>2</b> <span>/ 1 / 0</span></td></tr><tr><th scope="row">Thread the sun</th><td data-label="FLUX.1 Dev"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Krea 2 Turbo"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Qwen-Image"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Stable Diffusion 3 Medium"><b>0</b> <span>/ 3 / 0</span></td></tr><tr><th scope="row">Last ferry</th><td data-label="FLUX.1 Dev"><b>0</b> <span>/ 1 / 0</span></td><td data-label="Krea 2 Turbo"><b>1</b> <span>/ 0 / 0</span></td><td data-label="Qwen-Image"><b>1</b> <span>/ 0 / 0</span></td><td data-label="Stable Diffusion 3 Medium"><b>0</b> <span>/ 1 / 0</span></td></tr><tr><th scope="row">Night shift</th><td data-label="FLUX.1 Dev"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Krea 2 Turbo"><b>0</b> <span>/ 3 / 0</span></td><td data-label="Qwen-Image"><b>3</b> <span>/ 0 / 0</span></td><td data-label="Stable Diffusion 3 Medium"><b>0</b> <span>/ 3 / 0</span></td></tr></tbody></table></div>
+      <p class="note">Switches by scene in the secondary subset. An unresolved fact is not a failure. A missing review removes the shared pair.</p>
+      <p class="intro">The panel credited 11 of 12 scarf swaps, 0 of 12 lantern swaps and 0 of 12 changes to how the arrow weaves through the ring. Look closely before interpreting a zero: the panel can miscount too.</p>
+      <figure class="audit-example">
+        <a href="assets/full/krea.boats.1.b.jpg" target="_blank" rel="noopener"><img src="assets/thumb/krea.boats.1.b.jpg" width="480" height="480" alt="Krea, lantern scene B. Four hanging lanterns appear in the left boat and two in the right."></a>
+        <figcaption>
+          <h3>Can you spot the fourth lantern?</h3>
+          <p>Count the four black caps on the left boat. Krea’s first B image appears to meet the target of four, but the five judges answered <strong>5, 3, 4, 3, 4</strong>. Only two matched the key. The recorded failure stands; this visual audit is not a rescore.</p>
+          <p>In the secondary subset, 29 of 52 model-pairs had a 3–2 split on at least one changed fact. Inspect the <a href="?scene=boats&amp;attempt=1&amp;panel=p2#inspect">lantern votes</a> before treating panel verdicts as ground truth.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="inspect">
+      <p class="kicker">Image explorer</p>
+      <h2>Look at the pair, then the votes</h2>
+      <p class="intro">Choose any of the 15 scene and seed combinations. The prompts highlight only the words that changed. Select an image for the exact judge view. Save an individual pair or all five models together. PNGs label the requested facts, not the judges’ conclusions.</p>
+      <div class="controls">
+        <label>Scene<select id="scene" disabled></select></label>
+        <label>Attempt<select id="attempt" disabled></select></label>
+        <label>Panel<select id="panel" disabled><option value="p1">P1 · Original</option><option value="p2" selected>P2 · Recheck</option></select></label>
+        <button type="button" id="sheet" disabled>Save five-model PNG</button>
+      </div>
+      <p id="task" aria-live="polite"></p>
+      <p class="note" id="membership"></p>
+      <div class="prompts" id="prompts"></div>
+      <div id="examples"><noscript>Enable JavaScript to use the explorer, or download the evidence below.</noscript></div>
+    </section>
+
+    <section id="method">
+      <p class="kicker">Delivery and scoring</p>
+      <h2>What the panel could see</h2>
+      <p class="intro">The five generators received the same square prompts, three seeds and one request per slot through Hugging Face Inference Providers. No edits, prompt expansion or best-of selection. Qwen returned 1328 px images, the others 1024 px. Judges saw metadata-free JPEGs at 1024 px with no crop, shuffled and presented one at a time.</p>
+      <div class="table" tabindex="0" role="region" aria-label="Delivery, panel coverage and list prices"><table class="num"><thead><tr><th scope="col">Generator</th><th scope="col">Delivered</th><th scope="col">P1 scored</th><th scope="col">P2 scored</th><th scope="col">Median</th><th scope="col">List USD</th></tr></thead><tbody><tr><th scope="row">FLUX.1 Dev</th><td data-label="Delivered">30/30</td><td data-label="P1 scored">6</td><td data-label="P2 scored">30</td><td data-label="Median">4.31 s</td><td data-label="List USD">$0.025/image</td></tr><tr><th scope="row">Ideogram 4 FP8</th><td data-label="Delivered">11/30</td><td data-label="P1 scored">1</td><td data-label="P2 scored">10</td><td data-label="Median">8.96 s</td><td data-label="List USD">$0.015/MP</td></tr><tr><th scope="row">Krea 2 Turbo</th><td data-label="Delivered">30/30</td><td data-label="P1 scored">5</td><td data-label="P2 scored">29</td><td data-label="Median">3.89 s</td><td data-label="List USD">$0.008/MP</td></tr><tr><th scope="row">Qwen-Image</th><td data-label="Delivered">30/30</td><td data-label="P1 scored">5</td><td data-label="P2 scored">30</td><td data-label="Median">7.00 s</td><td data-label="List USD">$0.025/image</td></tr><tr><th scope="row">Stable Diffusion 3 Medium</th><td data-label="Delivered">30/30</td><td data-label="P1 scored">2</td><td data-label="P2 scored">29</td><td data-label="Median">6.80 s</td><td data-label="List USD">$0.035/image</td></tr></tbody></table></div>
+      <p class="note">Median request-to-download time on successful calls. Replicate lists a price per image; fal lists a price per megapixel. Tariffs exclude judge costs and are not actual charges.</p>
+      <div class="columns">
+        <div>
+          <h3>Five reviews, three votes</h3>
+          <p>Gemma, Llama, Nemotron, Qwen-VL and Reka answered six questions without the generator, prompt, key or other answers. They transcribed text without seeing choices. Case and punctuation count; repeated whitespace collapses. The data records transcriptions outside the two keys as “other”, not as raw text. This is visual transcription, not OCR.</p>
+          <p>Three passes or three failures decide a check. Otherwise it stays unsure. A switch fails if any of its four changed facts fails. With no failures but at least one unresolved fact, it remains unsure. Fewer than five reviews means no score.</p>
+        </div>
+        <div>
+          <h3>Why we replaced one judge</h3>
+          <p>Reka supplied valid answers for 14 of 26 courier views, 5 of 27 ferry views and none of the other 78. P1 had 540 valid reviews out of 655. We retained all 521 valid observations from the other judges and left their three gaps unfilled. We tested option compliance on three non-study fixtures before P2.</p>
+          <p>The replacement, <span class="model">tencent/Hy4.1-flash</span>, returned 131 valid sets. P2 was unanimous on 497 of 768 check verdicts. Agreement is not proof of accuracy. The judge and generator rosters both include Qwen family models.</p>
+        </div>
+      </div>
+      <p class="intro">P2 supplied 652 of 655 reviews in total. On the 19 views with both panels complete, only two of 114 check verdicts changed. Both concerned the gull’s perch in FLUX images. The main difference was coverage, not a reversal of the original results.</p>
+      <p class="intro">These are five authored scenes, not a representative sample. Neither attempt seeds nor shared model families guarantee independence. Missingness depends on the scene. This pilot measures adherence to specific instructions, not aesthetics or overall model quality. It is separate from the released GMI Cloud benchmark.</p>
+    </section>
+
+    <section id="data">
+      <p class="kicker">Reproduce the analysis</p>
+      <h2>Evidence and settings</h2>
+      <p class="intro">The second panel is an overlay, not a rewrite. P1 contains the original slot records, image hashes and allowed answers. P2 contains only the new judge’s observations, including any gaps. Neither file contains free-form provider logs.</p>
+      <div class="files">
+        <a href="data/v2.json">Locked prompts and keys</a>
+        <a href="data/v2-hf.json">P1 routes</a>
+        <a href="data/p1/evidence.json">P1 observations</a>
+        <a href="data/p1/coverage.json">P1 coverage</a>
+        <a href="data/p1/summary.json">P1 results</a>
+        <a href="data/v2-hf-p2.json">P2 plan</a>
+        <a href="data/p2/supplement.json">P2 observations</a>
+        <a href="data/p2/summary.json">P2 results</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>Image Benchmark v2.0 pilot by Aditya Kumar Puri</span>
+    <a href="https://github.com/puri-adityakumar/image-benchmark" target="_blank" rel="noopener">Source repository</a>
+  </footer>
+</body>
+</html>

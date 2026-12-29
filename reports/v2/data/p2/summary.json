@@ -1,0 +1,1693 @@
+{
+  "all_routes": {
+    "matched_blocks": [
+      "couriers.2",
+      "tower.2",
+      "tower.3"
+    ],
+    "models": {
+      "flux": {
+        "checks": {
+          "fail": 6,
+          "pass": 30,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 2,
+          "pass": 22,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        }
+      },
+      "ideogram": {
+        "checks": {
+          "fail": 5,
+          "pass": 31,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 4,
+          "pass": 20,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 1,
+          "pass": 2,
+          "unsure": 0
+        }
+      },
+      "krea": {
+        "checks": {
+          "fail": 2,
+          "pass": 34,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 0,
+          "pass": 24,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        }
+      },
+      "qwen": {
+        "checks": {
+          "fail": 0,
+          "pass": 36,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 0,
+          "pass": 24,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 0,
+          "pass": 3,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 0,
+          "pass": 3,
+          "unsure": 0
+        }
+      },
+      "sd3": {
+        "checks": {
+          "fail": 7,
+          "pass": 29,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 3,
+          "pass": 21,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 2,
+          "pass": 1,
+          "unsure": 0
+        }
+      }
+    }
+  },
+  "complete_delivery": {
+    "matched_blocks": [
+      "boats.1",
+      "couriers.1",
+      "hoop.1",
+      "tower.1",
+      "boats.2",
+      "couriers.2",
+      "hoop.2",
+      "tower.2",
+      "boats.3",
+      "couriers.3",
+      "hoop.3",
+      "piers.3",
+      "tower.3"
+    ],
+    "models": {
+      "flux": {
+        "checks": {
+          "fail": 37,
+          "pass": 119,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 11,
+          "pass": 93,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 10,
+          "pass": 3,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 10,
+          "pass": 3,
+          "unsure": 0
+        }
+      },
+      "krea": {
+        "checks": {
+          "fail": 19,
+          "pass": 137,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 2,
+          "pass": 102,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 9,
+          "pass": 4,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 9,
+          "pass": 4,
+          "unsure": 0
+        }
+      },
+      "qwen": {
+        "checks": {
+          "fail": 19,
+          "pass": 137,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 8,
+          "pass": 96,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 7,
+          "pass": 6,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 6,
+          "pass": 7,
+          "unsure": 0
+        }
+      },
+      "sd3": {
+        "checks": {
+          "fail": 62,
+          "pass": 94,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 34,
+          "pass": 70,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 11,
+          "pass": 2,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 11,
+          "pass": 2,
+          "unsure": 0
+        }
+      }
+    }
+  },
+  "coverage": {
+    "flux": {
+      "complete_pairs": 15,
+      "distinct_views": 30,
+      "median_success_ms": 4306.0,
+      "reviews": 150,
+      "scored_images": 30,
+      "statuses": {
+        "ok": 30
+      }
+    },
+    "ideogram": {
+      "complete_pairs": 4,
+      "distinct_views": 11,
+      "median_success_ms": 8959,
+      "reviews": 54,
+      "scored_images": 10,
+      "statuses": {
+        "ok": 11,
+        "refused": 19
+      }
+    },
+    "krea": {
+      "complete_pairs": 14,
+      "distinct_views": 30,
+      "median_success_ms": 3891.5,
+      "reviews": 149,
+      "scored_images": 29,
+      "statuses": {
+        "ok": 30
+      }
+    },
+    "qwen": {
+      "complete_pairs": 15,
+      "distinct_views": 30,
+      "median_success_ms": 6998.5,
+      "reviews": 150,
+      "scored_images": 30,
+      "statuses": {
+        "ok": 30
+      }
+    },
+    "sd3": {
+      "complete_pairs": 14,
+      "distinct_views": 30,
+      "median_success_ms": 6802.0,
+      "reviews": 149,
+      "scored_images": 29,
+      "statuses": {
+        "ok": 30
+      }
+    }
+  },
+  "images": {
+    "flux.boats.1.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "flux.boats.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.boats.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "flux.boats.2.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "flux.boats.3.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.boats.3.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "flux.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "flux.couriers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "flux.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.couriers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "flux.couriers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "flux.hoop.1.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "flux.hoop.1.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "flux.hoop.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "flux.hoop.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "flux.hoop.3.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.hoop.3.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "flux.piers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 5
+    },
+    "flux.piers.1.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.piers.2.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.piers.2.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "flux.piers.3.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "flux.piers.3.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "flux.tower.1.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.tower.1.b": {
+      "checks": [
+        "fail",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.tower.2.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "flux.tower.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "flux.tower.3.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "flux.tower.3.b": {
+      "checks": [
+        "fail",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "ideogram.couriers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "ideogram.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "ideogram.piers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "ideogram.piers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "ideogram.piers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "ideogram.tower.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "ideogram.tower.2.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "ideogram.tower.2.b": {
+      "checks": [
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "ideogram.tower.3.a": {
+      "checks": [
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "ideogram.tower.3.b": {
+      "checks": [
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.boats.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "krea.boats.1.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "krea.boats.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.boats.2.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "krea.boats.3.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "krea.boats.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.couriers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "krea.couriers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.couriers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.hoop.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.hoop.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.hoop.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.hoop.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.hoop.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.hoop.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "krea.piers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.piers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "krea.piers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.piers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "krea.piers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "krea.tower.1.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "krea.tower.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "krea.tower.2.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "krea.tower.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "krea.tower.3.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "krea.tower.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "qwen.boats.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.boats.1.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "qwen.boats.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.boats.2.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.boats.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "qwen.boats.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "qwen.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "qwen.couriers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "qwen.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "qwen.couriers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "qwen.couriers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "qwen.hoop.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "qwen.hoop.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.hoop.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.hoop.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.hoop.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.hoop.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.piers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 5
+    },
+    "qwen.piers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 6
+    },
+    "qwen.piers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "qwen.piers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "qwen.piers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 6
+    },
+    "qwen.piers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 6
+    },
+    "qwen.tower.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.tower.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.tower.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.tower.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "qwen.tower.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.tower.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "sd3.boats.1.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "sd3.boats.1.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "sd3.boats.2.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "sd3.boats.2.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "sd3.boats.3.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "unanimous": 3
+    },
+    "sd3.boats.3.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "sd3.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "sd3.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "sd3.couriers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "sd3.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 6
+    },
+    "sd3.couriers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "sd3.couriers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "sd3.hoop.1.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "sd3.hoop.1.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "sd3.hoop.2.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "sd3.hoop.2.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "sd3.hoop.3.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "sd3.hoop.3.b": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "fail",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "sd3.piers.1.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 3
+    },
+    "sd3.piers.1.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "unanimous": 4
+    },
+    "sd3.piers.2.b": {
+      "checks": [
+        "fail",
+        "pass",
+        "fail",
+        "fail",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 4
+    },
+    "sd3.piers.3.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "sd3.piers.3.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "sd3.tower.1.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 5
+    },
+    "sd3.tower.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "sd3.tower.2.a": {
+      "checks": [
+        "pass",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "sd3.tower.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "sd3.tower.3.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 4
+    },
+    "sd3.tower.3.b": {
+      "checks": [
+        "fail",
+        "pass",
+        "pass",
+        "fail",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 3
+    }
+  },
+  "panel": "v2.0-hf-p2",
+  "protocol": "6f5947ea888172efaceef2996c8b7502d4b231f9142193f2a1cc0838d17fa1f8"
+}
