@@ -1,0 +1,50 @@
+{
+  "protocol": "6c3591415e8ae3b86ab4b48a23a1bb1a1579036bd1cd45d403c9d927bc154664",
+  "judges": {
+    "gemma": {
+      "transport": "schema",
+      "probes": 1,
+      "initial": 131,
+      "retries": 0,
+      "valid": 131,
+      "missing": 0
+    },
+    "llama": {
+      "transport": "schema",
+      "probes": 1,
+      "initial": 131,
+      "retries": 5,
+      "valid": 129,
+      "missing": 2
+    },
+    "nemotron": {
+      "transport": "schema",
+      "probes": 1,
+      "initial": 131,
+      "retries": 0,
+      "valid": 131,
+      "missing": 0
+    },
+    "qwen-vl": {
+      "transport": "schema",
+      "probes": 1,
+      "initial": 131,
+      "retries": 1,
+      "valid": 130,
+      "missing": 1
+    },
+    "reka": {
+      "transport": "schema",
+      "probes": 1,
+      "initial": 131,
+      "retries": 5,
+      "valid": 19,
+      "missing": 112
+    }
+  },
+  "planned_slots": 150,
+  "delivered_views": 131,
+  "scored_images": 19,
+  "unanimous_verdicts": 34,
+  "checks": 114
+}

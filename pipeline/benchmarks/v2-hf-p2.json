@@ -1,0 +1,68 @@
+{
+  "id": "v2.0-hf-p2",
+  "parent": "v2.0-hf-p1",
+  "parent_commit": "e4711e6424781865455ff3c7791f9fde5a38f567",
+  "parent_protocol": "6c3591415e8ae3b86ab4b48a23a1bb1a1579036bd1cd45d403c9d927bc154664",
+  "parent_evidence_sha256": "8229135d37735850e8e01f1523e51950e0385ca3c03a58927e0ca34146ff999b",
+  "replace": "reka",
+  "order_seed": 38117,
+  "parameters": {"temperature": 0, "max_tokens": 512, "reasoning_effort": "none", "seed": 38117},
+  "response_format": "inherit",
+  "initial_views": 131,
+  "retry_limit": 5,
+  "candidates": [
+    {
+      "id": "hy",
+      "model": "tencent/Hy4.1-flash",
+      "provider": "featherless-ai",
+      "context": 262144,
+      "usd_per_million_input": "0.055",
+      "usd_per_million_output": "0.165",
+      "bound_usd": "0.015"
+    },
+    {
+      "id": "deepseek",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "provider": "ornn",
+      "context": 1048576,
+      "usd_per_million_input": "0.02",
+      "usd_per_million_output": "0.22",
+      "bound_usd": "0.022"
+    }
+  ],
+  "probes": [
+    {
+      "id": "dots",
+      "items": [
+        ["How many red dots are there?", ["0","1","2","3","4","5+"]],
+        ["How many blue dots are there?", ["0","1","2","3","4","5+"]],
+        ["Which half contains the blue dots?", ["left","right"]],
+        ["Which half contains the red dots?", ["left","right"]],
+        ["What color is the divider?", ["white","black","yellow"]],
+        ["How is the divider oriented?", ["horizontal","vertical"]]
+      ]
+    },
+    {
+      "id": "strips",
+      "items": [
+        ["Which strip appears on top at the left crossing?", ["purple","orange"]],
+        ["Which strip appears on top at the right crossing?", ["purple","orange"]],
+        ["Which way does the purple strip run?", ["across","up and down"]],
+        ["How many vertical strips are there?", ["0","1","2","3+"]],
+        ["Where is the green star relative to the purple strip?", ["above","below"]],
+        ["What color is the background?", ["black","white","gold"]]
+      ]
+    },
+    {
+      "id": "badges",
+      "items": [
+        ["Transcribe the upper badge exactly.", []],
+        ["Transcribe the lower badge exactly.", []],
+        ["Which badge has the larger number?", ["upper","lower"]],
+        ["What shape is the upper badge?", ["circle","rectangle","triangle"]],
+        ["What color is the lower badge?", ["red","green","navy"]],
+        ["How many badges are visible?", ["0","1","2","3+"]]
+      ]
+    }
+  ]
+}
