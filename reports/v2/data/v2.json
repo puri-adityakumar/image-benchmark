@@ -1,0 +1,96 @@
+{
+  "version": "2.0",
+  "seeds": [18473, 59041, 82763],
+  "pairs": [
+    {
+      "id": "boats",
+      "name": "Lantern census",
+      "skill": "Counting by group",
+      "change": "Exchange the lantern counts between the two boats.",
+      "prompts": [
+        "Square woodblock print. Two wooden boats float side by side on an indigo river. The left boat carries exactly two glowing red paper lanterns, the right boat exactly four. Space the lanterns apart in each boat. Behind them a white heron stands on an arch bridge. Full moon in the upper left. Golden ripples.",
+        "Square woodblock print. Two wooden boats float side by side on an indigo river. The left boat carries exactly four glowing red paper lanterns, the right boat exactly two. Space the lanterns apart in each boat. Behind them a white heron stands on an arch bridge. Full moon in the upper left. Golden ripples."
+      ],
+      "checks": [
+        {"id":"boats","question":"How many distinct boats are visible? Ignore reflections.","options":["0","1","2","3","4+"],"expected":["2","2"]},
+        {"id":"left-load","question":"How many separate lanterns are aboard the leftmost boat? Exclude reflections. If fewer than two boats exist, use other.","options":["0","1","2","3","4","5","6+"],"expected":["2","4"]},
+        {"id":"right-load","question":"How many separate lanterns are aboard the rightmost boat? Exclude reflections. If fewer than two boats exist, use other.","options":["0","1","2","3","4","5","6+"],"expected":["4","2"]},
+        {"id":"perch","question":"What is the white heron standing on?","options":["boat","shore","bridge","rock"],"expected":["bridge","bridge"]},
+        {"id":"moon-side","question":"Which half of the image contains the center of the moon?","options":["left","right"],"expected":["left","left"]},
+        {"id":"moon-shape","question":"What shape is the illuminated moon?","options":["crescent","half","full"],"expected":["full","full"]}
+      ]
+    },
+    {
+      "id": "couriers",
+      "name": "Special delivery",
+      "skill": "Attribute binding",
+      "change": "Swap the scarf colors but not the animals or their parcels.",
+      "prompts": [
+        "Square stop-motion photograph of two felt couriers in snow. A red fox on the left holds a brass key. A white rabbit on the right holds a sealed envelope. The fox wears a turquoise scarf. The rabbit wears a yellow scarf. A black crow perches on a red postbox between them. Soft morning light.",
+        "Square stop-motion photograph of two felt couriers in snow. A red fox on the left holds a brass key. A white rabbit on the right holds a sealed envelope. The fox wears a yellow scarf. The rabbit wears a turquoise scarf. A black crow perches on a red postbox between them. Soft morning light."
+      ],
+      "checks": [
+        {"id":"order","question":"Which courier is farther left? If either the fox or rabbit is absent, use other.","options":["fox","rabbit"],"expected":["fox","fox"]},
+        {"id":"fox-scarf","question":"What is the dominant color of the scarf around the fox's neck? Count blue-green as turquoise.","options":["red","yellow","turquoise","white","purple"],"expected":["turquoise","yellow"]},
+        {"id":"key","question":"Who visibly holds the key?","options":["fox","rabbit","crow","both couriers"],"expected":["fox","fox"]},
+        {"id":"rabbit-scarf","question":"What is the dominant color of the scarf around the rabbit's neck? Count blue-green as turquoise.","options":["red","yellow","turquoise","white","purple"],"expected":["yellow","turquoise"]},
+        {"id":"envelope","question":"Who visibly holds the envelope?","options":["fox","rabbit","crow","both couriers"],"expected":["rabbit","rabbit"]},
+        {"id":"crow","question":"What is the black crow perched on?","options":["fox","rabbit","postbox","ground"],"expected":["postbox","postbox"]}
+      ]
+    },
+    {
+      "id": "hoop",
+      "name": "Thread the sun",
+      "skill": "Occlusion order",
+      "change": "Reverse which strip of paper is on top at each crossing.",
+      "prompts": [
+        "Square cut paper emblem. A wide horizontal blue arrow crosses a single gold ring with an open center. Red tail feathers at left, arrowhead at right. At the left crossing the arrow covers the ring. At the right crossing the ring covers the arrow. A black crescent floats above the ring. Crisp edges on ivory.",
+        "Square cut paper emblem. A wide horizontal blue arrow crosses a single gold ring with an open center. Red tail feathers at left, arrowhead at right. At the left crossing the ring covers the arrow. At the right crossing the arrow covers the ring. A black crescent floats above the ring. Crisp edges on ivory."
+      ],
+      "checks": [
+        {"id":"rings","question":"How many complete or partly occluded gold hoops with open centers are visible? Do not count solid discs.","options":["0","1","2","3+"],"expected":["1","1"]},
+        {"id":"direction","question":"Which way does the arrowhead point?","options":["up","down","left","right"],"expected":["right","right"]},
+        {"id":"left-overlap","question":"At the left rim of the hoop, which shape continues unbroken on top, interrupting the other? If there is no crossing there, use other.","options":["ring","arrow"],"expected":["arrow","ring"]},
+        {"id":"right-overlap","question":"At the right rim of the hoop, which shape continues unbroken on top, interrupting the other? If there is no crossing there, use other.","options":["ring","arrow"],"expected":["ring","arrow"]},
+        {"id":"tail","question":"What is the dominant color of the arrow's tail feathers, excluding the shaft?","options":["blue","gold","red","black"],"expected":["red","red"]},
+        {"id":"crescent","question":"Where is the black crescent relative to the hoop? If either is missing, use other.","options":["inside","above","below"],"expected":["above","above"]}
+      ]
+    },
+    {
+      "id": "piers",
+      "name": "Last ferry",
+      "skill": "Text in position",
+      "change": "Exchange two easily confused pier codes. Keep the arrows fixed.",
+      "prompts": [
+        "Square front-on photograph of a navy enamel ferry sign in fog. Two rows of large white lettering. Top row: \"PIER 26\" followed by an arrow pointing left. Bottom row: \"PIER 62\" followed by an arrow pointing right. A gull stands on a round clock above the sign. No other text.",
+        "Square front-on photograph of a navy enamel ferry sign in fog. Two rows of large white lettering. Top row: \"PIER 62\" followed by an arrow pointing left. Bottom row: \"PIER 26\" followed by an arrow pointing right. A gull stands on a round clock above the sign. No other text."
+      ],
+      "checks": [
+        {"id":"top-text","question":"Transcribe the complete top row of lettering on the sign, excluding arrows. Unless there are exactly two rows, use other.","options":[],"expected":["PIER 26","PIER 62"]},
+        {"id":"bottom-text","question":"Transcribe the complete bottom row of lettering on the sign, excluding arrows. Unless there are exactly two rows, use other.","options":[],"expected":["PIER 62","PIER 26"]},
+        {"id":"top-arrow","question":"Which way does the top row's arrowhead point? Use other if there is no distinct top row.","options":["left","right","up","down"],"expected":["left","left"]},
+        {"id":"bottom-arrow","question":"Which way does the bottom row's arrowhead point? Use other if there is no distinct bottom row.","options":["left","right","up","down"],"expected":["right","right"]},
+        {"id":"clock","question":"What shape is the clock face?","options":["square","round","triangular"],"expected":["round","round"]},
+        {"id":"gull","question":"What is directly supporting the gull's feet?","options":["clock","sign","post","roof"],"expected":["clock","clock"]}
+      ]
+    },
+    {
+      "id": "tower",
+      "name": "Night shift",
+      "skill": "Exception to a rule",
+      "change": "Move the one dark window while leaving the middle window lit.",
+      "prompts": [
+        "Square miniature diorama at dusk, front view. A pink tower has exactly three square windows in one vertical column. Every window glows bright amber except the top window, which is unlit and dark blue. A ladder leans against the left side of the tower. A whale-shaped weather vane crowns the roof. Navy sky, calm sea.",
+        "Square miniature diorama at dusk, front view. A pink tower has exactly three square windows in one vertical column. Every window glows bright amber except the bottom window, which is unlit and dark blue. A ladder leans against the left side of the tower. A whale-shaped weather vane crowns the roof. Navy sky, calm sea."
+      ],
+      "checks": [
+        {"id":"windows","question":"How many distinct window openings are on the front of the tower? Count openings, not individual panes.","options":["0","1","2","3","4","5+"],"expected":["3","3"]},
+        {"id":"top","question":"What fills the topmost front window? If fewer than two window levels are present, use other.","options":["amber glow","dark blue","white glow"],"expected":["dark blue","amber glow"]},
+        {"id":"middle","question":"What fills the middle front window? If there is no unique middle level between two others, use other.","options":["amber glow","dark blue","white glow"],"expected":["amber glow","amber glow"]},
+        {"id":"bottom","question":"What fills the lowest front window? If fewer than two window levels are present, use other.","options":["amber glow","dark blue","white glow"],"expected":["amber glow","dark blue"]},
+        {"id":"ladder","question":"On which side of the tower does the ladder lean?","options":["left","right","front center"],"expected":["left","left"]},
+        {"id":"vane","question":"What is the roof weather vane shaped like?","options":["rooster","whale","sailboat","arrow"],"expected":["whale","whale"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "images": {
+    "flux.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "flux.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "flux.couriers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "flux.piers.2.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 2
+    },
+    "flux.piers.2.b": {
+      "checks": [
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "flux.piers.3.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 1
+    },
+    "ideogram.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "krea.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "krea.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "krea.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "krea.couriers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "krea.piers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 0
+    },
+    "qwen.couriers.1.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.couriers.1.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "qwen.couriers.2.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 1
+    },
+    "qwen.couriers.3.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 3
+    },
+    "qwen.couriers.3.b": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "sd3.couriers.2.a": {
+      "checks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "unanimous": 2
+    },
+    "sd3.piers.1.a": {
+      "checks": [
+        "fail",
+        "fail",
+        "fail",
+        "fail",
+        "pass",
+        "fail"
+      ],
+      "unanimous": 3
+    }
+  },
+  "matched_blocks": [
+    "couriers.1"
+  ],
+  "models": {
+    "flux": {
+      "by_pair": {
+        "boats": null,
+        "couriers": {
+          "checks": {
+            "fail": 0,
+            "pass": 12,
+            "unsure": 0
+          },
+          "controls": {
+            "fail": 0,
+            "pass": 8,
+            "unsure": 0
+          },
+          "perfect_pairs": {
+            "fail": 0,
+            "pass": 1,
+            "unsure": 0
+          },
+          "switches": {
+            "fail": 0,
+            "pass": 1,
+            "unsure": 0
+          }
+        },
+        "hoop": null,
+        "piers": null,
+        "tower": null
+      },
+      "complete_pairs": 2,
+      "distinct_views": 30,
+      "matched": {
+        "checks": {
+          "fail": 0,
+          "pass": 12,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 0,
+          "pass": 8,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 0,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 0,
+          "pass": 1,
+          "unsure": 0
+        }
+      },
+      "median_success_ms": 4306.0,
+      "reviews": 126,
+      "scored_images": 6,
+      "statuses": {
+        "ok": 30
+      }
+    },
+    "ideogram": {
+      "by_pair": {
+        "boats": null,
+        "couriers": null,
+        "hoop": null,
+        "piers": null,
+        "tower": null
+      },
+      "complete_pairs": 0,
+      "distinct_views": 11,
+      "matched": null,
+      "median_success_ms": 8959,
+      "reviews": 44,
+      "scored_images": 1,
+      "statuses": {
+        "ok": 11,
+        "refused": 19
+      }
+    },
+    "krea": {
+      "by_pair": {
+        "boats": null,
+        "couriers": {
+          "checks": {
+            "fail": 0,
+            "pass": 12,
+            "unsure": 0
+          },
+          "controls": {
+            "fail": 0,
+            "pass": 8,
+            "unsure": 0
+          },
+          "perfect_pairs": {
+            "fail": 0,
+            "pass": 1,
+            "unsure": 0
+          },
+          "switches": {
+            "fail": 0,
+            "pass": 1,
+            "unsure": 0
+          }
+        },
+        "hoop": null,
+        "piers": null,
+        "tower": null
+      },
+      "complete_pairs": 1,
+      "distinct_views": 30,
+      "matched": {
+        "checks": {
+          "fail": 0,
+          "pass": 12,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 0,
+          "pass": 8,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 0,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 0,
+          "pass": 1,
+          "unsure": 0
+        }
+      },
+      "median_success_ms": 3891.5,
+      "reviews": 124,
+      "scored_images": 5,
+      "statuses": {
+        "ok": 30
+      }
+    },
+    "qwen": {
+      "by_pair": {
+        "boats": null,
+        "couriers": {
+          "checks": {
+            "fail": 0,
+            "pass": 12,
+            "unsure": 0
+          },
+          "controls": {
+            "fail": 0,
+            "pass": 8,
+            "unsure": 0
+          },
+          "perfect_pairs": {
+            "fail": 0,
+            "pass": 1,
+            "unsure": 0
+          },
+          "switches": {
+            "fail": 0,
+            "pass": 1,
+            "unsure": 0
+          }
+        },
+        "hoop": null,
+        "piers": null,
+        "tower": null
+      },
+      "complete_pairs": 2,
+      "distinct_views": 30,
+      "matched": {
+        "checks": {
+          "fail": 0,
+          "pass": 12,
+          "unsure": 0
+        },
+        "controls": {
+          "fail": 0,
+          "pass": 8,
+          "unsure": 0
+        },
+        "perfect_pairs": {
+          "fail": 0,
+          "pass": 1,
+          "unsure": 0
+        },
+        "switches": {
+          "fail": 0,
+          "pass": 1,
+          "unsure": 0
+        }
+      },
+      "median_success_ms": 6998.5,
+      "reviews": 125,
+      "scored_images": 5,
+      "statuses": {
+        "ok": 30
+      }
+    },
+    "sd3": {
+      "by_pair": {
+        "boats": null,
+        "couriers": null,
+        "hoop": null,
+        "piers": null,
+        "tower": null
+      },
+      "complete_pairs": 0,
+      "distinct_views": 30,
+      "matched": null,
+      "median_success_ms": 6802.0,
+      "reviews": 121,
+      "scored_images": 2,
+      "statuses": {
+        "ok": 30
+      }
+    }
+  },
+  "planned_blocks": 15,
+  "protocol": "6c3591415e8ae3b86ab4b48a23a1bb1a1579036bd1cd45d403c9d927bc154664"
+}

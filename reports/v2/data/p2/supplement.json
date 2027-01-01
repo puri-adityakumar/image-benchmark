@@ -1,0 +1,1056 @@
+{
+  "spec": "b9220a45fa4234f9e30d1ad4680b677e36fcd50a361fb24f6a2270c38e50abe6",
+  "selection": [
+    "qualified"
+  ],
+  "reviews": {
+    "krea.piers.2.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "krea.tower.3.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "sd3.boats.2.a": [
+      "1",
+      "other",
+      "other",
+      "boat",
+      "right",
+      "full"
+    ],
+    "krea.piers.1.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "krea.boats.2.b": [
+      "2",
+      "3",
+      "2",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "sd3.boats.2.b": [
+      "1",
+      "other",
+      "other",
+      "boat",
+      "right",
+      "full"
+    ],
+    "flux.couriers.1.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.boats.2.b": [
+      "2",
+      "3",
+      "3",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "sd3.hoop.2.a": [
+      "2",
+      "down",
+      "arrow",
+      "arrow",
+      "blue",
+      "above"
+    ],
+    "krea.couriers.2.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.tower.2.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "qwen.boats.1.a": [
+      "2",
+      "2",
+      "3",
+      "boat",
+      "left",
+      "full"
+    ],
+    "ideogram.piers.2.b": [
+      "PIER 62",
+      "PIER 26",
+      "other",
+      "other",
+      "round",
+      "clock"
+    ],
+    "sd3.hoop.2.b": [
+      "2",
+      "down",
+      "arrow",
+      "arrow",
+      "blue",
+      "above"
+    ],
+    "qwen.tower.1.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "krea.boats.3.a": [
+      "2",
+      "2",
+      "3",
+      "boat",
+      "left",
+      "full"
+    ],
+    "flux.boats.1.a": [
+      "2",
+      "1",
+      "1",
+      "boat",
+      "left",
+      "full"
+    ],
+    "krea.hoop.2.a": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "krea.hoop.3.b": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "sd3.couriers.3.a": [
+      "fox",
+      "turquoise",
+      "other",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.hoop.1.a": [
+      "1",
+      "other",
+      "ring",
+      "ring",
+      "red",
+      "above"
+    ],
+    "flux.piers.1.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "sign"
+    ],
+    "flux.piers.3.a": [
+      "PIER 26",
+      "PIER 62",
+      "right",
+      "right",
+      "round",
+      "clock"
+    ],
+    "sd3.hoop.1.a": [
+      "1",
+      "other",
+      "ring",
+      "ring",
+      "red",
+      "above"
+    ],
+    "ideogram.tower.3.a": [
+      "4",
+      "dark blue",
+      "other",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "qwen.hoop.2.b": [
+      "1",
+      "right",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "qwen.piers.1.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "sign"
+    ],
+    "qwen.tower.2.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "sd3.couriers.1.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "krea.boats.3.b": [
+      "2",
+      "4",
+      "2",
+      "boat",
+      "left",
+      "full"
+    ],
+    "qwen.piers.3.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "sign"
+    ],
+    "ideogram.piers.1.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "qwen.hoop.3.a": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "krea.piers.3.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "krea.piers.2.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "flux.tower.2.a": [
+      "5+",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "krea.boats.1.a": [
+      "2",
+      "2",
+      "4",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "ideogram.couriers.2.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "krea.couriers.3.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.hoop.3.b": [
+      "1",
+      "left",
+      "ring",
+      "arrow",
+      "blue",
+      "above"
+    ],
+    "qwen.tower.3.a": [
+      "3",
+      "dark blue",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "ideogram.tower.2.a": [
+      "5+",
+      "amber glow",
+      "other",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "sd3.hoop.3.a": [
+      "1",
+      "left",
+      "arrow",
+      "arrow",
+      "blue",
+      "above"
+    ],
+    "qwen.tower.3.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "sd3.boats.3.b": [
+      "4+",
+      "3",
+      "0",
+      "boat",
+      "right",
+      "full"
+    ],
+    "flux.boats.3.a": [
+      "2",
+      "3",
+      "3",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "sd3.piers.2.b": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "sign"
+    ],
+    "krea.hoop.1.b": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "krea.tower.2.a": [
+      "3",
+      "dark blue",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "ideogram.tower.3.b": [
+      "4",
+      "amber glow",
+      "other",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "krea.piers.1.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "qwen.hoop.1.b": [
+      "1",
+      "right",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "flux.piers.3.b": [
+      "other",
+      "other",
+      "left",
+      "left",
+      "round",
+      "clock"
+    ],
+    "qwen.hoop.3.b": [
+      "1",
+      "right",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "flux.tower.3.b": [
+      "2",
+      "amber glow",
+      "other",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "flux.piers.2.b": [
+      "other",
+      "other",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "qwen.hoop.2.a": [
+      "1",
+      "right",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "flux.couriers.1.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "qwen.boats.2.b": [
+      "2",
+      "3",
+      "2",
+      "boat",
+      "left",
+      "full"
+    ],
+    "flux.tower.3.a": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "flux.couriers.3.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "ideogram.piers.2.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "qwen.couriers.3.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.piers.3.b": [
+      "other",
+      "other",
+      "other",
+      "right",
+      "round",
+      "clock"
+    ],
+    "flux.boats.2.a": [
+      "2",
+      "2",
+      "2",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "sd3.couriers.2.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.hoop.1.b": [
+      "1",
+      "other",
+      "ring",
+      "ring",
+      "red",
+      "above"
+    ],
+    "sd3.boats.1.a": [
+      "2",
+      "3",
+      "3",
+      "bridge",
+      "right",
+      "full"
+    ],
+    "qwen.piers.1.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "sign"
+    ],
+    "qwen.couriers.3.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.piers.2.a": [
+      "other",
+      "other",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "flux.hoop.1.b": [
+      "1",
+      "other",
+      "ring",
+      "ring",
+      "red",
+      "above"
+    ],
+    "sd3.couriers.3.b": [
+      "fox",
+      "yellow",
+      "other",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "qwen.boats.3.a": [
+      "2",
+      "2",
+      "3",
+      "boat",
+      "left",
+      "full"
+    ],
+    "sd3.tower.1.b": [
+      "5+",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "ideogram.tower.1.a": [
+      "4",
+      "dark blue",
+      "other",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "ideogram.tower.1.b": [
+      "4",
+      "white glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "sd3.tower.3.b": [
+      "4",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "rooster"
+    ],
+    "flux.hoop.3.a": [
+      "1",
+      "up",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "sd3.couriers.2.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "qwen.tower.2.a": [
+      "3",
+      "dark blue",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "krea.couriers.1.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "krea.couriers.2.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "krea.tower.1.a": [
+      "3",
+      "dark blue",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "qwen.boats.2.a": [
+      "2",
+      "2",
+      "3",
+      "boat",
+      "left",
+      "full"
+    ],
+    "krea.tower.1.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "qwen.couriers.1.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.tower.1.a": [
+      "5+",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "krea.hoop.1.a": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "sd3.tower.2.a": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "sd3.piers.2.a": [
+      "other",
+      "other",
+      "left",
+      "other",
+      "round",
+      "clock"
+    ],
+    "sd3.piers.1.a": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "sign"
+    ],
+    "qwen.hoop.1.a": [
+      "1",
+      "right",
+      "ring",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "flux.couriers.2.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.tower.3.a": [
+      "4",
+      "amber glow",
+      "other",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "krea.boats.1.b": [
+      "2",
+      "4",
+      "2",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "flux.couriers.3.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.piers.1.b": [
+      "PIER 62",
+      "other",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "qwen.couriers.1.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "krea.hoop.3.a": [
+      "1",
+      "right",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "qwen.boats.1.b": [
+      "2",
+      "3",
+      "2",
+      "boat",
+      "left",
+      "full"
+    ],
+    "flux.boats.1.b": [
+      "2",
+      "4",
+      "3",
+      "boat",
+      "left",
+      "full"
+    ],
+    "sd3.tower.2.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "flux.tower.1.b": [
+      "4",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "krea.boats.2.a": [
+      "2",
+      "2",
+      "4",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "sd3.boats.3.a": [
+      "4+",
+      "2",
+      "0",
+      "boat",
+      "right",
+      "crescent"
+    ],
+    "flux.hoop.3.b": [
+      "1",
+      "down",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "krea.couriers.3.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.piers.3.a": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "round",
+      "clock"
+    ],
+    "flux.hoop.2.a": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "sd3.boats.1.b": [
+      "2",
+      "4",
+      "4",
+      "bridge",
+      "right",
+      "full"
+    ],
+    "flux.couriers.2.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.hoop.2.b": [
+      "1",
+      "right",
+      "arrow",
+      "arrow",
+      "red",
+      "above"
+    ],
+    "sd3.piers.1.b": [
+      "other",
+      "other",
+      "other",
+      "other",
+      "other",
+      "sign"
+    ],
+    "qwen.tower.1.a": [
+      "3",
+      "dark blue",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "krea.hoop.2.b": [
+      "1",
+      "right",
+      "arrow",
+      "ring",
+      "red",
+      "above"
+    ],
+    "qwen.couriers.2.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.couriers.1.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "rabbit"
+    ],
+    "qwen.piers.2.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "qwen.couriers.2.a": [
+      "fox",
+      "turquoise",
+      "fox",
+      "yellow",
+      "rabbit",
+      "postbox"
+    ],
+    "sd3.tower.1.a": [
+      "5+",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ],
+    "ideogram.tower.2.b": [
+      "5+",
+      "dark blue",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "krea.tower.2.b": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "dark blue",
+      "left",
+      "whale"
+    ],
+    "ideogram.couriers.2.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "flux.boats.3.b": [
+      "2",
+      "3",
+      "3",
+      "bridge",
+      "left",
+      "full"
+    ],
+    "qwen.piers.3.b": [
+      "PIER 62",
+      "PIER 26",
+      "left",
+      "right",
+      "round",
+      "sign"
+    ],
+    "qwen.boats.3.b": [
+      "2",
+      "4",
+      "2",
+      "boat",
+      "left",
+      "full"
+    ],
+    "krea.couriers.1.b": [
+      "fox",
+      "yellow",
+      "fox",
+      "turquoise",
+      "rabbit",
+      "postbox"
+    ],
+    "qwen.piers.2.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "krea.piers.3.a": [
+      "PIER 26",
+      "PIER 62",
+      "left",
+      "right",
+      "round",
+      "clock"
+    ],
+    "krea.tower.3.a": [
+      "3",
+      "amber glow",
+      "amber glow",
+      "amber glow",
+      "left",
+      "whale"
+    ]
+  }
+}

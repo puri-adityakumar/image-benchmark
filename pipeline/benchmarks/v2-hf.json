@@ -1,0 +1,142 @@
+{
+  "mode": "pilot",
+  "gateway": "Hugging Face Inference Providers",
+  "task": "text-to-image",
+  "suite_sha256": "af2999648537d7ae86d049d586d7c7d8e86f3936be4092286dcebfea11bb2318",
+  "models": [
+    {
+      "id": "flux",
+      "name": "FLUX.1 Dev",
+      "model": "black-forest-labs/FLUX.1-dev",
+      "provider": "replicate",
+      "endpoint": "black-forest-labs/flux-dev",
+      "seeded": true,
+      "parameters": {
+        "aspect_ratio": "1:1",
+        "megapixels": "1",
+        "num_outputs": 1,
+        "num_inference_steps": 28,
+        "guidance": 3.5,
+        "go_fast": false,
+        "output_format": "png"
+      },
+      "price": {"unit": "image", "usd": "0.025", "max_units": 1}
+    },
+    {
+      "id": "ideogram",
+      "name": "Ideogram 4 FP8",
+      "model": "ideogram-ai/ideogram-4-fp8",
+      "provider": "fal-ai",
+      "endpoint": "ideogram/v4",
+      "seeded": true,
+      "parameters": {
+        "image_size": {"width": 1024, "height": 1024},
+        "num_images": 1,
+        "rendering_speed": "BALANCED",
+        "expansion_model": "None",
+        "acceleration": "none",
+        "output_format": "png"
+      },
+      "price": {"unit": "megapixel", "usd": "0.015", "max_units": 2}
+    },
+    {
+      "id": "krea",
+      "name": "Krea 2 Turbo",
+      "model": "krea/Krea-2-Turbo",
+      "provider": "fal-ai",
+      "endpoint": "fal-ai/krea-2/turbo",
+      "seeded": true,
+      "parameters": {
+        "image_size": {"width": 1024, "height": 1024},
+        "num_images": 1,
+        "enable_prompt_expansion": false,
+        "acceleration": "none",
+        "output_format": "png"
+      },
+      "price": {"unit": "megapixel", "usd": "0.008", "max_units": 2}
+    },
+    {
+      "id": "qwen",
+      "name": "Qwen-Image",
+      "model": "Qwen/Qwen-Image",
+      "provider": "replicate",
+      "endpoint": "qwen/qwen-image",
+      "seeded": true,
+      "parameters": {
+        "aspect_ratio": "1:1",
+        "image_size": "optimize_for_quality",
+        "num_inference_steps": 30,
+        "guidance": 3,
+        "go_fast": false,
+        "enhance_prompt": false,
+        "output_format": "png"
+      },
+      "price": {"unit": "image", "usd": "0.025", "max_units": 1}
+    },
+    {
+      "id": "sd3",
+      "name": "Stable Diffusion 3 Medium",
+      "model": "stabilityai/stable-diffusion-3-medium",
+      "provider": "replicate",
+      "endpoint": "stability-ai/stable-diffusion-3",
+      "seeded": true,
+      "parameters": {
+        "aspect_ratio": "1:1",
+        "steps": 28,
+        "cfg": 3.5,
+        "output_format": "png"
+      },
+      "price": {"unit": "image", "usd": "0.035", "max_units": 1}
+    }
+  ],
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "observations",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {"answers": {"type": "array", "items": {"type": "string"}, "minItems": 6, "maxItems": 6}},
+        "required": ["answers"]
+      }
+    }
+  },
+  "judges": [
+    {
+      "id": "gemma",
+      "model": "google/gemma-3-27b-it",
+      "provider": "deepinfra",
+      "parameters": {"temperature": 0, "max_tokens": 512},
+      "price": {"context": 131072, "usd_per_million_input": "0.08", "usd_per_million_output": "0.16"}
+    },
+    {
+      "id": "llama",
+      "model": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "provider": "deepinfra",
+      "parameters": {"temperature": 0, "max_tokens": 512},
+      "price": {"context": 327680, "usd_per_million_input": "0.10", "usd_per_million_output": "0.30"}
+    },
+    {
+      "id": "nemotron",
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "provider": "deepinfra",
+      "parameters": {"temperature": 0, "max_tokens": 512, "reasoning": {"enabled": false}},
+      "price": {"context": 262144, "usd_per_million_input": "0.15", "usd_per_million_output": "0.50"}
+    },
+    {
+      "id": "qwen-vl",
+      "model": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "provider": "deepinfra",
+      "parameters": {"temperature": 0, "max_tokens": 512},
+      "price": {"context": 262144, "usd_per_million_input": "0.15", "usd_per_million_output": "0.60"}
+    },
+    {
+      "id": "reka",
+      "model": "RekaAI/reka-edge-2603",
+      "provider": "reka",
+      "parameters": {"temperature": 0, "max_tokens": 512},
+      "price": {"context": 16384, "usd_per_million_input": "0.10", "usd_per_million_output": "0.10"}
+    }
+  ]
+}

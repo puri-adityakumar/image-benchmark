@@ -1,0 +1,2240 @@
+{
+  "editors": [
+    "f3klein",
+    "f2dev",
+    "qedit",
+    "kontext"
+  ],
+  "generators": [
+    "krea",
+    "qwen",
+    "flux",
+    "sd3",
+    "ideogram",
+    "fluxkrea",
+    "zturbo",
+    "schnell",
+    "sana48",
+    "qwen2512",
+    "srpo",
+    "sd35",
+    "zbase",
+    "sprint"
+  ],
+  "additional": [
+    "fluxkrea",
+    "zturbo",
+    "schnell",
+    "sana48",
+    "qwen2512",
+    "srpo",
+    "sd35",
+    "zbase",
+    "sprint"
+  ],
+  "models": {
+    "f3klein": {
+      "name": "FLUX.3 Klein",
+      "provider": "fal-ai",
+      "rate": "0.009",
+      "unit": "1K output"
+    },
+    "f2dev": {
+      "name": "FLUX.2 Dev",
+      "provider": "fal-ai",
+      "rate": "0.012",
+      "unit": "megapixel"
+    },
+    "qedit": {
+      "name": "Qwen Image Edit 2509",
+      "provider": "fal-ai",
+      "rate": "0.030",
+      "unit": "megapixel"
+    },
+    "kontext": {
+      "name": "FLUX.1 Kontext Dev",
+      "provider": "replicate"
+    },
+    "krea": {
+      "name": "Krea 2 Turbo",
+      "provider": "fal-ai",
+      "rate": "0.008",
+      "unit": "megapixel"
+    },
+    "qwen": {
+      "name": "Qwen-Image",
+      "provider": "replicate",
+      "rate": "0.025",
+      "unit": "image"
+    },
+    "flux": {
+      "name": "FLUX.1 Dev",
+      "provider": "replicate"
+    },
+    "sd3": {
+      "name": "Stable Diffusion 3 Medium",
+      "provider": "replicate",
+      "rate": "0.035",
+      "unit": "image"
+    },
+    "ideogram": {
+      "name": "Ideogram 4 FP8",
+      "provider": "fal-ai",
+      "rate": "0.015",
+      "unit": "megapixel"
+    },
+    "fluxkrea": {
+      "name": "FLUX.1 Krea Dev",
+      "provider": "fal-ai",
+      "rate": "0.025",
+      "unit": "megapixel"
+    },
+    "zturbo": {
+      "name": "Z-Image Turbo",
+      "provider": "fal-ai",
+      "rate": "0.005",
+      "unit": "megapixel"
+    },
+    "schnell": {
+      "name": "FLUX.1 Schnell",
+      "provider": "fal-ai",
+      "rate": "0.003",
+      "unit": "megapixel"
+    },
+    "sana48": {
+      "name": "SANA 1.5 4.8B",
+      "provider": "fal-ai",
+      "rate": "0.010",
+      "unit": "megapixel"
+    },
+    "qwen2512": {
+      "name": "Qwen-Image-2512",
+      "provider": "fal-ai",
+      "rate": "0.020",
+      "unit": "megapixel"
+    },
+    "srpo": {
+      "name": "Tencent SRPO",
+      "provider": "fal-ai",
+      "rate": "0.025",
+      "unit": "megapixel"
+    },
+    "sd35": {
+      "name": "SD 3.5 Large Turbo",
+      "provider": "fal-ai",
+      "rate": "0.015",
+      "unit": "megapixel"
+    },
+    "zbase": {
+      "name": "Z-Image",
+      "provider": "fal-ai",
+      "rate": "0.010",
+      "unit": "megapixel"
+    },
+    "sprint": {
+      "name": "SANA Sprint 1.6B",
+      "provider": "fal-ai",
+      "rate": "0.0025",
+      "unit": "megapixel"
+    }
+  },
+  "prompts": {
+    "editAc": "Turn only the blue cabin with the white circle yellow. Keep the white emblem and everything else unchanged.",
+    "editBc": "Turn only the blue cabin with the white circle yellow. Keep the white emblem and everything else unchanged.",
+    "editAt": "Turn only the blue cabin with the white triangle yellow. Keep the white emblem and everything else unchanged.",
+    "editBt": "Turn only the blue cabin with the white triangle yellow. Keep the white emblem and everything else unchanged.",
+    "directA": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text.",
+    "directB": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text.",
+    "blind": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text.",
+    "oracleA": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text. Scene: Two blue cable cars. Lower left: two window panes, white circle badge. Higher right: three panes, white triangle badge. Red sun upper left, three pines lower right, snowy peaks and a teal lake.",
+    "oracleB": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text. Scene: Two blue cable cars. Lower left: two window panes, white triangle badge. Higher right: three panes, white circle badge. Red sun upper left, three pines lower right, snowy peaks and a teal lake.",
+    "relayA": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text. Scene: Two blue cable cars hang from a diagonal dark line across a cream sky with a red sun upper left. Left car has two windows and a white circle; right has three windows and a white triangle. Layered teal, orange, and dark blue mountains, three pine trees, and a pale aqua river below.",
+    "relayB": "Recreate this mountain cable-car scene as a photograph of a layered paper diorama. Show raised cut edges and cast shadows. Preserve cabin details and landscape. No text. Scene: Two blue cable cars hang from a rising dark diagonal cable against pale yellow sky and a red sun at upper left. Left car has two windows and a white triangle; right car has three windows and a white circle. Layered teal, orange, and dark blue mountains, three dark pine trees, and a pale aqua river with cream horizontal lines below.",
+    "couriers.2.a": "Square stop-motion photograph of two felt couriers in snow. A red fox on the left holds a brass key. A white rabbit on the right holds a sealed envelope. The fox wears a turquoise scarf. The rabbit wears a yellow scarf. A black crow perches on a red postbox between them. Soft morning light.",
+    "couriers.2.b": "Square stop-motion photograph of two felt couriers in snow. A red fox on the left holds a brass key. A white rabbit on the right holds a sealed envelope. The fox wears a yellow scarf. The rabbit wears a turquoise scarf. A black crow perches on a red postbox between them. Soft morning light.",
+    "tower.2.a": "Square miniature diorama at dusk, front view. A pink tower has exactly three square windows in one vertical column. Every window glows bright amber except the top window, which is unlit and dark blue. A ladder leans against the left side of the tower. A whale-shaped weather vane crowns the roof. Navy sky, calm sea.",
+    "tower.2.b": "Square miniature diorama at dusk, front view. A pink tower has exactly three square windows in one vertical column. Every window glows bright amber except the bottom window, which is unlit and dark blue. A ladder leans against the left side of the tower. A whale-shaped weather vane crowns the roof. Navy sky, calm sea.",
+    "tower.3.a": "Square miniature diorama at dusk, front view. A pink tower has exactly three square windows in one vertical column. Every window glows bright amber except the top window, which is unlit and dark blue. A ladder leans against the left side of the tower. A whale-shaped weather vane crowns the roof. Navy sky, calm sea.",
+    "tower.3.b": "Square miniature diorama at dusk, front view. A pink tower has exactly three square windows in one vertical column. Every window glows bright amber except the bottom window, which is unlit and dark blue. A ladder leans against the left side of the tower. A whale-shaped weather vane crowns the roof. Navy sky, calm sea.",
+    "piers.3.a": "Square front-on photograph of a navy enamel ferry sign in fog. Two rows of large white lettering. Top row: \"PIER 26\" followed by an arrow pointing left. Bottom row: \"PIER 62\" followed by an arrow pointing right. A gull stands on a round clock above the sign. No other text.",
+    "piers.3.b": "Square front-on photograph of a navy enamel ferry sign in fog. Two rows of large white lettering. Top row: \"PIER 62\" followed by an arrow pointing left. Bottom row: \"PIER 26\" followed by an arrow pointing right. A gull stands on a round clock above the sign. No other text."
+  },
+  "reader": {
+    "lookA": {
+      "circle_side": "pass",
+      "triangle_side": "pass",
+      "panes_L": "pass",
+      "panes_R": "pass",
+      "sun_side": "pass",
+      "trees": "pass"
+    },
+    "ruleAc": {
+      "yellow_side": "pass",
+      "blue_side": "pass"
+    },
+    "ruleAt": {
+      "yellow_side": "pass",
+      "blue_side": "pass"
+    },
+    "lookB": {
+      "circle_side": "pass",
+      "triangle_side": "pass",
+      "panes_L": "pass",
+      "panes_R": "pass",
+      "sun_side": "pass",
+      "trees": "pass"
+    },
+    "ruleBc": {
+      "yellow_side": "pass",
+      "blue_side": "pass"
+    },
+    "ruleBt": {
+      "yellow_side": "pass",
+      "blue_side": "pass"
+    }
+  },
+  "slots": {
+    "f2dev.directA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 31211
+    },
+    "f2dev.directB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 30822
+    },
+    "f2dev.editAc": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 31335
+    },
+    "f2dev.editAt": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 32193
+    },
+    "f2dev.editBc": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 31756
+    },
+    "f2dev.editBt": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 32115
+    },
+    "f3klein.directA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 4372
+    },
+    "f3klein.directB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 5556
+    },
+    "f3klein.editAc": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "yellow",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 4946
+    },
+    "f3klein.editAt": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 3658
+    },
+    "f3klein.editBc": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 3027
+    },
+    "f3klein.editBt": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "yellow",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 6040
+    },
+    "flux.blind": {
+      "status": "ok",
+      "observed": {
+        "cabins": 1,
+        "lower": "other",
+        "badge_L": "other",
+        "badge_R": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "sun_side": "other",
+        "trees": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 5560
+    },
+    "flux.oracleA": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "circle",
+        "badge_R": "other",
+        "panes_L": 4,
+        "panes_R": 4,
+        "sun_side": "left",
+        "trees": 6,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 5483
+    },
+    "flux.oracleB": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "other",
+        "badge_R": "other",
+        "panes_L": 3,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 6,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 5069
+    },
+    "flux.relayA": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "other",
+        "badge_R": "other",
+        "panes_L": 3,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 4,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 4911
+    },
+    "flux.relayB": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "triangle",
+        "badge_R": "triangle",
+        "panes_L": 3,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 5,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 4924
+    },
+    "fluxkrea.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 5175
+    },
+    "fluxkrea.couriers.2.a": {
+      "status": "ok",
+      "ms": 5038
+    },
+    "fluxkrea.couriers.2.b": {
+      "status": "ok",
+      "ms": 5240
+    },
+    "fluxkrea.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 7,
+        "panes_R": 7,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 5225
+    },
+    "fluxkrea.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 5535
+    },
+    "fluxkrea.piers.3.a": {
+      "status": "ok",
+      "ms": 4949
+    },
+    "fluxkrea.piers.3.b": {
+      "status": "ok",
+      "ms": 5378
+    },
+    "fluxkrea.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 3,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 5328
+    },
+    "fluxkrea.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 5,
+        "panes_R": 5,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 5532
+    },
+    "fluxkrea.tower.2.a": {
+      "status": "ok",
+      "ms": 5090
+    },
+    "fluxkrea.tower.2.b": {
+      "status": "ok",
+      "ms": 5041
+    },
+    "fluxkrea.tower.3.a": {
+      "status": "ok",
+      "ms": 7516
+    },
+    "fluxkrea.tower.3.b": {
+      "status": "ok",
+      "ms": 5256
+    },
+    "ideogram.blind": {
+      "status": "refused"
+    },
+    "ideogram.oracleA": {
+      "status": "refused"
+    },
+    "ideogram.oracleB": {
+      "status": "refused"
+    },
+    "ideogram.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "unsure",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 2
+      },
+      "ms": 8841
+    },
+    "ideogram.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "unsure",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 2,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 8992
+    },
+    "kontext.directA": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "panes_L": 2,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 3,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 20504
+    },
+    "kontext.directB": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "panes_L": 2,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 3,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "yes",
+        "shadows": "yes"
+      },
+      "ms": 20792
+    },
+    "kontext.editAc": {
+      "status": "unretrieved"
+    },
+    "kontext.editAt": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "panes_L": 2,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 3,
+        "body_L": "blue",
+        "body_R": "yellow",
+        "edges": "no",
+        "shadows": "no"
+      },
+      "ms": 20335
+    },
+    "kontext.editBc": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "other",
+        "badge_R": "other",
+        "panes_L": 2,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 3,
+        "body_L": "blue",
+        "body_R": "blue",
+        "edges": "no",
+        "shadows": "no"
+      },
+      "ms": 19313
+    },
+    "kontext.editBt": {
+      "status": "ok",
+      "observed": {
+        "cabins": 2,
+        "lower": "left",
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "panes_L": 2,
+        "panes_R": 3,
+        "sun_side": "left",
+        "trees": 3,
+        "body_L": "blue",
+        "body_R": "yellow",
+        "edges": "no",
+        "shadows": "no"
+      },
+      "ms": 19631
+    },
+    "krea.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 3745
+    },
+    "krea.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 4,
+        "panes_R": 6,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": "other"
+      },
+      "ms": 4417
+    },
+    "krea.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": "other"
+      },
+      "ms": 3778
+    },
+    "krea.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 3,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 4205
+    },
+    "krea.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 3655
+    },
+    "qedit.directA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 72421
+    },
+    "qedit.directB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 59822
+    },
+    "qedit.editAc": {
+      "status": "route_error"
+    },
+    "qedit.editAt": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "other",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 59861
+    },
+    "qedit.editBc": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 84315
+    },
+    "qedit.editBt": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "circle",
+        "body_L": "yellow",
+        "body_R": "yellow",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "no",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 61277
+    },
+    "qwen.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 7613
+    },
+    "qwen.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 2
+      },
+      "ms": 6982
+    },
+    "qwen.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 2
+      },
+      "ms": 9005
+    },
+    "qwen.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 6825
+    },
+    "qwen.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 6895
+    },
+    "qwen2512.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 12919
+    },
+    "qwen2512.couriers.2.a": {
+      "status": "unretrieved"
+    },
+    "qwen2512.couriers.2.b": {
+      "status": "ok",
+      "ms": 12650
+    },
+    "qwen2512.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": 4,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 11402
+    },
+    "qwen2512.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 12664
+    },
+    "qwen2512.piers.3.a": {
+      "status": "ok",
+      "ms": 12468
+    },
+    "qwen2512.piers.3.b": {
+      "status": "ok",
+      "ms": 12884
+    },
+    "qwen2512.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 4,
+        "panes_R": 6,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 13533
+    },
+    "qwen2512.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 12503
+    },
+    "qwen2512.tower.2.a": {
+      "status": "ok",
+      "ms": 12245
+    },
+    "qwen2512.tower.2.b": {
+      "status": "ok",
+      "ms": 11555
+    },
+    "qwen2512.tower.3.a": {
+      "status": "ok",
+      "ms": 11526
+    },
+    "qwen2512.tower.3.b": {
+      "status": "ok",
+      "ms": 13987
+    },
+    "sana48.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 4732
+    },
+    "sana48.couriers.2.a": {
+      "status": "ok",
+      "ms": 4188
+    },
+    "sana48.couriers.2.b": {
+      "status": "ok",
+      "ms": 4756
+    },
+    "sana48.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "right",
+        "trees": "other"
+      },
+      "ms": 5130
+    },
+    "sana48.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 11479
+    },
+    "sana48.piers.3.a": {
+      "status": "ok",
+      "ms": 6668
+    },
+    "sana48.piers.3.b": {
+      "status": "ok",
+      "ms": 5221
+    },
+    "sana48.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 6
+      },
+      "ms": 4978
+    },
+    "sana48.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 4914
+    },
+    "sana48.tower.2.a": {
+      "status": "ok",
+      "ms": 4543
+    },
+    "sana48.tower.2.b": {
+      "status": "ok",
+      "ms": 4242
+    },
+    "sana48.tower.3.a": {
+      "status": "ok",
+      "ms": 22144
+    },
+    "sana48.tower.3.b": {
+      "status": "ok",
+      "ms": 4924
+    },
+    "schnell.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 0,
+        "edges": "unsure",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 2416
+    },
+    "schnell.couriers.2.a": {
+      "status": "ok",
+      "ms": 2403
+    },
+    "schnell.couriers.2.b": {
+      "status": "ok",
+      "ms": 2182
+    },
+    "schnell.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "other",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 2,
+        "panes_R": 2,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 6
+      },
+      "ms": 2188
+    },
+    "schnell.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "other",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "unsure",
+        "panes_R": 2,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 5
+      },
+      "ms": 2180
+    },
+    "schnell.piers.3.a": {
+      "status": "ok",
+      "ms": 2161
+    },
+    "schnell.piers.3.b": {
+      "status": "ok",
+      "ms": 2821
+    },
+    "schnell.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 3,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 7
+      },
+      "ms": 2666
+    },
+    "schnell.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "unsure",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 3,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 6
+      },
+      "ms": 2412
+    },
+    "schnell.tower.2.a": {
+      "status": "ok",
+      "ms": 2665
+    },
+    "schnell.tower.2.b": {
+      "status": "ok",
+      "ms": 2139
+    },
+    "schnell.tower.3.a": {
+      "status": "ok",
+      "ms": 2122
+    },
+    "schnell.tower.3.b": {
+      "status": "ok",
+      "ms": 2107
+    },
+    "sd3.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 0,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": 3
+      },
+      "ms": 7322
+    },
+    "sd3.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "no",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "no",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 6737
+    },
+    "sd3.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 0,
+        "edges": "no",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "no",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 7125
+    },
+    "sd3.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "unsure",
+        "body_R": "unsure",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "right",
+        "trees": "unsure"
+      },
+      "ms": 7524
+    },
+    "sd3.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 2,
+        "edges": "no",
+        "lower": "other",
+        "panes_L": 3,
+        "panes_R": "other",
+        "shadows": "no",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 7937
+    },
+    "sd35.blind": {
+      "status": "route_error"
+    },
+    "sd35.couriers.2.a": {
+      "status": "ok",
+      "ms": 67585
+    },
+    "sd35.couriers.2.b": {
+      "status": "ok",
+      "ms": 2361
+    },
+    "sd35.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": "other"
+      },
+      "ms": 67970
+    },
+    "sd35.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": "other"
+      },
+      "ms": 3964
+    },
+    "sd35.piers.3.a": {
+      "status": "not_run"
+    },
+    "sd35.piers.3.b": {
+      "status": "not_run"
+    },
+    "sd35.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": "other"
+      },
+      "ms": 3872
+    },
+    "sd35.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "unsure",
+        "trees": "other"
+      },
+      "ms": 3646
+    },
+    "sd35.tower.2.a": {
+      "status": "route_error"
+    },
+    "sd35.tower.2.b": {
+      "status": "ok",
+      "ms": 21533
+    },
+    "sd35.tower.3.a": {
+      "status": "route_error"
+    },
+    "sd35.tower.3.b": {
+      "status": "route_error"
+    },
+    "sprint.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 1,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 2891
+    },
+    "sprint.couriers.2.a": {
+      "status": "ok",
+      "ms": 14805
+    },
+    "sprint.couriers.2.b": {
+      "status": "ok",
+      "ms": 8759
+    },
+    "sprint.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 2427
+    },
+    "sprint.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 3194
+    },
+    "sprint.piers.3.a": {
+      "status": "ok",
+      "ms": 3842
+    },
+    "sprint.piers.3.b": {
+      "status": "ok",
+      "ms": 2923
+    },
+    "sprint.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": "other"
+      },
+      "ms": 2920
+    },
+    "sprint.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 4786
+    },
+    "sprint.tower.2.a": {
+      "status": "ok",
+      "ms": 28771
+    },
+    "sprint.tower.2.b": {
+      "status": "ok",
+      "ms": 23216
+    },
+    "sprint.tower.3.a": {
+      "status": "ok",
+      "ms": 4346
+    },
+    "sprint.tower.3.b": {
+      "status": "ok",
+      "ms": 3452
+    },
+    "srpo.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": "other",
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 10053
+    },
+    "srpo.couriers.2.a": {
+      "status": "ok",
+      "ms": 9971
+    },
+    "srpo.couriers.2.b": {
+      "status": "ok",
+      "ms": 9644
+    },
+    "srpo.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "right",
+        "panes_L": 4,
+        "panes_R": 5,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 9709
+    },
+    "srpo.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "right",
+        "panes_L": 3,
+        "panes_R": 4,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 11375
+    },
+    "srpo.piers.3.a": {
+      "status": "ok",
+      "ms": 10838
+    },
+    "srpo.piers.3.b": {
+      "status": "ok",
+      "ms": 9892
+    },
+    "srpo.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 3,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 5
+      },
+      "ms": 9855
+    },
+    "srpo.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 5
+      },
+      "ms": 10106
+    },
+    "srpo.tower.2.a": {
+      "status": "ok",
+      "ms": 10799
+    },
+    "srpo.tower.2.b": {
+      "status": "ok",
+      "ms": 9899
+    },
+    "srpo.tower.3.a": {
+      "status": "ok",
+      "ms": 9909
+    },
+    "srpo.tower.3.b": {
+      "status": "ok",
+      "ms": 10059
+    },
+    "zbase.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "other",
+        "body_R": "other",
+        "cabins": 3,
+        "edges": "yes",
+        "lower": "other",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": "other"
+      },
+      "ms": 8304
+    },
+    "zbase.couriers.2.a": {
+      "status": "ok",
+      "ms": 75230
+    },
+    "zbase.couriers.2.b": {
+      "status": "ok",
+      "ms": 6216
+    },
+    "zbase.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 4,
+        "panes_R": 4,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 8216
+    },
+    "zbase.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 4,
+        "panes_R": 3,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 8531
+    },
+    "zbase.piers.3.a": {
+      "status": "ok",
+      "ms": 105046
+    },
+    "zbase.piers.3.b": {
+      "status": "ok",
+      "ms": 6591
+    },
+    "zbase.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 6
+      },
+      "ms": 9123
+    },
+    "zbase.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": 4,
+        "panes_R": 4,
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 5
+      },
+      "ms": 8118
+    },
+    "zbase.tower.2.a": {
+      "status": "ok",
+      "ms": 15293
+    },
+    "zbase.tower.2.b": {
+      "status": "ok",
+      "ms": 7493
+    },
+    "zbase.tower.3.a": {
+      "status": "ok",
+      "ms": 7728
+    },
+    "zbase.tower.3.b": {
+      "status": "ok",
+      "ms": 7402
+    },
+    "zturbo.blind": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "other",
+        "badge_R": "other",
+        "body_L": "blue",
+        "body_R": "other",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "right",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "other",
+        "trees": 4
+      },
+      "ms": 3731
+    },
+    "zturbo.couriers.2.a": {
+      "status": "ok",
+      "ms": 2999
+    },
+    "zturbo.couriers.2.b": {
+      "status": "ok",
+      "ms": 2945
+    },
+    "zturbo.oracleA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 19636
+    },
+    "zturbo.oracleB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 3
+      },
+      "ms": 3258
+    },
+    "zturbo.piers.3.a": {
+      "status": "ok",
+      "ms": 3804
+    },
+    "zturbo.piers.3.b": {
+      "status": "ok",
+      "ms": 3248
+    },
+    "zturbo.relayA": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "circle",
+        "badge_R": "triangle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 3872
+    },
+    "zturbo.relayB": {
+      "status": "ok",
+      "observed": {
+        "badge_L": "triangle",
+        "badge_R": "circle",
+        "body_L": "blue",
+        "body_R": "blue",
+        "cabins": 2,
+        "edges": "yes",
+        "lower": "left",
+        "panes_L": "other",
+        "panes_R": "other",
+        "shadows": "yes",
+        "sun_side": "left",
+        "trees": 4
+      },
+      "ms": 4533
+    },
+    "zturbo.tower.2.a": {
+      "status": "ok",
+      "ms": 4737
+    },
+    "zturbo.tower.2.b": {
+      "status": "ok",
+      "ms": 3142
+    },
+    "zturbo.tower.3.a": {
+      "status": "ok",
+      "ms": 3740
+    },
+    "zturbo.tower.3.b": {
+      "status": "ok",
+      "ms": 2934
+    }
+  },
+  "images": {
+    "A": "2d75b2a15231176e0cf6992c4bf3381365e6e0a6dbe094ab756b9c54415d120d",
+    "B": "b144de64adb194940e3dee40a403f5d1f4e9618607cadbf0d6d84a7623ed4f56",
+    "f2dev.directA": "3a73418500dcc2c791aad7cffbeef1b440d39cf455ec4400c373eb9b1b83919e",
+    "f2dev.directB": "6dcbdd0f7f493470ac9d5924e9bbecb3a065064401abc0973faab8b790556403",
+    "f2dev.editAc": "3e136d11556c3ae4d3931cefcd88f749f2045cceaa09c5bdf3786ed6f0f3a33a",
+    "f2dev.editAt": "578cf971f79586abb3b18e4ebe0c7f5124ff5355eb5bfbdd7b7d19abe031a1ce",
+    "f2dev.editBc": "2b3af43c8246273c1e032b7dd94eb85665ac847651490a6a712712bbc7e1efce",
+    "f2dev.editBt": "31b8f417fb5828c7f039235af3ffa66ef359976afc1432d34dda1e599d1de57e",
+    "f3klein.directA": "ce0b32373ede88e5feced05ada425550988ffc13ecf145713ab9b1a932134431",
+    "f3klein.directB": "834acd190ca21c4ee0e0692916faf5fdd8a36cbb72d510173a4fc8c86d3d26a0",
+    "f3klein.editAc": "4543fdaf3044778321fbb0619e4578dcde1cbb4f6e40edb2e35b5277c997e7c4",
+    "f3klein.editAt": "d14658301b17bdf9cb841bd6cb25fdfae7b5c0687d968f28b5ae4bbb6da09a97",
+    "f3klein.editBc": "c01f6f4d76ea3241f714fdb192223142cf3495236c71be08f7ed4dc04026193d",
+    "f3klein.editBt": "f2feff687419fc8446a6c1b4b1ab00a15dbb635b5c04f5e49e5655c363fc7b87",
+    "flux.blind": "d3b04fd51030d37130cc003a5a748752b43228db0d8a2ebfe658c48693aefed3",
+    "flux.oracleA": "7c2a56eca546360fe2e1d0e85b638b9b4e7de4f318ca9b88a78eb5caa6aa3bb5",
+    "flux.oracleB": "3a74a6082ac6f82703fe0dc2f64d7771038e3c181ae46426fbc57a4e22eeddb4",
+    "flux.relayA": "57c49d4164b2589ef7608e3575a3d96cad3dbb45cb634204f4f11a18386c090a",
+    "flux.relayB": "356dff39cd6174fba8edcaf43a7db8394a0d2fab1331498df7a05ac650501e0a",
+    "fluxkrea.blind": "6f10aa614a3803622acb9bf4f1d91f8718f807259851e5f786a8c0a6612b5a3c",
+    "fluxkrea.couriers.2.a": "3d59872d5378da5806f587f8f62cfd130d2a16110fdce17feb395d0125e571d7",
+    "fluxkrea.couriers.2.b": "d8f1d8820fd12cb59c625ecb7c101974f1a17be17348263a2544d3a798c95fbe",
+    "fluxkrea.oracleA": "d562f7162912e57c49aaa99184032d0231a7ab0827887e58c2f218a1d8e33a2a",
+    "fluxkrea.oracleB": "7cc085a380ecdf7e632223900df28b5a45e81fe4745889350efd73baf6a9ab96",
+    "fluxkrea.piers.3.a": "976c191254caf79eb828eba610dec24ddf3e034507ca72a23cc593798f863b99",
+    "fluxkrea.piers.3.b": "e3aee865a9fb4be81466c8ea1de608cba9848312c95d6cbe2c00b4fb2cf61f28",
+    "fluxkrea.relayA": "e6a355f4f9a1d4c13ef5569ff8c7030ecb05f1b1e62968b99769b9fc3bf36a04",
+    "fluxkrea.relayB": "a38b9efd133179ac13dc41620d62985807a4be3bf687c8035c6fcaa95be84138",
+    "fluxkrea.tower.2.a": "19fcef0338676c05c5212a080203ecbf389e3941a2b0c58c64a32122a7275917",
+    "fluxkrea.tower.2.b": "b11f7ab830402cc499f7395ee84412e6fc5506e5059b7d4c96ad52b598105c1f",
+    "fluxkrea.tower.3.a": "0117fe8c25f6e3dcff4c2215f81122bc8e1401cdccc20703bb1a58fafd1d5dcc",
+    "fluxkrea.tower.3.b": "ffaf67c5be57b6385197bc9a4f4de2cc6b3c1adb606ed09998a5e6b12e2ae81b",
+    "ideogram.relayA": "e5639647cb15b7b74fb5be8c46dc2d4b30231d23b1d2ae4a80c962cb46ead65b",
+    "ideogram.relayB": "991fd9c860844eee97e7d2dcf50657134d6c752e36ce81042259a46de05a3573",
+    "kontext.directA": "d6bd1806193992dd648e9f241300b2b80ee7fea70af8d84cdf578c1c28cf5489",
+    "kontext.directB": "9760d2be4db3f1f8f05767660b4be787322fec3f7d9685fc5c1ec3e5b420bb23",
+    "kontext.editAt": "1b8a9821cf6c2dbfec093bd57bba2291523531ff8e7a4fe59c9b737efa1625ef",
+    "kontext.editBc": "520426be4b9778cc338291354571c59471ca412e6cd43d2047f5ec2baa04138d",
+    "kontext.editBt": "b1a0c22c1ad4cf7d24a617e2576f027ea1c761c58bc7a80f5b611c5a6c9561bf",
+    "krea.blind": "bcace376c22faff5abe61908d1b725600dc3dd68ca71f1e6516b18588a682f4e",
+    "krea.oracleA": "2dc68f8e4286f982a7b80ee144fff113e0e45994dddd023a4e79001da6aae1af",
+    "krea.oracleB": "712ae642b42fb89857ce5aef2302d6f5f28b09c7a88d2b2a578d083995fb6223",
+    "krea.relayA": "119d51ad2e968aca898e731346b557fbc6c453187539fe0107396ec966433e47",
+    "krea.relayB": "9c7901c43b30280f4ed87311f06daaa8192f170e95f25a2cee4f6b715c864c9c",
+    "qedit.directA": "d1021e1199f8756d4e20fcbbbeeb68cad9ab6844d64d6f064d13e8b9fdcce726",
+    "qedit.directB": "9f37785ef35cc05eaa14f9a76975feee1520db063c37d93ae7fb6785ced63ac3",
+    "qedit.editAt": "a5d934b35728859465553cc2ba227ccf60591fdd6e59c62c4e6fc78a5a45c306",
+    "qedit.editBc": "c61c5a5af01e0ed3246f019caf5ee1a34f090418a9c760ce0af8306523b84456",
+    "qedit.editBt": "797058851550193bca8e491bbbe0c80daebbdf0527f119c79c6fec7c02418463",
+    "qwen.blind": "4cc440a89663dae870b482dcd13d87145796bf222a099a2c19ab89e87f29d4d2",
+    "qwen.oracleA": "83c9d4386296544c3c72e18813c9a171a4d24351658e296d3902fea351e4b9bb",
+    "qwen.oracleB": "a636dc7f59d922e87299d8dda06baef2c1d1728916b2c9bd115193c7275ffafb",
+    "qwen.relayA": "707996632b8cc85203011c0de38709f3e0fcb6316ef34cffd7d99ce07814ba95",
+    "qwen.relayB": "52cdb0a47fd87a117aee8048e4a14a0ee848c156efad4b5211007a2cad350c6f",
+    "qwen2512.blind": "e8477c4e7cfe9c7a0f83e121898280ca2ab82882df151e364f2282d3eefa4ae7",
+    "qwen2512.couriers.2.b": "19a16e20d958fbe0608606d63622a4ff0195eb8686fe2af17a0e0b08919e5270",
+    "qwen2512.oracleA": "de6edd697b7183e02444d9e6532d1cd73fe376ed06a2ac221e386c12f34576a7",
+    "qwen2512.oracleB": "cf139675e9a3fc861d0be931929124ab74e1c0b43b08a73c623907e5f8095957",
+    "qwen2512.piers.3.a": "5c3d2ab85891cf16bb80a950519da5a03c7bb706a0b60aec071c4ef04faf1a70",
+    "qwen2512.piers.3.b": "9c86158201a7e6f0e707b66d5275e2c2f855d31900c3b428feeccf54cb103453",
+    "qwen2512.relayA": "b97f5056945844214bfc6aaac2ca4c80ffe666ab94b82e42a1c628d2b331782c",
+    "qwen2512.relayB": "4db979650baa91f6a95249bc518f7ac13b0c30140e63b6e5c6a1338f6ab68512",
+    "qwen2512.tower.2.a": "1990e7d3522cad212044d6ba14a563a7aa9d230cd20d4f190d46ad3f6fc5004f",
+    "qwen2512.tower.2.b": "0c89f6adbf52834fdfb280d6f69bf3c7ff7b81a93771eabae12e7ce18176b2a2",
+    "qwen2512.tower.3.a": "6034315909a72fa4eacd933c005fb4cd5ac35d93401f6d106c1a78a66e573931",
+    "qwen2512.tower.3.b": "fdf6b60d9962aa0c3852301e183626f6218fbc15e38e842d164ec8c093f35469",
+    "sana48.blind": "1fcbdc1c9601e74a01da113eef580c737298f827346c65718bc83de0e7c577cd",
+    "sana48.couriers.2.a": "a12f0ac683448eb96d209ab026cca9f2356cacd7fd47f591001812822940ada8",
+    "sana48.couriers.2.b": "0d19bfe21bc2d521b8d0a0aa535f520ccaf96635c7751884faf0fe3e9569ac1d",
+    "sana48.oracleA": "cd84e6ff64d7bc93f93df05af407f3f25343cca830dfb84bf9134d444dd21610",
+    "sana48.oracleB": "ebfc6ca14452b767edb1dc0c74bd99a4dee4d9c459f37f23d0ae268df81a5378",
+    "sana48.piers.3.a": "95264dbac7fffc2976647b0acff8fed0df831e2e1cdb1876d94913ca35399ddd",
+    "sana48.piers.3.b": "3d52a1aa36a8b03e391330ac485f602f1d2f4d1dd849a8557a4671fb970a9ce6",
+    "sana48.relayA": "80f8e38a61e15a228d70fdc1191615b71ac26e5611602b3a514eead09acb7242",
+    "sana48.relayB": "d0de5724cd69b00d41a3aaf1fe9c852e04708b65bb4d2afa638380810f393a81",
+    "sana48.tower.2.a": "296c666d2299e5fbb16a839eaf0dc43a0e5ffd74868df78dbf7a1c5c06b12ee4",
+    "sana48.tower.2.b": "c959b7f1dc1b0a52fa2d6150a2d0c0eeae3e0628060653e2f0257976a219d4bb",
+    "sana48.tower.3.a": "c90ad0dde426bd899813000fd029483fc985d2c7d7ff54c5ef6280f1b9fb44e2",
+    "sana48.tower.3.b": "fc7182f3347194733197bd907efdc769332f8a9ee1bd50356947eda1774fb3ab",
+    "schnell.blind": "d04cc1821c3c264f28424877519898e8372c2891c4ff654ed47d37c648b32557",
+    "schnell.couriers.2.a": "737191ed730386f16e2c567ba745d6422f401d923057074ef4409071d9466fe0",
+    "schnell.couriers.2.b": "f59887aa5df5b51c2cd537451199c1541f4062ea3add8c819a7f7f7a1017a4ee",
+    "schnell.oracleA": "6d9423882459087cc120e824e9b662754947767de88d63686e08297de499db90",
+    "schnell.oracleB": "7336ae557ca89131bd52e3ef36f9ee6e9c0fd354ad294fb46ecdfbb6b893fa39",
+    "schnell.piers.3.a": "69bfa08c6c22a76e4e71b195480b461db0529410f3de4da61dc166ca9bc29c2c",
+    "schnell.piers.3.b": "84c0a221cbf87e816018fc669fea4a9cf3db4387cd90ff470f667f3fd75b8586",
+    "schnell.relayA": "2aa2378144374f97d06893e143a1b9bb2b8e8c2810842f523324d0c99a2f6943",
+    "schnell.relayB": "915d12293384ea1cd46a2da16627848653bb156d927d68aa2447f48b6930056a",
+    "schnell.tower.2.a": "f8d77dc91d83b6370f1e65c57a700f1ad513c7f4810f8342e4f41c27b440eedd",
+    "schnell.tower.2.b": "f4eda3f2bc4dcb87d8126e235f68d7d32d6c7a3ab0146ef334464ec33f4c8b7f",
+    "schnell.tower.3.a": "990830cf27d0e480cae3a20d6892088315b3a67c8b80e7d7303936e28c519776",
+    "schnell.tower.3.b": "e937c53d73eed78f948d2e36965f2edd4b8f6b722a251efab28667098f7a7269",
+    "sd3.blind": "33496f365ad631c321d5eb11c4cb0c3805df8b9909a6bb96795bfeab40c43845",
+    "sd3.oracleA": "ee8788b600b682c2f124a00744ca504aab5526e029443638473decb204665920",
+    "sd3.oracleB": "44de8bd0ac8e96d71932e65c8a1cdc8ef6dffba2ed2debf2e231e1782784010f",
+    "sd3.relayA": "2f97c99f95af71b21f18c9cac9cf45e98872d0c5410bb7484e06e05ff38cde1e",
+    "sd3.relayB": "c82aaf84b77d9a4d2b0ddae8418ad10df955f3308cd8f479a78c8d5ec24c7c90",
+    "sd35.couriers.2.a": "990decfae38296623703e92d5432dc671061bd476686330a6ef410deb8da65ca",
+    "sd35.couriers.2.b": "70d215f585f7082077a00645e87a6552bfa66fefd6b1210cdf414fb0635f1383",
+    "sd35.oracleA": "a258c61b38be5b30f3e7c9a9c09d7a9a3363b4b48c5000cbd400e2d7e588dc42",
+    "sd35.oracleB": "680c9b037b444067bff31aeda30da522e45a0bdcaa27e1d6860db0d5c91a73be",
+    "sd35.relayA": "14a949c756113e6804d0da75d02f7e6a2bd14a5a79d9eb4763ae08c15adb4d12",
+    "sd35.relayB": "b0bb7807c1d27cacdeb783254b53b101f218124880e0fd9d3b49c5db5e725d54",
+    "sd35.tower.2.b": "45da12c91b756af0015e5d29aee1eec7fcfa27a6a46d447d46a836d7eceba419",
+    "sprint.blind": "a2618cb257740e5e8fb36346c207b2d7bbb59ee30c3999e57730803c83d9b207",
+    "sprint.couriers.2.a": "21f9c4d10f4475cc1323ca0347fce01288e3a479f8f844dd663de6644040e9b3",
+    "sprint.couriers.2.b": "d5a19d8c4b33aa35191c63c9d4484fce84aa7fd35010f4cec49af2c8073f2e6d",
+    "sprint.oracleA": "b665bca79caedd44be0b14b0c075ef37f3f5b205bd6d79b99636cfaa56f2c3d0",
+    "sprint.oracleB": "8639f890365b6e76af53b386319194e836eeb23b258ebd58a3a8fe19ed3675d5",
+    "sprint.piers.3.a": "ff5babbf6b6f5c08568163cc7689c793fc991b14a91d2330fcf3c50558c7d7a2",
+    "sprint.piers.3.b": "4458aa2e13763f35281a5e8da69248723b82b67d75d7af1ccabd2a51b207081c",
+    "sprint.relayA": "f94d69d44838a911388cd5fc3e9fd36f76faf2da0c5ec9838a1d7287fde5b9e7",
+    "sprint.relayB": "ce65c8c0b55f4b93002963c5b60abee781469654d1c9f857de4b7b310b20d771",
+    "sprint.tower.2.a": "dd9f572afff2a23a58c7cb215c52d4f0b9961fdd95617ec756707b62f03b3149",
+    "sprint.tower.2.b": "39d1f649b3d94b2ada8cfb5d005dce3319a94d3fad3a2a8cc4a56c47548c418a",
+    "sprint.tower.3.a": "fa61cef531c7c0c0611dc7d8043d15910c5b054b17107998a6098311a5c21ee3",
+    "sprint.tower.3.b": "47b5b89322ef5a6f88404d4fbc11104f44c9fbe376b64a532fdf5c627bb221cd",
+    "srpo.blind": "6b4e38a11309960d0150c119afe58e17ecb377a836c38c39bc215ab96916210e",
+    "srpo.couriers.2.a": "2f4138c55b0a3060427deef7305d8193357292511da2ae4870853906f657c582",
+    "srpo.couriers.2.b": "0b4e59d7026985c9ddd72c2757210bd17d96acca6954ecc831ad0ac7ee5eaf38",
+    "srpo.oracleA": "8b7891bb808ae47cb63e5437f2f4143e4d0b1aa7b603622936dec12a5a0fe48a",
+    "srpo.oracleB": "717ee0b4f975bca4ff6950c1cc434250ca1a669221828ad3e47494077d257756",
+    "srpo.piers.3.a": "0663530ea39ac6f23188b43bdf40ada8fc249675985cc75306ec8493d5fa6e63",
+    "srpo.piers.3.b": "1df03f1ffd640260e9be59e676ce5bf901d28c3bf9dcd9a036f81aa94b56fe71",
+    "srpo.relayA": "79a61c058b4e4f9fe3c95c5f36e7d1d8fe9878b2327ae4f84192f2c2c21d3509",
+    "srpo.relayB": "8a6c00c85d4ee44a9cc7dadaa6e836bb94bced4f13447afe2855266f899c4a4d",
+    "srpo.tower.2.a": "9909dcfb13918c01d5d5e07ffdb4fa0a09dc85467593b4a647bc502522cb7626",
+    "srpo.tower.2.b": "147a26f2baaa95097b00b33c4d4bd6434bb864d46cfbea35b9c4129496d72989",
+    "srpo.tower.3.a": "e3d5af90570460969c1803d5fb4f76df4fcb8d90148c468c89c68942c136a90f",
+    "srpo.tower.3.b": "fc61393696e1ee5359cd105f5549316182847284536de408ce2a9d55f93b95ab",
+    "zbase.blind": "9ceefe59d23786a740c1f75953c07555013fa44b17616a31d59f7495f918da4e",
+    "zbase.couriers.2.a": "14d349aae64f296066705c1a599f58c7806327a43994949eb43e6cc2afa210d4",
+    "zbase.couriers.2.b": "a1c40d2ce2655bf7d8c871f034d7f6fe4c01fbba2415eba094f6826332bc10f4",
+    "zbase.oracleA": "fd0694787374da9e0cd75a4fbae12c0bcfca15f3c8ad122e5b77c4f653d707af",
+    "zbase.oracleB": "850d338dc45d931abca03ed0d1eae28632cd6dcee5ca4729865274470c6f5f12",
+    "zbase.piers.3.a": "a7f7f74cba5468a57401847b28bc0efda7e0acd5f836fbb22d74a43b077f2b41",
+    "zbase.piers.3.b": "6b747b2ba7dd165ae636092ebe7056dd8f0006acdbb07ac9f332e7cc5dd29052",
+    "zbase.relayA": "aa25099b180b9666960302101bb3841b3908b0b3b7da3b4025525e01414be6b7",
+    "zbase.relayB": "d8a3865ac7311e3d56c5bc37b24fd842384cd8800221eb4b4f60ef92935276ee",
+    "zbase.tower.2.a": "ec400344e2032a8f5695d406ace4ddd308505bedc86464cd1e65f61e8b957049",
+    "zbase.tower.2.b": "e94f0e200b3470b4080a5fc39754566240206339aa4e0c61ae0331e0e77e9d9b",
+    "zbase.tower.3.a": "083eed991a2693806cb831d6586cedfbeb999836e83412867b68b69c298b5cdb",
+    "zbase.tower.3.b": "227dcb103f46421343fe08a5c160a7dd79e59dc42623d85a88882be0d76fd523",
+    "zturbo.blind": "402da96c11225eded80987522d883cfeb84d05a55521996611119c726587cc76",
+    "zturbo.couriers.2.a": "b70f8a6ef505c50b1e23832904bfb20b8c20daa3bbdb65224d6efad609ed8170",
+    "zturbo.couriers.2.b": "e97baf3bb5b88a3aee932843160beba8366f519be502c2595f360390dcad3003",
+    "zturbo.oracleA": "9fdecf45f82db1bc321d67c16b672f8f6762cc6e5004506644bfa4feb27651fc",
+    "zturbo.oracleB": "62ce738f92c8ccc917b49c950ce82d28315aff2b001560acf15b9da468b49835",
+    "zturbo.piers.3.a": "8d1326c19e9237e5e81b75a82c706ee9faf7ee4655886bc639f59433d1f87711",
+    "zturbo.piers.3.b": "dd3a702b0c353278c442cef258273fc33b43d72f00cc5ea352b470619d596722",
+    "zturbo.relayA": "0245365be33da5afe74d8f120286109bd10d1f092216a9bc8b8ab05dc9936936",
+    "zturbo.relayB": "c976d8e6cfa951ed0223ce01dd6d1116e0a9dae0ee87e8b28ed3e788dd0b2e62",
+    "zturbo.tower.2.a": "93a3f4cf6c400bf6c5ba703ed16127b1b1c31807f2e964ab212aaaf870ace115",
+    "zturbo.tower.2.b": "539a9d65369d813cedc051a53512fa778acbc322d529162b0d3e20e693a6e91a",
+    "zturbo.tower.3.a": "88e693d6bc62a732c733207388b57026f1d96d130cc0e3df8693f99ed2d49af7",
+    "zturbo.tower.3.b": "6997db2ca4bc7481cfe906a5bcbdb28b7f5f5e37d868d46381aa2d41fc49b93e"
+  }
+}

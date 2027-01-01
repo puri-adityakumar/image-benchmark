@@ -1,0 +1,5599 @@
+{
+  "attempts": [
+    {
+      "ms": 4777,
+      "reviews": {
+        "gemma": [
+          "2",
+          "2",
+          "2",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "3",
+          "other",
+          "other",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "1",
+          "1",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "1",
+          "1",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "a3cd39af9cefcc300c0aac8f238d2c3d20f88783ab74db42aac2dbacc47ee77f",
+      "size": 1024,
+      "slot": "flux.boats.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4346,
+      "reviews": {
+        "gemma": [
+          "2",
+          "6+",
+          "6+",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "other",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "4",
+          "4",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "4",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "a31eee5553c1d0c681c642de674f55b759742a1443cb0273a2b273d64bce47f8",
+      "size": 1024,
+      "slot": "flux.boats.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8080,
+      "slot": "ideogram.boats.1.a",
+      "status": "refused"
+    },
+    {
+      "ms": 8350,
+      "slot": "ideogram.boats.1.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3868,
+      "reviews": {
+        "gemma": [
+          "2",
+          "4",
+          "4",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "other",
+          "6+",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "5",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "2",
+          "4",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "b768295a78dd1a73f2a99c1403f5f8fa47bc2d3a6dcfac6aa52b2834a2066a1b",
+      "size": 1024,
+      "slot": "krea.boats.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4043,
+      "reviews": {
+        "gemma": [
+          "2",
+          "5",
+          "0",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "3",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "4",
+          "2",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "3bc116d37fe78394f614c30caae7740ccb3fae99012ebc76c9bfff3221e66b78",
+      "size": 1024,
+      "slot": "krea.boats.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7601,
+      "reviews": {
+        "gemma": [
+          "2",
+          "4",
+          "4",
+          "shore",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "other",
+          "5",
+          "shore",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "ea6da0c0ee1be0519e08131683d7a34e9d3fcc0502c89160b8b68609c16b5c89",
+      "size": 1328,
+      "slot": "qwen.boats.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6951,
+      "reviews": {
+        "gemma": [
+          "2",
+          "3",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "3",
+          "4",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "1b8461107cb106b993ff31e1b95742821b7b9c46dfd96c870625474612ec24fc",
+      "size": 1328,
+      "slot": "qwen.boats.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 5771,
+      "reviews": {
+        "gemma": [
+          "2",
+          "2",
+          "2",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ]
+      },
+      "sha256": "174c77e12c624522ffbf816a04d54dfdf1f53617cae552be7594cf421b3e3314",
+      "size": 1024,
+      "slot": "sd3.boats.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 5340,
+      "reviews": {
+        "gemma": [
+          "2",
+          "2",
+          "2",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "other",
+          "other",
+          "shore",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "4",
+          "4",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "4",
+          "bridge",
+          "right",
+          "full"
+        ]
+      },
+      "sha256": "e5e533244c5173d1855d962c1f5c81fdd9f27ce0ea5808c18c5226231d3d3279",
+      "size": 1024,
+      "slot": "sd3.boats.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4229,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "ground"
+        ]
+      },
+      "sha256": "eafc141823134ad9c94fb40948b10f00735aa2586fdc361c7203a29223974a54",
+      "size": 1024,
+      "slot": "flux.couriers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4373,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "rabbit",
+          "turquoise",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "b91588867973ea5912a5f1668828265b520bfa91698a41afd2e9ecbbf740a287",
+      "size": 1024,
+      "slot": "flux.couriers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8606,
+      "slot": "ideogram.couriers.1.a",
+      "status": "refused"
+    },
+    {
+      "ms": 8284,
+      "slot": "ideogram.couriers.1.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3537,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "a1a1acf11331ddb757340cf1b67b088bf6b5ca35d5ec701ce474d2d29c870ad2",
+      "size": 1024,
+      "slot": "krea.couriers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4350,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "0bf215d4c74a28e79fff201c58adb1f986fc48d6b694b9abf51651c84532fc89",
+      "size": 1024,
+      "slot": "krea.couriers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6959,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "7426c26914e00f95a683f06c901d23e6ea1b67ecede2262adc6f58b70d51c19d",
+      "size": 1328,
+      "slot": "qwen.couriers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6982,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "cd6037e33b9bbbc7675484e0b5617bb6cdecbd11adf9f6688b96e2ab50d0fd9f",
+      "size": 1328,
+      "slot": "qwen.couriers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6443,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "fox",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "fox",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "c9ae80e9c12c1effc3c64c8e6309ff48fee2f5ce7f9d6423dc42349e20dac599",
+      "size": 1024,
+      "slot": "sd3.couriers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 20890,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "rabbit",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "rabbit"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "ab865d9e3bcb4fc5dff148f9dff2622ac69acc57c229e09bdc5eccbd940109bf",
+      "size": 1024,
+      "slot": "sd3.couriers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4398,
+      "reviews": {
+        "gemma": [
+          "2",
+          "left",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "down",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "72934a2f126801b9320295b5bab9d402fc5be54f5895539860f51a8cd334276f",
+      "size": 1024,
+      "slot": "flux.hoop.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4316,
+      "reviews": {
+        "gemma": [
+          "1",
+          "left",
+          "arrow",
+          "arrow",
+          "red",
+          "inside"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "left",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "11c583ed3401f630abea41c44a62e1a6877d54da3f5317232c7ddcfd0f04ac54",
+      "size": 1024,
+      "slot": "flux.hoop.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 37246,
+      "slot": "ideogram.hoop.1.a",
+      "status": "refused"
+    },
+    {
+      "ms": 8167,
+      "slot": "ideogram.hoop.1.b",
+      "status": "refused"
+    },
+    {
+      "ms": 4816,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "8496ed313797fb998a2de6472a073a6000e42cabd62a5ed5f55b2d70445f4e95",
+      "size": 1024,
+      "slot": "krea.hoop.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3872,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "db9442db13f68faf7dd5e8a428c3e0293fd293b56c7b5ab501ba233a480f8039",
+      "size": 1024,
+      "slot": "krea.hoop.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7515,
+      "reviews": {
+        "gemma": [
+          "1",
+          "down",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "c90aebf8353b42254740874911197737aa309e59943cdc40f9d9b43b3247216c",
+      "size": 1328,
+      "slot": "qwen.hoop.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7041,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "0bc573584886bb2e3149d864cf31d7f21ffe718de543758e41c6c28eab41a18a",
+      "size": 1328,
+      "slot": "qwen.hoop.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 5302,
+      "reviews": {
+        "gemma": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "inside"
+        ],
+        "llama": [
+          "1",
+          "up",
+          "other",
+          "other",
+          "red",
+          "inside"
+        ],
+        "nemotron": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "88aa1ea4259bfc9c405954a315705ad7998b078a137358cfad947bd34e52fa31",
+      "size": 1024,
+      "slot": "sd3.hoop.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 5042,
+      "reviews": {
+        "gemma": [
+          "2",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "inside"
+        ],
+        "llama": [
+          "1",
+          "down",
+          "other",
+          "other",
+          "blue",
+          "inside"
+        ],
+        "nemotron": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "688cee6e7e3710d1dea27eb890b0aa82ac6aeda0c66b898db10559ce0c2eb0cd",
+      "size": 1024,
+      "slot": "sd3.hoop.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4416,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "post"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "2c7c12812f98013bb418a311ca5181b5abb715d3e54ee2aed2156d60d9f9fff5",
+      "size": 1024,
+      "slot": "flux.piers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4173,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "other",
+          "right",
+          "right",
+          "round",
+          "post"
+        ],
+        "llama": [
+          "PIER 62",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "other",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "28de075136416a3b82fd8d54bcccfbc7232f2e9fd12c46d88fa647b6fecee48e",
+      "size": 1024,
+      "slot": "flux.piers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 20266,
+      "slot": "ideogram.piers.1.a",
+      "status": "refused"
+    },
+    {
+      "ms": 10049,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "0690318ace019f811b13bb1ea989b4095417e8b1e5ca814c7886ef89d7a65549",
+      "size": 1024,
+      "slot": "ideogram.piers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4223,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "right",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "91de02df5a33adcc80d30d51103ba548bbb7389254384aded6aa2a8cc81fc890",
+      "size": 1024,
+      "slot": "krea.piers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4200,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "reka": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ]
+      },
+      "sha256": "3f107a3b5bbf65c07034cca2049b77e9330f88f9402532b7ca1ee1f83d4e01c0",
+      "size": 1024,
+      "slot": "krea.piers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7006,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "69024f7c9b79e050c7ad42294e4fde4f179096f5eeb20700f3ed4ff8903261b6",
+      "size": 1328,
+      "slot": "qwen.piers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6846,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "30fc70deadf990bcbcce525ee4a97a67f2614f8ced6b45e7b39899d38a4e7d99",
+      "size": 1328,
+      "slot": "qwen.piers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6147,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "right",
+          "left",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "square",
+          "sign"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "other",
+          "left",
+          "round",
+          "sign"
+        ],
+        "reka": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ]
+      },
+      "sha256": "eaa33d3ff1784a82012bf327e878e44e7f071c43025eebe0278a0a50e65a33ad",
+      "size": 1024,
+      "slot": "sd3.piers.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6957,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "left",
+          "left",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "sign"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "square",
+          "sign"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "other",
+          "left",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "f8c3365f032caa644e4693c245ee7d823fef52acc9d4694fce95707188ead92e",
+      "size": 1024,
+      "slot": "sd3.piers.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4211,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "d3e6d2569ee569fcdf084216d9f5b172b699e2a09b59017223afbee34e932505",
+      "size": 1024,
+      "slot": "flux.tower.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4192,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "e4334591ac0176c71f76afa0f6f6796344e8c353870aaeb79c82f7941d687178",
+      "size": 1024,
+      "slot": "flux.tower.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 9390,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "28a670af09bd79afd9d711365068772424f394a602fc88617fd255080a515596",
+      "size": 1024,
+      "slot": "ideogram.tower.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 9228,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "white glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "9d3dbe0bd5cc4989917cf2b162a386e3f1d0d6e7b6b9987028834821b34dc84f",
+      "size": 1024,
+      "slot": "ideogram.tower.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4363,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "other",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "98398a33d2edc0db4506e81572a97d6d3fdd89fc377809f42528e448c79a55c1",
+      "size": 1024,
+      "slot": "krea.tower.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3702,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "36978b42d6b4d752d82999a0ec8fc4802c7bd69fd40978d3c3c7d04852d9b4e3",
+      "size": 1024,
+      "slot": "krea.tower.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7083,
+      "reviews": {
+        "gemma": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "dark blue",
+          "other",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "eb931a6c5eda11fe6577778aa6a440af52fe934cded786759729b500a87b50de",
+      "size": 1328,
+      "slot": "qwen.tower.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6955,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "white glow",
+          "white glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "eccb9218983e8a95772b2f6a5a4a54417701a413fefccf87d4b5c3ce4d5550ce",
+      "size": 1328,
+      "slot": "qwen.tower.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8192,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "5+",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "e26ae71a952d31d137e4f1236bdba8cd7f029c2360fdafe2cec3376f2545ba21",
+      "size": 1024,
+      "slot": "sd3.tower.1.a",
+      "status": "ok"
+    },
+    {
+      "ms": 8113,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "5+",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "f72db867932aa98b7a0e13ceb45fd60f8ae231f793634e54dfc20275c7d97b7d",
+      "size": 1024,
+      "slot": "sd3.tower.1.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4300,
+      "reviews": {
+        "gemma": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "other",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "2",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "2",
+          "2",
+          "bridge",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "57599848891cdcd0076214e75be8581f737414f3d2a8a8bd524b3126fc59269b",
+      "size": 1024,
+      "slot": "flux.boats.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4415,
+      "reviews": {
+        "gemma": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "other",
+          "other",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "4",
+          "bridge",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "987d1ce333bdff53f60d049a79a8a83897e779adacc16ede12bb439782bb36c5",
+      "size": 1024,
+      "slot": "flux.boats.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7834,
+      "slot": "ideogram.boats.2.a",
+      "status": "refused"
+    },
+    {
+      "ms": 7729,
+      "slot": "ideogram.boats.2.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3933,
+      "reviews": {
+        "gemma": [
+          "2",
+          "6+",
+          "0",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "other",
+          "6+",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "4",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "2",
+          "5",
+          "bridge",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "5ce30c31c61b2534ffd03e46af735065eb9d8a4ac4658fa70d6cb463153ce604",
+      "size": 1024,
+      "slot": "krea.boats.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3180,
+      "reviews": {
+        "gemma": [
+          "2",
+          "4",
+          "4",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "other",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "2",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "3eeda598b7e086d55dd6307a05e66ac17a6825ff4415521808718cf4897b4c94",
+      "size": 1024,
+      "slot": "krea.boats.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7104,
+      "reviews": {
+        "gemma": [
+          "2",
+          "4",
+          "4",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "0bbde3e1220a6c7a2bac738a2bedfca8e714c874b9be86285a4f2414774f60af",
+      "size": 1328,
+      "slot": "qwen.boats.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7105,
+      "reviews": {
+        "gemma": [
+          "2",
+          "4",
+          "4",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "fccc586d52afb24ecf7b8dc14a0f798f3ac4b9be47c0f725b2ac2363b503248e",
+      "size": 1328,
+      "slot": "qwen.boats.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6098,
+      "reviews": {
+        "gemma": [
+          "2",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "1",
+          "2",
+          "2",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "1",
+          "3",
+          "other",
+          "boat",
+          "right",
+          "full"
+        ],
+        "qwen-vl": [
+          "1",
+          "2",
+          "2",
+          "boat",
+          "right",
+          "full"
+        ]
+      },
+      "sha256": "5d3e4bfd3bb57da945fbda933d6bf5409095d33a0740cb51e3b9f63af34e96ae",
+      "size": 1024,
+      "slot": "sd3.boats.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 5876,
+      "reviews": {
+        "gemma": [
+          "1",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "1",
+          "other",
+          "other",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "1",
+          "other",
+          "other",
+          "boat",
+          "right",
+          "full"
+        ],
+        "qwen-vl": [
+          "1",
+          "2",
+          "3",
+          "boat",
+          "right",
+          "full"
+        ]
+      },
+      "sha256": "33e6f1063cd41ab047a5d6e5d1b58139603569259d17e6ff416d0cdebacc9ad8",
+      "size": 1024,
+      "slot": "sd3.boats.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4118,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "83209c0a56a355f11f7e3e1234429db6d12c84430bad039de903dc5616ef9645",
+      "size": 1024,
+      "slot": "flux.couriers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4312,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "red",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "80536e0a2bc8790bbb5e7ec282adc1b2439b664b7f68e234f05a750bd99454e2",
+      "size": 1024,
+      "slot": "flux.couriers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8354,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "09800825b9e27a6ad1b537f699eeaac538f05158af3f321506d32a29bc8c9871",
+      "size": 1024,
+      "slot": "ideogram.couriers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 9216,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "rabbit",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "rabbit",
+          "turquoise",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "fcf94190af734cb170440b9701c4ac987a3c731b9951485e5113bf648b43639b",
+      "size": 1024,
+      "slot": "ideogram.couriers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 5083,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "eb88993913a207dbfed7fae5654bc5535291911c298e554b9fd82a94bb598807",
+      "size": 1024,
+      "slot": "krea.couriers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4465,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "ad90cb261c9c1fe35f76778ee15d785cfa5209302b2e0dfe9dbf4c7977ce7b3b",
+      "size": 1024,
+      "slot": "krea.couriers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7118,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "b473738ba0175dd275b8bb523cd004825e7cff47086172cc0b2af2f78463e6bf",
+      "size": 1328,
+      "slot": "qwen.couriers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7117,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "917fcb4829a35f1de74c51b097e6dbae0baca5793b39f2b4623e10351a22fca1",
+      "size": 1328,
+      "slot": "qwen.couriers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6681,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "rabbit",
+          "turquoise",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "43f9df800eaaa74334e934d0f95d38391599801f4755ff57863cb115b05eea84",
+      "size": 1024,
+      "slot": "sd3.couriers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6527,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "8a8205f0685be1246b41333160163f77fbfcf7d405659a70a673ee83dd9c6faf",
+      "size": 1024,
+      "slot": "sd3.couriers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4175,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "inside"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "e3139fd36047cd4a6ff84d28565f63157c4cfc6fe8a20e6596154246a0a79d8d",
+      "size": 1024,
+      "slot": "flux.hoop.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4181,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "blue",
+          "inside"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "c68e117df0bde8a6ef8e3ad9d87c36f2a71120295d71cea5cfc7ed588dd29ae2",
+      "size": 1024,
+      "slot": "flux.hoop.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8196,
+      "slot": "ideogram.hoop.2.a",
+      "status": "refused"
+    },
+    {
+      "ms": 7709,
+      "slot": "ideogram.hoop.2.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3911,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "59be627ee41d4b89a9ee527789659c2048ab145efb861da445700041b6e2a666",
+      "size": 1024,
+      "slot": "krea.hoop.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3224,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "0ccc69540f79723d8b23f286c84c5a4687211ac12f579bae0061e15253b3b8ee",
+      "size": 1024,
+      "slot": "krea.hoop.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7142,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "848010268f4fc0a6cd162ede5cecd0d2b3adec740c608b3f608f9f16dc87e880",
+      "size": 1328,
+      "slot": "qwen.hoop.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7195,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "5beeb5cfad82c91ec5160c4a9ad1e8d1aaaad79c5aca3f076478ceb1d1acb8aa",
+      "size": 1328,
+      "slot": "qwen.hoop.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7596,
+      "reviews": {
+        "gemma": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "blue",
+          "inside"
+        ],
+        "llama": [
+          "2",
+          "down",
+          "ring",
+          "ring",
+          "gold",
+          "inside"
+        ],
+        "nemotron": [
+          "2",
+          "up",
+          "arrow",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "qwen-vl": [
+          "2",
+          "up",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ]
+      },
+      "sha256": "8d7781b8a537625588a6372f5f9381fb80abc6ecd0f2f36fe6a917b8260d90ef",
+      "size": 1024,
+      "slot": "sd3.hoop.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7484,
+      "reviews": {
+        "gemma": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "llama": [
+          "2",
+          "down",
+          "ring",
+          "ring",
+          "blue",
+          "inside"
+        ],
+        "nemotron": [
+          "2",
+          "up",
+          "arrow",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "qwen-vl": [
+          "2",
+          "left",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ]
+      },
+      "sha256": "0dc3aa2fe467c73958b59d3373b55f47cfa7ac62b89838b58377a62d570f0608",
+      "size": 1024,
+      "slot": "sd3.hoop.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4207,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "left",
+          "left",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "reka": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ]
+      },
+      "sha256": "57126f984ead4e3cab5adfc5509694b87c157ea49ea49375836cdf9762f241cc",
+      "size": 1024,
+      "slot": "flux.piers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4205,
+      "reviews": {
+        "gemma": [
+          "other",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "reka": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ]
+      },
+      "sha256": "67b2f678ab0180a6afcbcdc84f7d60e7f3ffa7800109d7d76aa5fd95fb56708c",
+      "size": 1024,
+      "slot": "flux.piers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8959,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "156d8498caba4fe13022c57fe7138ab890a26793ab2bbd5c584d1dec77eabd2c",
+      "size": 1024,
+      "slot": "ideogram.piers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 9266,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "other",
+          "other",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "8dacb13a3792b62d8d23936cce44f65bd4a06ee7d491901b6d0828ef37599b7a",
+      "size": 1024,
+      "slot": "ideogram.piers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 3111,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "right",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "f88fdf2776c0d77ca7034aa04f7354d5b8a4e4e3b18f4ece6c6f3d33df8426ab",
+      "size": 1024,
+      "slot": "krea.piers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3195,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "e1d8a62d0cc51a9747faf16ff5f418ee310aeb73b24e0a6e7be552a3cafe96de",
+      "size": 1024,
+      "slot": "krea.piers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6996,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "22eb72295c118381fe8b1bc63156a58ccfffcfd67088dd349561bd165daefa05",
+      "size": 1328,
+      "slot": "qwen.piers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6941,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "ba83fb8db49ee896c81504c2def607b6ba9e3a506ee3a8a648acea46fff7b256",
+      "size": 1328,
+      "slot": "qwen.piers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7829,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "left",
+          "left",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "070702c92a474f4990830f2d5f0f244c1cd9d80d3826aae47de9bd862bc5ad22",
+      "size": 1024,
+      "slot": "sd3.piers.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 8376,
+      "reviews": {
+        "gemma": [
+          "other",
+          "PIER 26",
+          "right",
+          "up",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "other",
+          "PIER 26",
+          "other",
+          "down",
+          "other",
+          "post"
+        ],
+        "nemotron": [
+          "other",
+          "PIER 26",
+          "other",
+          "other",
+          "round",
+          "sign"
+        ],
+        "qwen-vl": [
+          "other",
+          "PIER 26",
+          "other",
+          "other",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "6d2d50b677199727872aa8d0be9601cbd79ba7d0bddd35b62bec0fcc39442fc1",
+      "size": 1024,
+      "slot": "sd3.piers.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4398,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "ecf281076eeef5ff3ed422c43e0c44e9b434a157f27874d55a930ee9e64ec16b",
+      "size": 1024,
+      "slot": "flux.tower.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4326,
+      "reviews": {
+        "gemma": [
+          "3",
+          "white glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "white glow",
+          "white glow",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "2a3288df93d86f06b2443e84d2cbe4c637203085f7510079cb7f6a40717c1329",
+      "size": 1024,
+      "slot": "flux.tower.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8488,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "white glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "c8665189c3957d010da23f04f01b66407600671707e39dd1442703da833db9f4",
+      "size": 1024,
+      "slot": "ideogram.tower.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 8881,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "0326367972541ecb621e2d142270e4c7526c33e1351122b192afa0faf7daf9ea",
+      "size": 1024,
+      "slot": "ideogram.tower.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 3495,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "other",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "6678ff78fe36d894b054e5f57e92ebe03958bec8ac16728cf8c04039cfd0b69a",
+      "size": 1024,
+      "slot": "krea.tower.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3816,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "2a367bb95ff698345785b41b38ebdda4393902110743f6fbe96f49132038c1de",
+      "size": 1024,
+      "slot": "krea.tower.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6942,
+      "reviews": {
+        "gemma": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "dark blue",
+          "other",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "3a959133ed0baf7d5ff78a7704dac97aa908068879e991a682302aaf5bc91ffd",
+      "size": 1328,
+      "slot": "qwen.tower.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6877,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "bdadb968e598a6f0a0ce1d8fd873e445f33f6868a11828f8375a977e65515064",
+      "size": 1328,
+      "slot": "qwen.tower.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8547,
+      "reviews": {
+        "gemma": [
+          "3",
+          "white glow",
+          "white glow",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "white glow",
+          "white glow",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "90b71cdc98724f672b9d136e5ba0b90ff8116e0704495d3370405fa4e83994b9",
+      "size": 1024,
+      "slot": "sd3.tower.2.a",
+      "status": "ok"
+    },
+    {
+      "ms": 8552,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "white glow",
+          "white glow",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "74a98977ce16d861b0808c622b95633dfe65d724c79962ace5176c333c572a2f",
+      "size": 1024,
+      "slot": "sd3.tower.2.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4375,
+      "reviews": {
+        "gemma": [
+          "2",
+          "6+",
+          "6+",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "other",
+          "other",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "bbfc66b6fe1364851e26c9cc0b318eb2da6715bad77eaa03a60e8eca0eea1068",
+      "size": 1024,
+      "slot": "flux.boats.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4484,
+      "reviews": {
+        "gemma": [
+          "2",
+          "6+",
+          "6+",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "3",
+          "3",
+          "bridge",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "3",
+          "bridge",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "b6435ceef7f4f57ad0114a28f1c636968b616e959bfee64d2e8d44d91c3b5cf2",
+      "size": 1024,
+      "slot": "flux.boats.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7986,
+      "slot": "ideogram.boats.3.a",
+      "status": "refused"
+    },
+    {
+      "ms": 7866,
+      "slot": "ideogram.boats.3.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3341,
+      "reviews": {
+        "gemma": [
+          "2",
+          "6+",
+          "6+",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "1",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "5",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "4",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "7f43332ecbbb53c5cbe9e4495393b4f262db277da73b391938dde31566b3e755",
+      "size": 1024,
+      "slot": "krea.boats.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3964,
+      "reviews": {
+        "gemma": [
+          "2",
+          "5",
+          "5",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "4",
+          "3",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "4",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "5",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "a458d06118e33b1735849efd1615c62b46aef39123da0cafcf8cdfda496a50db",
+      "size": 1024,
+      "slot": "krea.boats.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7111,
+      "reviews": {
+        "gemma": [
+          "2",
+          "3",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "other",
+          "3",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "2",
+          "3",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "26c24e59adce29929f1e1465404947a260c666ce4c866a8643f1ebf8cd8e54c6",
+      "size": 1328,
+      "slot": "qwen.boats.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6988,
+      "reviews": {
+        "gemma": [
+          "2",
+          "6+",
+          "0",
+          "boat",
+          "left",
+          "full"
+        ],
+        "llama": [
+          "2",
+          "3",
+          "3",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "2",
+          "4",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "4",
+          "2",
+          "boat",
+          "left",
+          "full"
+        ]
+      },
+      "sha256": "9bcdc7e3c056ab196b5784918037174bc58f9ad8ee3d11b7f051b2e131464a7f",
+      "size": 1328,
+      "slot": "qwen.boats.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 5125,
+      "reviews": {
+        "gemma": [
+          "2",
+          "2",
+          "2",
+          "boat",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "3",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "crescent"
+        ],
+        "nemotron": [
+          "3",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "half"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "crescent"
+        ]
+      },
+      "sha256": "76e7ff92cfba242ee37606243cd58dc5d793e83450823974cc651fdbcdb5f7ac",
+      "size": 1024,
+      "slot": "sd3.boats.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4928,
+      "reviews": {
+        "gemma": [
+          "2",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "full"
+        ],
+        "llama": [
+          "4+",
+          "other",
+          "other",
+          "boat",
+          "right",
+          "full"
+        ],
+        "nemotron": [
+          "3",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "full"
+        ],
+        "qwen-vl": [
+          "2",
+          "3",
+          "0",
+          "boat",
+          "right",
+          "full"
+        ]
+      },
+      "sha256": "eadefb877ac51c495c590f2aee87d2df96ae8ef2b07aa5259eea950513fb3497",
+      "size": 1024,
+      "slot": "sd3.boats.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4327,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "27d5edf9a04fe657b1cc239859e77462d41a6d9853cec57cfb0aa5bf2fbd8324",
+      "size": 1024,
+      "slot": "flux.couriers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4220,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "e38b1e400f6f82d00e9b82634c6464f0a9a9b026b03c7cb46c55b535bf7ee5ff",
+      "size": 1024,
+      "slot": "flux.couriers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8268,
+      "slot": "ideogram.couriers.3.a",
+      "status": "refused"
+    },
+    {
+      "ms": 8280,
+      "slot": "ideogram.couriers.3.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3780,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "f174ce492b01d2b020d6972865351563f07d69a8845ed5e7de560e227b06693d",
+      "size": 1024,
+      "slot": "krea.couriers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3067,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "947f9826ecf1f966388926e6166ab88780f0cf3c54e10c5472c2c4b7bd7aa51b",
+      "size": 1024,
+      "slot": "krea.couriers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7233,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "both couriers",
+          "red",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "5e5fedb6072e482d896923657f7de3281d7dc115f1a243b872a69653be6499ef",
+      "size": 1328,
+      "slot": "qwen.couriers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7133,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "white",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "reka": [
+          "fox",
+          "turquoise",
+          "fox",
+          "turquoise",
+          "both couriers",
+          "postbox"
+        ]
+      },
+      "sha256": "6c33fe29f6f0a73ecb38ce02fd92d0464a4b9098743e698d672a6c2d97b48fb7",
+      "size": 1328,
+      "slot": "qwen.couriers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6692,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "turquoise",
+          "fox",
+          "yellow",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "turquoise",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "turquoise",
+          "other",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "turquoise",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "7f89905dd845ae1b718918f756a964e6da52e5a6f1fbf0ea534d12231c1384ca",
+      "size": 1024,
+      "slot": "sd3.couriers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6912,
+      "reviews": {
+        "gemma": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "llama": [
+          "rabbit",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "nemotron": [
+          "fox",
+          "yellow",
+          "other",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ],
+        "qwen-vl": [
+          "fox",
+          "yellow",
+          "fox",
+          "turquoise",
+          "rabbit",
+          "postbox"
+        ]
+      },
+      "sha256": "811acad4419b184bd1c2804e032aea9bdaeb3efef98cfd467dc98699945a8bcc",
+      "size": 1024,
+      "slot": "sd3.couriers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4463,
+      "reviews": {
+        "gemma": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "up",
+          "ring",
+          "ring",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "325f751c4bbaf4eb55b91d96da570002a4c955ddc4578756c94e06e9880942a4",
+      "size": 1024,
+      "slot": "flux.hoop.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4264,
+      "reviews": {
+        "gemma": [
+          "1",
+          "left",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "down",
+          "ring",
+          "arrow",
+          "blue",
+          "below"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "down",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ]
+      },
+      "sha256": "48d5fc9959fd52def248047248cb632ce78a1124c85455e6f4979aef9e7f4a12",
+      "size": 1024,
+      "slot": "flux.hoop.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7963,
+      "slot": "ideogram.hoop.3.a",
+      "status": "refused"
+    },
+    {
+      "ms": 8092,
+      "slot": "ideogram.hoop.3.b",
+      "status": "refused"
+    },
+    {
+      "ms": 4142,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "other",
+          "other",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "ec11eb9267469eb07889dfa465787063660bb9556c5fc4c5e98c7e7ca6d638ce",
+      "size": 1024,
+      "slot": "krea.hoop.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 3634,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "other",
+          "other",
+          "red",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "fe50446975457037fd249b46005d012c62bc42cc62a21c948dfade4bc99c5504",
+      "size": 1024,
+      "slot": "krea.hoop.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6941,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "arrow",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "e9f179f794c9c2dc8bcfb68d9c62e82abba675a41084425367b7642e2766d7b1",
+      "size": 1328,
+      "slot": "qwen.hoop.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6917,
+      "reviews": {
+        "gemma": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "qwen-vl": [
+          "1",
+          "right",
+          "ring",
+          "arrow",
+          "red",
+          "above"
+        ]
+      },
+      "sha256": "56555abf4f5f393c7f274b00b2d2b88b9c63c4849c306709bf08a1c4efe4062d",
+      "size": 1328,
+      "slot": "qwen.hoop.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6342,
+      "reviews": {
+        "gemma": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "down",
+          "other",
+          "other",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "right",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ],
+        "qwen-vl": [
+          "2",
+          "up",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ]
+      },
+      "sha256": "9d7239847db41ad521cbbfb70304ad0525d8418256c265757bee876530e0e069",
+      "size": 1024,
+      "slot": "sd3.hoop.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6662,
+      "reviews": {
+        "gemma": [
+          "1",
+          "up",
+          "arrow",
+          "arrow",
+          "red",
+          "above"
+        ],
+        "llama": [
+          "1",
+          "down",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "nemotron": [
+          "1",
+          "up",
+          "ring",
+          "arrow",
+          "blue",
+          "above"
+        ],
+        "qwen-vl": [
+          "2",
+          "left",
+          "ring",
+          "ring",
+          "blue",
+          "above"
+        ]
+      },
+      "sha256": "cf851018a88d4772507b7738ca047ba4c410130403c512758716d3458914ec2f",
+      "size": 1024,
+      "slot": "sd3.hoop.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4149,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "other",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "right",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "sign"
+        ],
+        "reka": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ]
+      },
+      "sha256": "23de04359fb70bb087f4a2313bc62ca68684fa543f958e2bd99180fc1c08dd2f",
+      "size": 1024,
+      "slot": "flux.piers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4170,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "left",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "9c0a6f1352f3de9f19fe27d58d9d99afe1d19ce5b4831b98f4e1755509266f99",
+      "size": 1024,
+      "slot": "flux.piers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7791,
+      "slot": "ideogram.piers.3.a",
+      "status": "refused"
+    },
+    {
+      "ms": 8134,
+      "slot": "ideogram.piers.3.b",
+      "status": "refused"
+    },
+    {
+      "ms": 3975,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "87c764bb098b8d683b0888e792d8fa30f466c77929f97f23a4db779e8776a147",
+      "size": 1024,
+      "slot": "krea.piers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4263,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "right",
+          "left",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "5b1c20b7ad8caad03737e0748a0c9bf554478239d92161ebe4e696bf1f29d93d",
+      "size": 1024,
+      "slot": "krea.piers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 6853,
+      "reviews": {
+        "gemma": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "qwen-vl": [
+          "PIER 26",
+          "PIER 62",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "fb876138ad6c1cc9ab55f79176e7441737a03cc9cb4067a818513f3a7e11f559",
+      "size": 1328,
+      "slot": "qwen.piers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6866,
+      "reviews": {
+        "gemma": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "llama": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ],
+        "qwen-vl": [
+          "PIER 62",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "sign"
+        ]
+      },
+      "sha256": "ab9c6e0a1f26d388959afd3de77ceeced85a37e50c920d8ec109e8e029a268d1",
+      "size": 1328,
+      "slot": "qwen.piers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8049,
+      "reviews": {
+        "gemma": [
+          "other",
+          "PIER 26",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "round",
+          "sign"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "left",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "41d5ba07a306c4179d6710ae9cf53027d7e0453bde52ddbb81d29463d03cf17b",
+      "size": 1024,
+      "slot": "sd3.piers.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 7293,
+      "reviews": {
+        "gemma": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "clock"
+        ],
+        "llama": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "round",
+          "clock"
+        ],
+        "nemotron": [
+          "other",
+          "other",
+          "other",
+          "right",
+          "round",
+          "clock"
+        ],
+        "qwen-vl": [
+          "other",
+          "other",
+          "right",
+          "right",
+          "round",
+          "clock"
+        ]
+      },
+      "sha256": "bba3644e09dce8786a285516fb79b2c60f7cd24b3591e149c4c31d9626cf852a",
+      "size": 1024,
+      "slot": "sd3.piers.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 4293,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "6ae57a86a5908fc7f4c8a3993f309a690a0815da7cb52157f95123d6c41f5646",
+      "size": 1024,
+      "slot": "flux.tower.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4325,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "dark blue",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "other",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "2",
+          "amber glow",
+          "dark blue",
+          "other",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "2",
+          "amber glow",
+          "dark blue",
+          "other",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "5c2c583098a2dcab84739c95d5c895df66c97a9be728328c81cd9225cb76cb23",
+      "size": 1024,
+      "slot": "flux.tower.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8839,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "358a8bc7ddc55cfda55d0b79723be45765c3b9a04be0604765b4f31dfda4b2ba",
+      "size": 1024,
+      "slot": "ideogram.tower.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 8073,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "b40856b619b7e4f031436e858927de2bba1bd053bc2ba936d265c671a1b7728f",
+      "size": 1024,
+      "slot": "ideogram.tower.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 3783,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "2e8a6f7561164130119a1900a03999aa6bf16b2909c5c7b9debed6ebc35af17e",
+      "size": 1024,
+      "slot": "krea.tower.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 4636,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "other",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "83dd054f1cb483a51635c987d6d1290c3cda39fa48e7591e206a7feb143f3ad9",
+      "size": 1024,
+      "slot": "krea.tower.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 7001,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "white glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "dark blue",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "395d03c702c66cb5b4d7b3f94ba3a4d61fd866bd8945327984753f6641a1a162",
+      "size": 1328,
+      "slot": "qwen.tower.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 6892,
+      "reviews": {
+        "gemma": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "right",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "dark blue",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "531823d52c48fc57e4bc94b21b752457473c0c48b1a189ace67887f21ed7303c",
+      "size": 1328,
+      "slot": "qwen.tower.3.b",
+      "status": "ok"
+    },
+    {
+      "ms": 8101,
+      "reviews": {
+        "gemma": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ]
+      },
+      "sha256": "b7ee1d08516a82d69533a7f2262c7a103b87bf815a5dc3eedbd95316a27e3bcd",
+      "size": 1024,
+      "slot": "sd3.tower.3.a",
+      "status": "ok"
+    },
+    {
+      "ms": 8443,
+      "reviews": {
+        "gemma": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "rooster"
+        ],
+        "llama": [
+          "3",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "right",
+          "whale"
+        ],
+        "nemotron": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "whale"
+        ],
+        "qwen-vl": [
+          "4",
+          "amber glow",
+          "amber glow",
+          "amber glow",
+          "left",
+          "rooster"
+        ]
+      },
+      "sha256": "2c00e08fcae43a21dac0a72fb8e478387338b17432e4538bde1cc60a71340746",
+      "size": 1024,
+      "slot": "sd3.tower.3.b",
+      "status": "ok"
+    }
+  ],
+  "protocol": "6c3591415e8ae3b86ab4b48a23a1bb1a1579036bd1cd45d403c9d927bc154664"
+}
