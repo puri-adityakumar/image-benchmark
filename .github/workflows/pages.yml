@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install Pillow for pipeline tests
-        run: python3 -m pip install --quiet pillow
+        run: python3 -m pip install --quiet 'pillow>=11.3'
       - name: Rebuild v1 report and verify generated HTML matches
         run: |
           python3 reports/v1/tools/build.py reports/v1
@@ -34,7 +34,9 @@ jobs:
       - name: Run run-01 pipeline unit tests
         run: python3 -m unittest discover -s pipeline/run-01/scripts -p "test_*.py" -v
       - name: Validate paired benchmark offline
-        run: python3 -m unittest discover -s pipeline/tests -p "test_*.py" -v
+        run: |
+          python3 -m reports.v2.tools.build --check
+          python3 -m unittest discover -s pipeline/tests -p "test_*.py" -v
 
   deploy:
     needs: validate
