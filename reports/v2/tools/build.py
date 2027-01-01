@@ -5,6 +5,7 @@ import html
 import json
 import re
 from pathlib import Path
+from statistics import median
 
 from pipeline.bench.protocol import read_json, require
 from pipeline.bench.score import score, summarize
@@ -86,6 +87,24 @@ def delivery(p1, p2):
     )
 
 
+def roster(study, group):
+    rows = []
+    for key in study[group]:
+        model = study["models"][key]
+        samples = [row for slot, row in study["slots"].items() if slot.startswith(key + ".")]
+        cabins = [row for row in samples if "observed" in row]
+        extra = sum(row["status"] == "ok" for row in samples) - len(cabins)
+        n = 6 if group == "editors" else 5
+        rows.append([
+            model["name"], model["provider"], f"{len(cabins)}/{n}",
+            f"{extra}/8" if key in study["additional"] else "–",
+            f"{median(r['ms'] for r in cabins) / 1000:.2f} s" if cabins else "–",
+            f"${model['rate']}/{model['unit']}" if "rate" in model else "–",
+        ])
+    label = "Editor" if group == "editors" else "Generator"
+    return table(f"Exploratory {group}", [label, "Host", "Cabins", "Extra prompts", "Median", "List USD"], rows)
+
+
 def build():
     evidence = pilot(DATA / "p1/evidence.json")
     supplement = read_json(DATA / "p2/supplement.json")
@@ -100,6 +119,7 @@ def build():
         )
     protocol, _ = overlay(evidence, supplement)
     primary, secondary = p2["all_routes"], p2["complete_delivery"]
+    study = read_json(DATA / "study.json")
     metrics = {
         "p1_scored": len(p1["images"]),
         "p2_scored": len(p2["images"]),
@@ -113,6 +133,8 @@ def build():
         "secondary": comparison("P2 for generators delivering all images", secondary),
         "by_scene": by_scene(protocol, p2),
         "delivery": delivery(p1, p2),
+        "editors": roster(study, "editors"),
+        "generators": roster(study, "generators"),
     }
     template = (REPORT / "tools/index.template.html").read_text()
     return re.sub(r"{{(\w+)}}", lambda m: str(metrics[m[1]]), template)

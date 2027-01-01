@@ -56,4 +56,18 @@ python3 -m unittest discover -s pipeline/tests -p 'test_*.py' -v
 python3 -m http.server 8765 --directory reports
 ```
 
-Open `http://localhost:8765/v2/` to switch between panels, scenes and seeds, inspect every check and save labeled PNGs for a single pair or all five generators. A five-model sheet shows refusals explicitly. Rebuild the page after template edits with `python3 -m reports.v2.tools.build`. The report reads only its own local data and images at runtime.
+Open `http://localhost:8765/v2/` to switch between panels, scenes and seeds, inspect every check and save labeled PNGs for a single pair or all five generators. A five-model sheet shows refusals explicitly. Rebuild the page after template edits with `python3 -m reports.v2.tools.build`. The report reads only its own local data and images at runtime. Use Python 3.12 and Pillow 11.3 or newer with AVIF support for the media checks.
+
+## Exploratory sections, not additional votes
+
+[Decision 004](../../docs/decisions/004-site-and-research.md) separates this public subset from the panel. [Study data](data/study.json) contains the displayed roster, exact prompts, delivery status, successful latency in milliseconds, recorded list tariffs where available, reader checks and single-view observations. A slot joins a short model key to the prompt key. The `images` map gives SHA-256 for each 720 px AVIF under `assets/study/`, including reference drawings A and B. These display copies are not the 1024 px judge views. The study is a frozen export; original provider containers are deliberately not part of the build.
+
+The additional text examples cover `couriers.2`, `tower.2`, `tower.3` and `piers.3` only. Attempts 2 and 3 request seeds 59041 and 82763. The displayed subset has 66 images out of 72 planned slots. No review, failed review or estimated score is attached to these examples. A request error, a safety refusal, an unretrieved file and a request never sent are distinct from a quality failure.
+
+The cabin subset contains 88 images: 14 edits, eight image-guided remakes and 66 text-only generations. Each workflow requested seed 38117; equal seeds do not imply equal randomness. The separate reader Hy4.1 Flash read six facts per reference and interpreted four text-only rules. Its `look` and `rule` fields record agreement with the keys, not a generation model’s internal understanding.
+
+- `editAc`, `editBc`, `editAt`, `editBt` target the circle or triangle on A or B, respectively. The expected yellow sides are left, right, right, left. Inspect the target and the opposite blue body separately. The four intended crossings require both badge choices and both drawings.
+- `direct` uses the drawing and the paper instruction. `oracle` supplies a written description; `relay` uses the independent reader’s literal caption. `blind` receives neither image nor description and is counted once per generator.
+- Eight anchors are car count, the lower side, both badges, both pane counts, sun side and tree count. Remakes add the two blue bodies. Raised edges and shadows are observed separately. `other` means a visible mismatch or absence; `unsure` means ambiguous. All these observations come from a single inspection per image. Different checkpoints handled image and text workflows.
+
+`pipeline/tests/test_public_study.py` validates delivered files and gaps, checks the extra prompts against the frozen suite, recomputes the descriptive edit and recreation findings from the exported observations, and checks every derivative’s digest, dimensions, format and metadata. It does not regenerate or rejudge images.

@@ -3,32 +3,58 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The switch test | Image Benchmark v2.0 pilot</title>
+  <title>Image benchmark: v2.0 pilot</title>
   <meta name="description" content="Five image generators, five pairs of prompts. Inspect the outputs and votes from a Hugging Face pilot, separate from the published GMI Cloud benchmark.">
   <meta name="author" content="Aditya Kumar Puri">
-  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://puri-adityakumar.github.io/image-benchmark/v2/">
   <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Source+Serif+4:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/report.css">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/gallery.js" defer></script>
+  <script src="assets/study.js" defer></script>
+  <script src="assets/toc.js" defer></script>
 </head>
 <body>
-  <header>
-    <strong>Image Benchmark</strong>
-    <nav aria-label="Report">
-      <a href="#results">Results</a>
-      <a href="#inspect">Inspect pairs</a>
-      <a href="#method">Method</a>
-      <a href="#data">Data</a>
-    </nav>
+  <header class="report-header">
+    <img class="cover-banner-img" src="assets/cover-banner.avif" width="2000" height="1126" alt="" decoding="async" fetchpriority="high">
+    <div class="header-inner">
+      <h1>Image benchmark</h1>
+      <p class="byline">
+        <span>by</span>
+        <a href="https://x.com/adityawaslost" target="_blank" rel="noopener author"><span class="byline-avatar-frame" aria-hidden="true"><img class="byline-avatar" src="assets/author-avatar.avif" width="160" height="160" alt="" decoding="async"></span><svg class="byline-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>@adityawaslost</a>
+        <span class="byline-sep" aria-hidden="true">·</span>
+        <a href="https://github.com/puri-adityakumar" target="_blank" rel="noopener author"><svg class="byline-icon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5z"></path></svg>puri-adityakumar</a>
+        <span class="byline-sep" aria-hidden="true">·</span>
+        <a href="https://adityalogs.xyz" target="_blank" rel="noopener author"><svg class="byline-icon" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 2.75a9.25 9.25 0 1 0 0 18.5 9.25 9.25 0 0 0 0-18.5zM2.75 12h18.5M12 2.75c2.4 2.5 3.6 5.6 3.6 9.25S14.4 18.75 12 21.25M12 2.75C9.6 5.25 8.4 8.35 8.4 12s1.2 6.75 3.6 9.25"></path></svg>adityalogs.xyz</a>
+      </p>
+      <p class="dek">Can an image model change exactly what you ask for and leave the rest alone? Five paired tests, followed by a separate study of reference images and edits.</p>
+      <p class="meta"><select class="version-pill" aria-label="Benchmark version" onchange="location.assign(this.value); this.selectedIndex = 0"><option value="../v2/" selected>v2.0 · Pilot</option><option value="../v1/">v1.0</option></select> <span class="meta-sep" aria-hidden="true">·</span> <span>Hugging Face pilot</span> <span class="meta-sep" aria-hidden="true">·</span> <a href="#inspect">Compare images</a> <span class="meta-sep" aria-hidden="true">·</span> <a href="#edits">Controlled edits</a> <span class="meta-sep" aria-hidden="true">·</span> <a href="https://github.com/puri-adityakumar/image-benchmark" target="_blank" rel="noopener">GitHub repo</a></p>
+    </div>
   </header>
-  <main>
-    <div class="cover">
-      <div>
-        <p class="kicker">v2.0 pilot on Hugging Face</p>
-        <h1>The switch test</h1>
-        <p class="lede">Swap the scarves. Keep the key with the fox and the letter with the rabbit. On recheck, all five generators passed the shared scarf swap, but only three of ten attempts to move a dark window passed.</p>
-        <p class="byline">By Aditya Kumar Puri, 29 December 2026 UTC</p>
-      </div>
+  <div class="page">
+    <nav class="toc" aria-labelledby="toc-title">
+      <h2 class="toc-title" id="toc-title">Contents</h2>
+      <ol>
+        <li><a href="#overview"><span class="toc-num">1</span><span class="toc-label">Overview</span></a></li>
+        <li><a href="#results"><span class="toc-num">2</span><span class="toc-label">Paired results</span></a></li>
+        <li><a href="#inspect"><span class="toc-num">3</span><span class="toc-label">Results by test</span></a></li>
+        <li><a href="#more"><span class="toc-num">4</span><span class="toc-label">Additional examples</span></a></li>
+        <li><a href="#references"><span class="toc-num">5</span><span class="toc-label">Reading a reference</span></a></li>
+        <li><a href="#edits"><span class="toc-num">6</span><span class="toc-label">Controlled edits</span></a></li>
+        <li><a href="#remakes"><span class="toc-num">7</span><span class="toc-label">Recreation</span></a></li>
+        <li><a href="#models"><span class="toc-num">8</span><span class="toc-label">Models, cost and latency</span></a></li>
+        <li><a href="#method"><span class="toc-num">9</span><span class="toc-label">Judges and method</span></a></li>
+        <li><a href="#data"><span class="toc-num">10</span><span class="toc-label">Data and limitations</span></a></li>
+      </ol>
+    </nav>
+    <main class="report" id="report">
+    <section id="overview">
+      <h2>1. Overview</h2>
+      <p class="why">A fox wears a turquoise scarf and a rabbit wears yellow. Swap the colors, but keep the key with the fox and the envelope with the rabbit. A model that draws the same plausible picture twice cannot pass both prompts.</p>
+      <p>All five generators passed the shared scarf swap on recheck. Only three of ten attempts to move a dark window passed. We could compare all five on just three of fifteen scene and seed combinations, too few for a ranking.</p>
       <figure>
         <div class="diptych">
           <img src="assets/thumb/krea.couriers.2.a.jpg" width="480" height="480" alt="A felt fox in a turquoise scarf holding a key beside a rabbit wearing yellow.">
@@ -36,17 +62,12 @@
         </div>
         <figcaption>Krea 2 Turbo, Special delivery, seed 59041. <a href="?scene=couriers&amp;attempt=2&amp;panel=p2#inspect">Compare all five</a>.</figcaption>
       </figure>
-    </div>
-    <div class="stats" aria-label="Pilot coverage">
-      <div><b>5</b><span>Image generators</span></div>
-      <div><b>10</b><span>Prompts in five pairs</span></div>
-      <div><b>131 / 150</b><span>Images delivered</span></div>
-      <div><b>{{p2_scored}} / 131</b><span>Fully reviewed on recheck</span></div>
-    </div>
-
+      <p>Start with the <a href="#inspect">five paired tests</a> for judge votes. The <a href="#more">additional prompt examples</a> have no votes. The <a href="#references">reference study</a> asks a different question: given a picture, can a model identify a detail, edit it or recreate the scene in another medium?</p>
+      <p class="changelog"><strong>v2.0 pilot</strong> · Five pairs, three requested seeds, five generators. The rubric and provider changed from v1.0. Do not compare scores across versions. Use the version menu above to open the original report.</p>
+    </section>
     <section id="results">
-      <p class="kicker">What changed</p>
-      <h2>Two panels, the same pictures</h2>
+      <h2>2. Two panels, the same pictures</h2>
+      <p>Five generators returned <strong>131 of 150 images</strong>. The original panel reviewed {{p1_scored}} completely. The recheck covered <strong>{{p2_scored}} of 131</strong>. Neither panel saw the additional examples or the cabin study.</p>
       <p class="intro">We changed one to four words in each scene and asked for two images from scratch, using the same seed. A switch passes only when judges confirm both changed facts in both images. Four other checks per image track what should stay put. This pilot is not a ranking.</p>
       <div class="columns">
         <div>
@@ -86,9 +107,9 @@
     </section>
 
     <section id="inspect">
-      <p class="kicker">Image explorer</p>
-      <h2>Look at the pair, then the votes</h2>
+      <h2>3. Look at the pair, then the votes</h2>
       <p class="intro">Choose any of the 15 scene and seed combinations. The prompts highlight only the words that changed. Select an image for the exact judge view. Save an individual pair or all five models together. PNGs label the requested facts, not the judges’ conclusions.</p>
+      <p class="note">Guide only: Standard covers scarf colors and the dark window, Hard covers counts and lettering, Expert covers overlapping paper strips. These are descriptive groups, not calibrated difficulty levels or score weights.</p>
       <div class="controls">
         <label>Scene<select id="scene" disabled></select></label>
         <label>Attempt<select id="attempt" disabled></select></label>
@@ -101,12 +122,52 @@
       <div id="examples"><noscript>Enable JavaScript to use the explorer, or download the evidence below.</noscript></div>
     </section>
 
-    <section id="method">
-      <p class="kicker">Delivery and scoring</p>
-      <h2>What the panel could see</h2>
-      <p class="intro">The five generators received the same square prompts, three seeds and one request per slot through Hugging Face Inference Providers. No edits, prompt expansion or best-of selection. Qwen returned 1328 px images, the others 1024 px. Judges saw metadata-free JPEGs at 1024 px with no crop, shuffled and presented one at a time.</p>
+    <section id="more">
+      <h2>4. Additional examples, without scores</h2>
+      <p>Two neutral format checks for Llama Scout hit a rate limit (HTTP 429). The five-judge extension stopped before any study images were requested. These images came from a separate generation-only run. They cannot fill gaps in either panel.</p>
+      <p>We reused four scene and seed combinations from the paired tests. For the nine additional generators shown here, 66 of 72 planned slots have images. A missing file is not a failed check.</p>
+      <div class="study" data-view="more"></div>
+    </section>
+    <section id="references">
+      <h2>5. Reading a reference</h2>
+      <p class="changelog">Exploratory study · Candidate for a future major version. One inspection per image, not five-judge consensus. No cabin results enter v2 scores.</p>
+      <p>We drew two cable cars and switched only their white badges. Hy4.1 Flash read the circle and triangle positions, both pane counts, the sun’s side and the pine count on each drawing. It identified all twelve facts. It also mapped all four written rules to the right target and protected cabin.</p>
+      <figure>
+        <div class="diptych">
+          <img src="assets/study/A.avif" width="720" height="720" alt="A: white circle on the left blue cabin, triangle on the right.">
+          <img src="assets/study/B.avif" width="720" height="720" alt="B: white triangle on the left blue cabin, circle on the right.">
+        </div>
+        <figcaption>Left: A, circle then triangle. Right: B, triangle then circle. Both have two panes on the lower car and three on the upper one, a red sun on the left and three pines.</figcaption>
+      </figure>
+      <p>The reader is separate from the image models. Its answers do not establish what an editor saw. Both captions contained the six facts but exceeded the requested 45 words. We passed them on unchanged.</p>
+    </section>
+    <section id="edits">
+      <h2>6. Controlled edits</h2>
+      <p>Change just one blue cabin to yellow. Of 14 delivered edits, 12 changed the requested cabin. Eight of those also painted its neighbor. Only <strong>four</strong> changed the intended cabin while leaving the other blue.</p>
+      <p>Switch the badge with the drawing held fixed, then switch the drawing with the instruction held fixed. The prompt never gives away the target side.</p>
+      <div class="study" data-view="edits"></div>
+    </section>
+    <section id="remakes">
+      <h2>7. Recreation</h2>
+      <p>All eight direct remakes preserved ten checked facts and showed raised layers and cast shadows. The text-only generators received a written description, a caption from the reader, or no description at all. They never received the reference pixels.</p>
+      <p>Different models handled the image and text workflows. This is not a controlled estimate of the benefit of image input. The no-description control runs once per generator, not once per drawing.</p>
+      <div class="study" data-view="remakes"></div>
+    </section>
+    <section id="models">
+      <h2>8. Models, cost and latency</h2>
+      <h3>Paired tests</h3>
       {{delivery}}
-      <p class="note">Median request-to-download time on successful calls. Replicate lists a price per image; fal lists a price per megapixel. Tariffs exclude judge costs and are not actual charges.</p>
+      <p class="note">Median successful request-to-download time. Replicate lists prices per image; fal lists prices per megapixel. These are run-time tariffs, not invoices. They exclude judge costs.</p>
+      <h3 class="section-title">Exploratory study</h3>
+      <p>Four image editors and fourteen text generators appear in this public subset. The first cabin pilot used FLUX.1 Kontext Dev and FLUX.1 Dev. The rest were added separately. The reader is not a generator.</p>
+      {{editors}}
+      {{generators}}
+      <p class="note">Counts are files available / slots planned. Median times use successful cabin calls only. A dash means not scheduled or no recorded tariff. Rates are per listed unit; input pixels and output size can change the charge. The two studies use distinct prompts and are not ranked together.</p>
+    </section>
+
+    <section id="method">
+      <h2>9. What the panel could see</h2>
+      <p class="intro">The five generators received the same square prompts, three seeds and one request per slot through Hugging Face Inference Providers. No edits, prompt expansion or best-of selection. Qwen returned 1328 px images, the others 1024 px. Judges saw metadata-free JPEGs at 1024 px with no crop, shuffled and presented one at a time.</p>
       <div class="columns">
         <div>
           <h3>Five reviews, three votes</h3>
@@ -124,10 +185,11 @@
     </section>
 
     <section id="data">
-      <p class="kicker">Reproduce the analysis</p>
-      <h2>Evidence and settings</h2>
+      <h2>10. Evidence and settings</h2>
+      <p>Images are AI-generated unless labeled as original reference drawings. The published sample excludes an entire route subject to geographic restrictions, including its observations, delivery records and totals. Counts here cover only the displayed roster. The experimental images are resized previews, not additional judge views.</p>
       <p class="intro">The second panel is an overlay, not a rewrite. P1 contains the original slot records, image hashes and allowed answers. P2 contains only the new judge’s observations, including any gaps. Neither file contains free-form provider logs.</p>
       <div class="files">
+        <a href="data/study.json">Exploratory observations and display hashes</a>
         <a href="data/v2.json">Locked prompts and keys</a>
         <a href="data/v2-hf.json">P1 routes</a>
         <a href="data/p1/evidence.json">P1 observations</a>
@@ -138,10 +200,24 @@
         <a href="data/p2/summary.json">P2 results</a>
       </div>
     </section>
-  </main>
-  <footer>
-    <span>Image Benchmark v2.0 pilot by Aditya Kumar Puri</span>
-    <a href="https://github.com/puri-adityakumar/image-benchmark" target="_blank" rel="noopener">Source repository</a>
+    </main>
+  </div>
+  <footer class="report-footer">
+    <div class="page-foot">
+      <div class="colophon">
+        <p>Image benchmark by Aditya · Hugging Face Inference Providers · Research pilot</p>
+        <ul>
+          <li><a href="https://adityalogs.xyz" target="_blank" rel="noopener author">Portfolio</a></li>
+          <li><a href="https://x.com/adityawaslost" target="_blank" rel="noopener author">X</a></li>
+          <li><a href="https://www.linkedin.com/in/puriadityakumar/" target="_blank" rel="noopener author">LinkedIn</a></li>
+          <li><a href="https://github.com/puri-adityakumar/image-benchmark" target="_blank" rel="noopener">GitHub repo</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-banner" aria-hidden="true">
+      <img src="assets/footer-banner.avif" width="2000" height="613" alt="" loading="lazy" decoding="async">
+    </div>
   </footer>
+
 </body>
 </html>

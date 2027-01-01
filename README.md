@@ -4,9 +4,9 @@
 
 A blind, checklist-driven benchmark testing how well image models follow hard prompts, preserve edits, and balance speed and price.
 
-**[Read the v1.0 report](https://puri-adityakumar.github.io/image-benchmark/v1/)** · **[All versions](https://puri-adityakumar.github.io/image-benchmark/)**
+**[Image benchmark](https://puri-adityakumar.github.io/image-benchmark/)** · **[Original v1.0 report](https://puri-adityakumar.github.io/image-benchmark/v1/)**
 
-**Unreleased research:** [The v2.0 switch test](reports/v2/README.md) compares pairs of prompts that exchange two details while keeping four controls fixed. The Hugging Face pilot and its separate judge recheck are not a GMI Cloud release or a ranking. [Locked cases](pipeline/benchmarks/README.md) · [Method and v1 audit](docs/decisions/003-paired-adherence.md)
+**Latest: [the v2.0 switch test](reports/v2/README.md).** Five prompt pairs exchange two details while keeping four controls fixed. The Hugging Face pilot and its separate judge recheck are not a GMI Cloud release or a ranking. The additional examples are unscored, and the reference-image study is exploratory. [Locked cases](pipeline/benchmarks/README.md) · [Method and v1 audit](docs/decisions/003-paired-adherence.md) · [Versions and study boundaries](docs/decisions/004-site-and-research.md)
 
 ## Overview
 
@@ -33,8 +33,11 @@ docs/            # Versioning rules, scope decisions, and narrative blog drafts
 ## Run locally
 
 ```bash
-# Preview the release at http://localhost:8765/v1/ or the pilot at http://localhost:8765/v2/
+# Preview at http://localhost:8765/ (latest), /v1/ or /v2/
 python3 -m http.server 8765 --directory reports
+
+# In a Python 3.12 virtual environment, install the AVIF-capable validator
+python3 -m pip install 'pillow>=11.3'
 
 # Rebuild and validate reports/v1/index.html
 python3 reports/v1/tools/build.py reports/v1
@@ -50,7 +53,7 @@ python3 -m unittest discover -s pipeline/tests -p "test_*.py" -v
 
 ### Privacy and methodology notes
 
-- All v1 scores and 54 public text-to-image outputs live in `reports/v1/`. The separate pilot keeps all 131 delivered judge views in `reports/v2/`.
+- All v1 scores and 54 public text-to-image outputs live in `reports/v1/`. The separate pilot keeps all 131 delivered judge views in `reports/v2/`. Its exploratory sections have separate images and records, not extra panel observations.
 - The third-party edit source illustration, 15 edit outputs, raw run logs, and credentials stay local and gitignored.
 - v1.0 prices reflect GMI Cloud list prices before discounts and exclude judge token spend. The separate v2.0 pilot records downstream provider tariffs, not account charges.
 

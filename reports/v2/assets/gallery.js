@@ -247,6 +247,6 @@ async function gallery() {
   byId("sheet").disabled = false;
 }
 
-gallery().catch(() => {
+const pilotReady = gallery().catch(() => {
   byId("examples").textContent = "The gallery needs its local data files. Serve the reports directory over HTTP or open the evidence files below.";
 });
